@@ -1,0 +1,270 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<script>try{var l=new URLSearchParams(location.search).get('lang')||localStorage.getItem('ptr_lang');if(l==='en'||l==='zh'){document.documentElement.lang=l==='zh'?'zh-Hans':'en';document.documentElement.className+=' i18n-wait';setTimeout(function(){document.documentElement.classList.remove('i18n-wait')},2500);}}catch(e){}</script>
+<style>.i18n-wait body{opacity:0}</style>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>คำนวณปริมาณคอนกรีต | พันธุ์ทองรุ่งเรือง อ่างทอง</title>
+<meta name="description" content="เครื่องคำนวณปริมาณคอนกรีตผสมเสร็จ พื้น ถนน ลานจอดรถ เสา คาน ฐานราก รู้ทันทีว่าต้องสั่งกี่คิว โดยพันธุ์ทองรุ่งเรือง อ่างทอง โทร 089-221-6221">
+<meta property="og:title" content="พันธุ์ทองรุ่งเรือง คอนกรีตผสมเสร็จ อ่างทอง">
+<meta property="og:description" content="คอนกรีตผสมเสร็จ ส่งถึงหน้างานทั่วอ่างทอง โทร 089-221-6221">
+<meta property="og:image" content="images/plant3.jpg">
+<link rel="icon" type="image/png" href="images/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=IBM+Plex+Sans+Thai:wght@400;500;600&display=swap">
+<style>
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#EEEFEC}
+img{max-width:100%}
+a{color:#1E4E9E}a:hover{color:#163A77}
+input:focus-visible,a:focus-visible,button:focus-visible{outline:3px solid #1E4E9E;outline-offset:2px}
+#calc input:focus-visible,#calc button:focus-visible{outline-color:#FFFFFF}
+.mode{font:inherit;font-weight:600;font-size:16px;padding:12px 18px;min-height:48px;border-radius:6px;cursor:pointer;background:transparent;color:#FFFFFF;border:2px solid #9FB6E0}
+.mode.on{background:#FFFFFF;color:#18202B;border-color:#FFFFFF}
+[hidden]{display:none!important}
+.site-header{position:sticky;top:0;z-index:40;background:#FFFFFF;border-bottom:1px solid #D3D5D0}
+.hwrap{max-width:1200px;margin:0 auto;padding:4px 20px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.tabs{display:flex;align-items:center;gap:0;font-size:14.5px}
+.tab{position:relative;color:#18202B;text-decoration:none;padding:9px 10px;border-radius:6px;font-weight:500}
+.tab:hover{background:#EEEFEC;color:#18202B}
+.tab.active{color:#1E4E9E;font-weight:600}
+.tab.active::after{content:"";position:absolute;left:10px;right:10px;bottom:3px;height:3px;border-radius:2px;background:#1E4E9E}
+.tab-call{margin-left:8px;background:#B4440E;color:#FFFFFF;text-decoration:none;padding:7px 14px;font-size:14.5px;border-radius:6px;font-weight:600;white-space:nowrap}
+.tab-call:hover{color:#FFFFFF;background:#9A3A0C}
+.menu-btn{display:none;align-items:center;gap:6px;min-height:38px;padding:4px 12px;border:1.5px solid #18202B;border-radius:6px;background:#FFFFFF;color:#18202B;font:inherit;font-weight:600;font-size:14.5px;cursor:pointer}
+section[id]{scroll-margin-top:60px}
+@media (max-width:1240px){
+.menu-btn{display:flex}
+.tabs{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;gap:0;background:#FFFFFF;border-bottom:1px solid #D3D5D0;box-shadow:0 10px 20px rgba(24,32,43,.10);padding:6px 16px 14px}
+.tabs.open{display:flex}
+.tab{padding:11px 10px;font-size:15.5px;border-bottom:1px solid #EEEFEC;border-radius:0}
+.tab.active{background:#EEF3FB}
+.tab.active::after{left:0;right:auto;top:8px;bottom:8px;width:4px;height:auto}
+.tab-call{margin:10px 0 0;text-align:center;padding:11px}
+}
+.cp{border:0;padding:0;border-radius:14px;width:min(400px,calc(100% - 32px));max-width:none;background:#FFFFFF;color:#18202B;box-shadow:0 20px 50px rgba(24,32,43,.25);font-family:'IBM Plex Sans Thai','Noto Sans Thai',Tahoma,sans-serif}
+.cp::backdrop{background:rgba(24,32,43,.55)}
+.cp-body{padding:22px 20px 18px;display:flex;flex-direction:column;gap:10px}
+.cp-hours{margin:-8px 0 4px;font-size:14.5px;color:#4A5361}
+.cp h2{margin:0 0 6px;font-family:'Chakra Petch',sans-serif;font-size:21px}
+.cp-num{display:flex;align-items:center;gap:14px;padding:12px 14px;border:1.5px solid #D3D5D0;border-radius:10px;text-decoration:none;color:#18202B;min-height:56px}
+.cp-num:hover{border-color:#B4440E;background:#FBF3EE;color:#18202B}
+.cp-ic{flex:none;width:38px;height:38px;border-radius:50%;background:#B4440E;color:#FFFFFF;display:flex;align-items:center;justify-content:center}
+.cp-ic svg{width:18px;height:18px}
+.cp-txt{display:flex;flex-direction:column;line-height:1.25}
+.cp-txt strong{font-family:'Chakra Petch',sans-serif;font-size:21px;letter-spacing:.01em}
+.cp-txt small{font-size:13.5px;color:#4A5361}
+.cp-close{margin-top:4px;min-height:46px;border:0;border-radius:10px;background:#EEEFEC;color:#18202B;font:inherit;font-weight:600;font-size:16px;cursor:pointer}
+.cp-close:hover{background:#E3E5E1}
+@media (max-width:760px){.cp[open]{margin:auto auto 0;width:100%;border-radius:16px 16px 0 0}.cp-body{padding-bottom:calc(18px + env(safe-area-inset-bottom,0px))}}
+.tq{display:flex;gap:6px;flex-wrap:wrap;margin-top:2px}
+.tq button{font:inherit;font-size:14px;font-weight:600;border:1.5px solid #9FB6E0;background:transparent;color:#FFFFFF;border-radius:999px;padding:4px 12px;min-height:34px;cursor:pointer}
+.tq button.on{background:#FFFFFF;color:#18202B;border-color:#FFFFFF}
+.lang-sw{order:5;display:flex;align-items:center;gap:4px;flex:none;position:relative}
+.lang-sw svg{position:absolute;left:8px;pointer-events:none;color:#3A4350}
+.lang-sw select{font:inherit;font-size:14px;font-weight:600;color:#18202B;background:#FFFFFF;border:1.5px solid #B9BDB6;border-radius:6px;min-height:38px;padding:4px 8px 4px 28px;cursor:pointer}
+.tabs{order:4}.menu-btn{order:6}
+.hwrap > a:first-child{margin-right:auto;min-width:0}
+.hwrap > a:first-child > span{min-width:0}
+.hwrap > a:first-child > span > span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.i18n-note{display:none}
+html:not([lang="th"]) .i18n-note{display:block}
+@media (max-width:860px){.hwrap{gap:8px}}
+@media (max-width:430px){.hwrap{padding-left:12px;padding-right:12px}.hwrap > a:first-child span span:first-child{font-size:15px !important}.menu-btn{padding:4px 10px}.menu-btn .mb-txt{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}}
+.callbar{display:none}
+@media (max-width:760px){
+.callbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:50;gap:6px;padding:6px 8px calc(6px + env(safe-area-inset-bottom,0px));background:rgba(255,255,255,.97);border-top:1px solid #D3D5D0;box-shadow:0 -4px 16px rgba(24,32,43,.10);font-family:'IBM Plex Sans Thai','Noto Sans Thai',Tahoma,sans-serif}
+.callbar a{flex:1;display:flex;align-items:center;justify-content:center;gap:6px;min-height:44px;border-radius:8px;font-weight:600;font-size:15px;text-decoration:none}
+.callbar .call{background:#B4440E;color:#FFFFFF}
+.callbar .book{background:#18202B;color:#FFFFFF}
+.callbar .calc{background:#FFFFFF;color:#18202B;border:1.5px solid #18202B}
+.callbar .line{background:#06C755;color:#FFFFFF}
+.callbar a:hover{color:inherit;filter:brightness(1.08)}
+.callbar a[aria-current="page"]{background:#EEEFEC;color:#4A5361;border:1.5px solid #D3D5D0}
+body{padding-bottom:calc(58px + env(safe-area-inset-bottom,0px))}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+<style>
+.line-fab{position:fixed;right:22px;bottom:22px;z-index:60;display:flex;align-items:center;gap:10px;padding:10px 20px 10px 12px;border-radius:999px;background:#06C755;color:#FFFFFF;text-decoration:none;font-family:'IBM Plex Sans Thai','Noto Sans Thai',Tahoma,sans-serif;box-shadow:0 6px 20px rgba(24,32,43,.22);transition:transform .15s,box-shadow .15s}
+.line-fab:hover{color:#FFFFFF;transform:translateY(-2px);box-shadow:0 10px 26px rgba(24,32,43,.28)}
+.line-fab:focus-visible{outline:3px solid #18202B;outline-offset:3px}
+.line-fab .lf-t{display:flex;flex-direction:column;line-height:1.2}
+.line-fab strong{font-size:16px;font-weight:700}
+.line-fab small{font-size:12.5px;opacity:.92}
+@media (max-width:760px){.line-fab{display:none}}
+@media print{.line-fab{display:none}}
+.is-admin .line-fab{display:none}
+</style>
+</head>
+<body>
+<div style="font-family: 'IBM Plex Sans Thai', 'Noto Sans Thai', Tahoma, sans-serif; color: #18202B; background: #EEEFEC; line-height: 1.6; font-size: 17px">
+
+<header class="site-header">
+<div class="hwrap">
+<a href="index.html" style="display: flex; align-items: center; gap: 10px; text-decoration: none; color: #18202B">
+<img src="images/logo-mark.webp" alt="" width="33" height="21" style="height: 21px; width: auto; display: block">
+<span style="display: flex; flex-direction: column; line-height: 1.15"><span style="font-family: 'Chakra Petch', sans-serif; font-weight: 700; font-size: 17px">พันธุ์ทองรุ่งเรือง (1996)</span><span style="font-size: 12px; color: #4A5361">คอนกรีตผสมเสร็จ อ่างทอง</span></span>
+</a>
+<label class="lang-sw" data-noi18n><svg width="15" height="15" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/></svg><select id="lang-sel" aria-label="ภาษา / Language / 语言"><option value="th">ไทย</option><option value="en">EN</option><option value="zh">中文</option></select></label>
+<button type="button" class="menu-btn" id="menu-btn" aria-expanded="false" aria-controls="mainnav"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span class="mb-txt">เมนู</span></button>
+<nav id="mainnav" class="tabs" aria-label="เมนูหลัก">
+<a class="tab" href="index.html#top">หน้าแรก</a>
+<a class="tab" href="index.html#products">สินค้าและราคา</a>
+<a class="tab active" href="calculator.html" aria-current="page">คำนวณคอนกรีต</a>
+<a class="tab" href="booking.html">จองคิว</a>
+<a class="tab" href="index.html#plant">แพลนท์ของเรา</a>
+<a class="tab" href="index.html#projects">ผลงาน</a>
+<a class="tab" href="index.html#branches">สาขา/ติดต่อ</a>
+<a class="tab-call" href="tel:0892216221" data-pick>โทรสั่งคอนกรีต</a>
+</nav>
+</div>
+</header>
+
+<main>
+<nav aria-label="ตำแหน่งหน้า" style="max-width: 1200px; margin: 0 auto; padding: 20px 24px 0; font-size: 15px; color: #4A5361"><a href="index.html" style="padding: 6px 0">หน้าแรก</a> <span aria-hidden="true">›</span> คำนวณคอนกรีต</nav>
+<section id="calc" style="max-width: 1200px; margin: 0 auto; padding: 32px 24px 0">
+<div style="background: #1E4E9E; color: #FFFFFF; border-radius: 14px; padding: 40px clamp(20px, 4vw, 48px); display: flex; flex-wrap: wrap; gap: 40px">
+<div style="flex: 1 1 440px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
+<h1 style="margin: 0; font-family: 'Chakra Petch', sans-serif; font-size: clamp(32px, 4.5vw, 44px); line-height: 1.2">คำนวณปริมาณคอนกรีต</h1>
+<p style="margin: 0; color: #DCE5F5">ใส่ขนาดงาน แล้วดูว่าต้องสั่งกี่คิว</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px" role="group" aria-label="ประเภทงาน">
+<button type="button" id="btn-slab" data-mode="slab" aria-pressed="true" class="mode on">พื้น / ลาน / ถนน</button>
+<button type="button" id="btn-col" data-mode="col" aria-pressed="false" class="mode">เสา / คาน / ฐานราก</button>
+</div>
+
+<div id="f-slab">
+<div style="display: flex; flex-wrap: wrap; gap: 16px">
+<label style="flex: 1 1 140px; display: flex; flex-direction: column; gap: 6px; font-size: 15px">ความยาว (เมตร)<input type="number" inputmode="decimal" min="0" step="0.1" id="in-L" value="10" style="font: inherit; font-size: 20px; padding: 12px 14px; border-radius: 6px; border: 0; color: #18202B; background: #FFFFFF; min-height: 48px; box-sizing: border-box; width: 100%"></label>
+<label style="flex: 1 1 140px; display: flex; flex-direction: column; gap: 6px; font-size: 15px">ความกว้าง (เมตร)<input type="number" inputmode="decimal" min="0" step="0.1" id="in-W" value="4" style="font: inherit; font-size: 20px; padding: 12px 14px; border-radius: 6px; border: 0; color: #18202B; background: #FFFFFF; min-height: 48px; box-sizing: border-box; width: 100%"></label>
+<label style="flex: 1 1 140px; display: flex; flex-direction: column; gap: 6px; font-size: 15px">ความหนา (ซม.)<input type="number" inputmode="decimal" min="0" step="1" id="in-T" value="10" style="font: inherit; font-size: 20px; padding: 12px 14px; border-radius: 6px; border: 0; color: #18202B; background: #FFFFFF; min-height: 48px; box-sizing: border-box; width: 100%"><span class="tq" role="group" aria-label="ความหนาที่ใช้บ่อย"><button type="button" data-t="8">8</button><button type="button" data-t="10">10</button><button type="button" data-t="12">12</button><button type="button" data-t="15">15</button></span></label>
+</div>
+</div>
+
+<div id="f-col" hidden>
+<div style="display: flex; flex-wrap: wrap; gap: 16px">
+<label style="flex: 1 1 120px; display: flex; flex-direction: column; gap: 6px; font-size: 15px">หน้ากว้าง (ซม.)<input type="number" inputmode="decimal" min="0" step="1" id="in-A" value="20" style="font: inherit; font-size: 20px; padding: 12px 14px; border-radius: 6px; border: 0; color: #18202B; background: #FFFFFF; min-height: 48px; box-sizing: border-box; width: 100%"></label>
+<label style="flex: 1 1 120px; display: flex; flex-direction: column; gap: 6px; font-size: 15px">หน้าลึก (ซม.)<input type="number" inputmode="decimal" min="0" step="1" id="in-B" value="20" style="font: inherit; font-size: 20px; padding: 12px 14px; border-radius: 6px; border: 0; color: #18202B; background: #FFFFFF; min-height: 48px; box-sizing: border-box; width: 100%"></label>
+<label style="flex: 1 1 120px; display: flex; flex-direction: column; gap: 6px; font-size: 15px">ความยาว/สูง (เมตร)<input type="number" inputmode="decimal" min="0" step="0.1" id="in-H" value="3" style="font: inherit; font-size: 20px; padding: 12px 14px; border-radius: 6px; border: 0; color: #18202B; background: #FFFFFF; min-height: 48px; box-sizing: border-box; width: 100%"></label>
+<label style="flex: 1 1 120px; display: flex; flex-direction: column; gap: 6px; font-size: 15px">จำนวน (ต้น)<input type="number" inputmode="numeric" min="1" step="1" id="in-N" value="8" style="font: inherit; font-size: 20px; padding: 12px 14px; border-radius: 6px; border: 0; color: #18202B; background: #FFFFFF; min-height: 48px; box-sizing: border-box; width: 100%"></label>
+</div>
+</div>
+
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 15px; max-width: 220px">เผื่อหกหล่น (%)<input type="number" inputmode="decimal" min="0" max="30" step="1" id="in-X" value="5" style="font: inherit; font-size: 20px; padding: 12px 14px; border-radius: 6px; border: 0; color: #18202B; background: #FFFFFF; min-height: 48px; box-sizing: border-box; width: 100%"></label>
+</div>
+
+<div aria-live="polite" style="flex: 1 1 320px; min-width: 0; background: #FFFFFF; color: #18202B; border-radius: 10px; padding: 28px; display: flex; flex-direction: column; gap: 14px; align-self: stretch">
+<span style="font-size: 15px; color: #4A5361">ควรสั่งประมาณ</span>
+<div style="display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap"><span style="font-family: 'Chakra Petch', sans-serif; font-weight: 700; font-size: 84px; line-height: 1"><span id="r-order">0</span></span><span style="font-family: 'Chakra Petch', sans-serif; font-weight: 600; font-size: 28px">คิว</span></div>
+<span style="font-size: 15px; color: #4A5361">ปริมาตรจริง <span id="r-vol">0</span> ลบ.ม. รวมเผื่อแล้ว <span id="r-volx">0</span> ลบ.ม. (ปัดขึ้นทีละครึ่งคิว)</span>
+<div style="border-top: 1px solid #E3E5E1; padding-top: 14px; font-size: 16px; font-weight: 500; " id="r-note"></div>
+<a href="tel:0892216221" data-pick style="margin-top: auto; background: #B4440E; color: #FFFFFF; text-decoration: none; padding: 14px 20px; border-radius: 6px; font-weight: 600; text-align: center; font-size: 18px">โทรสั่งจำนวนนี้</a>
+<a id="book-link" href="booking.html" style="background: #FFFFFF; color: #18202B; text-decoration: none; padding: 12px 20px; border-radius: 6px; font-weight: 600; text-align: center; font-size: 17px; border: 2px solid #18202B">จองคิวจำนวนนี้</a>
+<span style="font-size: 13px; color: #4A5361">1 คิว = 1 ลูกบาศก์เมตร ผลคำนวณเป็นค่าประมาณ</span>
+</div>
+</div>
+</section>
+<section style="max-width: 1200px; margin: 0 auto; padding: 56px 24px 0; display: flex; flex-direction: column; gap: 18px">
+<h2 style="margin: 0; font-family: 'Chakra Petch', sans-serif; font-size: 30px; line-height: 1.2">วัดขนาดอย่างไรให้แม่น</h2>
+<div style="display: flex; flex-wrap: wrap; gap: 16px">
+<div style="flex: 1 1 280px; background: #FFFFFF; border: 1px solid #D3D5D0; border-radius: 10px; padding: 22px; display: flex; flex-direction: column; gap: 6px"><h3 style="margin: 0; font-family: 'Chakra Petch', sans-serif; font-size: 21px">พื้น ลาน ถนน</h3><p style="margin: 0; color: #3A4350">วัดความกว้างและความยาวเป็นเมตร ส่วนความหนาวัดเป็นเซนติเมตร ถ้าพื้นมีหลายส่วน ให้คำนวณทีละส่วนแล้วรวมกัน</p></div>
+<div style="flex: 1 1 280px; background: #FFFFFF; border: 1px solid #D3D5D0; border-radius: 10px; padding: 22px; display: flex; flex-direction: column; gap: 6px"><h3 style="margin: 0; font-family: 'Chakra Petch', sans-serif; font-size: 21px">เสา คาน ฐานราก</h3><p style="margin: 0; color: #3A4350">ใส่หน้าตัดเป็นเซนติเมตร ความยาวหรือความสูงเป็นเมตร แล้วใส่จำนวนต้นที่ขนาดเท่ากัน ขนาดต่างกันให้คำนวณแยก</p></div>
+<div style="flex: 1 1 280px; background: #FFFFFF; border: 1px solid #D3D5D0; border-radius: 10px; padding: 22px; display: flex; flex-direction: column; gap: 6px"><h3 style="margin: 0; font-family: 'Chakra Petch', sans-serif; font-size: 21px">เผื่อไว้เท่าไรดี</h3><p style="margin: 0; color: #3A4350">ทั่วไปเผื่อ 5–10% สำหรับคอนกรีตที่หกหล่นและพื้นดินไม่เรียบ ก่อนสั่งจริงควรให้ช่างหรือวิศวกรตรวจขนาดอีกครั้ง</p></div>
+</div>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; padding: 22px; background: #18202B; color: #FFFFFF; border-radius: 10px">
+<span style="flex: 1 1 260px">ได้ตัวเลขแล้ว โทรสั่งหรือสอบถามราคาได้เลย</span>
+<a href="tel:0892216221" data-pick style="background: #B4440E; color: #FFFFFF; text-decoration: none; padding: 12px 22px; border-radius: 6px; font-weight: 600">โทรสั่ง / สอบถาม</a>
+<a href="index.html#products" style="color: #C9D8F5; padding: 8px 0">ดูกำลังอัดคอนกรีต</a>
+</div>
+</section>
+</main>
+
+<footer style="margin-top: 72px; border-top: 1px solid #D3D5D0; background: #FFFFFF">
+<div style="max-width: 1200px; margin: 0 auto; padding: 28px 24px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; font-size: 15px; color: #4A5361">
+<span style="display: flex; align-items: center; gap: 16px; flex-wrap: wrap"><img src="images/logo-full.webp" alt="บริษัท พันธุ์ทองรุ่งเรือง (1996) จำกัด" width="136" height="96" style="height: 96px; width: auto; display: block"><span>บริษัท พันธุ์ทองรุ่งเรือง (1996) จำกัด ผลิตและจำหน่ายคอนกรีตผสมเสร็จและวัสดุก่อสร้าง จังหวัดอ่างทอง • เปิดทุกวัน 08:00–17:00</span></span>
+<span style="display: flex; flex-wrap: wrap; gap: 4px 20px; align-items: center"><a href="privacy.html" style="padding: 4px 0">นโยบายความเป็นส่วนตัว</a><a href="#" style="padding: 4px 0">กลับขึ้นด้านบน</a></span>
+</div>
+</footer>
+
+</div>
+<dialog id="callpick" class="cp" aria-labelledby="cp-title">
+<div class="cp-body">
+<h2 id="cp-title">เลือกเบอร์ที่ต้องการโทร</h2>
+<p class="cp-hours">เปิดทุกวัน 08:00–17:00</p>
+<a class="cp-num" href="tel:0892216221"><span class="cp-ic"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg></span><span class="cp-txt"><strong>089-221-6221</strong><small>มือถือ</small></span></a>
+<a class="cp-num" href="tel:035612345"><span class="cp-ic"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg></span><span class="cp-txt"><strong>035-612-345</strong><small>สำนักงาน</small></span></a>
+<a class="cp-num" href="tel:0978736666"><span class="cp-ic"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg></span><span class="cp-txt"><strong>097-873-6666</strong><small>มือถือ</small></span></a>
+<button type="button" class="cp-close">ยกเลิก</button>
+</div>
+</dialog>
+<a class="line-fab" href="https://lin.ee/pB8bsdM" target="_blank" rel="noopener" aria-label="แชตกับเจ้าหน้าที่ทาง LINE"><svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12 3C6.5 3 2 6.6 2 11c0 3.9 3.5 7.2 8.3 7.9.3.1.8.2.9.5.1.3.1.7 0 1l-.1.9c0 .3-.2 1 .9.6 1.1-.5 6-3.5 8.2-6.1C21.6 14.3 22 12.7 22 11c0-4.4-4.5-8-10-8zM8.3 13.4H6.4c-.3 0-.5-.2-.5-.5V9.1c0-.3.2-.5.5-.5s.5.2.5.5v3.3h1.4c.3 0 .5.2.5.5s-.2.5-.5.5zm2-.5c0 .3-.2.5-.5.5s-.5-.2-.5-.5V9.1c0-.3.2-.5.5-.5s.5.2.5.5v3.8zm4.6 0c0 .2-.1.4-.3.5h-.2c-.2 0-.3-.1-.4-.2l-2-2.6v2.3c0 .3-.2.5-.5.5s-.5-.2-.5-.5V9.1c0-.2.1-.4.3-.5h.2c.2 0 .3.1.4.2l2 2.6V9.1c0-.3.2-.5.5-.5s.5.2.5.5v3.8zm3.1-2.4c.3 0 .5.2.5.5s-.2.5-.5.5h-1.4v.9h1.4c.3 0 .5.2.5.5s-.2.5-.5.5h-1.9c-.3 0-.5-.2-.5-.5V9.1c0-.3.2-.5.5-.5H18c.3 0 .5.2.5.5s-.2.5-.5.5h-1.4v.9H18z"/></svg><span class="lf-t"><strong>แชตกับเรา</strong><small>ตอบทาง LINE 08:00–17:00 น.</small></span></a>
+<div class="callbar" role="region" aria-label="ติดต่อด่วน">
+<a class="call" href="tel:0892216221" data-pick><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg><span>โทรสั่ง</span></a>
+<a class="book" href="booking.html"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg><span>จองคิว</span></a>
+<a class="line" href="https://lin.ee/pB8bsdM" target="_blank" rel="noopener" aria-label="เพิ่มเพื่อน LINE Official Account ของบริษัท"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12 3C6.5 3 2 6.6 2 11c0 3.9 3.5 7.2 8.3 7.9.3.1.8.2.9.5.1.3.1.7 0 1l-.1.9c0 .3-.2 1 .9.6 1.1-.5 6-3.5 8.2-6.1C21.6 14.3 22 12.7 22 11c0-4.4-4.5-8-10-8zM8.3 13.4H6.4c-.3 0-.5-.2-.5-.5V9.1c0-.3.2-.5.5-.5s.5.2.5.5v3.3h1.4c.3 0 .5.2.5.5s-.2.5-.5.5zm2-.5c0 .3-.2.5-.5.5s-.5-.2-.5-.5V9.1c0-.3.2-.5.5-.5s.5.2.5.5v3.8zm4.6 0c0 .2-.1.4-.3.5h-.2c-.2 0-.3-.1-.4-.2l-2-2.6v2.3c0 .3-.2.5-.5.5s-.5-.2-.5-.5V9.1c0-.2.1-.4.3-.5h.2c.2 0 .3.1.4.2l2 2.6V9.1c0-.3.2-.5.5-.5s.5.2.5.5v3.8zm3.1-2.4c.3 0 .5.2.5.5s-.2.5-.5.5h-1.4v.9h1.4c.3 0 .5.2.5.5s-.2.5-.5.5h-1.9c-.3 0-.5-.2-.5-.5V9.1c0-.3.2-.5.5-.5H18c.3 0 .5.2.5.5s-.2.5-.5.5h-1.4v.9H18z"/></svg><span>แอดไลน์</span></a>
+</div>
+<script src="i18n.js"></script>
+<script>
+(function(){
+  var mode='slab';
+  function num(id){var x=parseFloat(document.getElementById('in-'+id).value);return isFinite(x)&&x>0?x:0;}
+  function fmt(v){return v.toLocaleString('th-TH',{minimumFractionDigits:0,maximumFractionDigits:2});}
+  function calc(){
+    var base = mode==='slab'
+      ? num('L')*num('W')*(num('T')/100)
+      : (num('A')/100)*(num('B')/100)*num('H')*Math.max(1,Math.round(num('N')));
+    var withX = base*(1+Math.min(num('X'),30)/100);
+    var order = withX>0 ? Math.ceil(withX*2)/2 : 0;
+    document.getElementById('r-order').textContent=fmt(order);
+    var bl=document.getElementById('book-link'); if(bl) bl.href='booking.html'+(order>0?'?qty='+order:'');
+    document.getElementById('r-vol').textContent=fmt(base);
+    document.getElementById('r-volx').textContent=fmt(withX);
+    var n=document.getElementById('r-note');
+    if(order===0){n.textContent='ใส่ขนาดงานเพื่อดูผล';n.style.color='#4A5361';}
+    else if(order>=2){n.textContent='ถึงขั้นต่ำ 2 คิว เข้าเงื่อนไขจัดส่งฟรี (ตามเงื่อนไขบริษัท)';n.style.color='#1E4E9E';}
+    else{n.textContent='ต่ำกว่า 2 คิว โทรสอบถามค่าจัดส่ง';n.style.color='#B4440E';}
+  }
+  function setMode(m){
+    mode=m;
+    var s=document.getElementById('btn-slab'),c=document.getElementById('btn-col');
+    s.classList.toggle('on',m==='slab');c.classList.toggle('on',m==='col');
+    s.setAttribute('aria-pressed',m==='slab');c.setAttribute('aria-pressed',m==='col');
+    document.getElementById('f-slab').hidden=m!=='slab';
+    document.getElementById('f-col').hidden=m!=='col';
+    calc();
+  }
+  document.getElementById('btn-slab').addEventListener('click',function(){setMode('slab');});
+  document.getElementById('btn-col').addEventListener('click',function(){setMode('col');});
+  document.querySelectorAll('#calc input').forEach(function(i){i.addEventListener('input',calc);});
+  calc();
+})();
+(function(){
+  var btn=document.getElementById('menu-btn'),nav=document.getElementById('mainnav');
+  function close(){nav.classList.remove('open');btn.setAttribute('aria-expanded','false');}
+  btn.addEventListener('click',function(){var o=nav.classList.toggle('open');btn.setAttribute('aria-expanded',o);});
+  nav.querySelectorAll('a').forEach(function(a){a.addEventListener('click',close);});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')close();});
+  document.addEventListener('click',function(e){if(!nav.contains(e.target)&&!btn.contains(e.target))close();});
+})();
+
+(function(){
+  var d=document.getElementById('callpick');
+  if(!d||typeof d.showModal!=='function')return;
+  document.querySelectorAll('[data-pick]').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();d.showModal();});});
+  d.querySelector('.cp-close').addEventListener('click',function(){d.close();});
+  d.addEventListener('click',function(e){if(e.target===d)d.close();});
+})();
+
+(function(){
+  var t=document.getElementById('in-T'); if(!t) return;
+  var g=document.querySelector('.tq');
+  function sync(){ Array.prototype.forEach.call(g.querySelectorAll('button'),function(b){ var on=b.getAttribute('data-t')===String(parseFloat(t.value)); b.classList.toggle('on',on); b.setAttribute('aria-pressed',on); }); }
+  g.addEventListener('click',function(e){ var b=e.target.closest('button'); if(!b) return; t.value=b.getAttribute('data-t'); t.dispatchEvent(new Event('input',{bubbles:true})); sync(); });
+  t.addEventListener('input',sync); sync();
+})();
+</script>
+</body>
+</html>
