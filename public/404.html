@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<script>try{var l=new URLSearchParams(location.search).get('lang')||localStorage.getItem('ptr_lang');if(l==='en'||l==='zh'){document.documentElement.lang=l==='zh'?'zh-Hans':'en';document.documentElement.className+=' i18n-wait';setTimeout(function(){document.documentElement.classList.remove('i18n-wait')},2500);}}catch(e){}</script>
+<style>.i18n-wait body{opacity:0}</style>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ไม่พบหน้านี้ | พันธุ์ทองรุ่งเรือง</title>
+<meta name="robots" content="noindex">
+<link rel="icon" type="image/png" href="/images/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=IBM+Plex+Sans+Thai:wght@400;500;600&display=swap">
+<style>
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#EEEFEC}
+img{max-width:100%}
+a{color:#1E4E9E}a:hover{color:#163A77}
+input:focus-visible,a:focus-visible,button:focus-visible{outline:3px solid #1E4E9E;outline-offset:2px}
+#calc input:focus-visible,#calc button:focus-visible{outline-color:#FFFFFF}
+.mode{font:inherit;font-weight:600;font-size:16px;padding:12px 18px;min-height:48px;border-radius:6px;cursor:pointer;background:transparent;color:#FFFFFF;border:2px solid #9FB6E0}
+.mode.on{background:#FFFFFF;color:#18202B;border-color:#FFFFFF}
+[hidden]{display:none!important}
+.site-header{position:sticky;top:0;z-index:40;background:#FFFFFF;border-bottom:1px solid #D3D5D0}
+.hwrap{max-width:1200px;margin:0 auto;padding:4px 20px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.tabs{display:flex;align-items:center;gap:0;font-size:14.5px}
+.tab{position:relative;color:#18202B;text-decoration:none;padding:9px 10px;border-radius:6px;font-weight:500}
+.tab:hover{background:#EEEFEC;color:#18202B}
+.tab.active{color:#1E4E9E;font-weight:600}
+.tab.active::after{content:"";position:absolute;left:10px;right:10px;bottom:3px;height:3px;border-radius:2px;background:#1E4E9E}
+.tab-call{margin-left:8px;background:#B4440E;color:#FFFFFF;text-decoration:none;padding:7px 14px;font-size:14.5px;border-radius:6px;font-weight:600;white-space:nowrap}
+.tab-call:hover{color:#FFFFFF;background:#9A3A0C}
+.menu-btn{display:none;align-items:center;gap:6px;min-height:38px;padding:4px 12px;border:1.5px solid #18202B;border-radius:6px;background:#FFFFFF;color:#18202B;font:inherit;font-weight:600;font-size:14.5px;cursor:pointer}
+section[id]{scroll-margin-top:60px}
+@media (max-width:860px){
+.menu-btn{display:flex}
+.tabs{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;gap:0;background:#FFFFFF;border-bottom:1px solid #D3D5D0;box-shadow:0 10px 20px rgba(24,32,43,.10);padding:6px 16px 14px}
+.tabs.open{display:flex}
+.tab{padding:11px 10px;font-size:15.5px;border-bottom:1px solid #EEEFEC;border-radius:0}
+.tab.active{background:#EEF3FB}
+.tab.active::after{left:0;right:auto;top:8px;bottom:8px;width:4px;height:auto}
+.tab-call{margin:10px 0 0;text-align:center;padding:11px}
+}
+.cp{border:0;padding:0;border-radius:14px;width:min(400px,calc(100% - 32px));max-width:none;background:#FFFFFF;color:#18202B;box-shadow:0 20px 50px rgba(24,32,43,.25);font-family:'IBM Plex Sans Thai','Noto Sans Thai',Tahoma,sans-serif}
+.cp::backdrop{background:rgba(24,32,43,.55)}
+.cp-body{padding:22px 20px 18px;display:flex;flex-direction:column;gap:10px}
+.cp h2{margin:0 0 6px;font-family:'Chakra Petch',sans-serif;font-size:21px}
+.cp-num{display:flex;align-items:center;gap:14px;padding:12px 14px;border:1.5px solid #D3D5D0;border-radius:10px;text-decoration:none;color:#18202B;min-height:56px}
+.cp-num:hover{border-color:#B4440E;background:#FBF3EE;color:#18202B}
+.cp-ic{flex:none;width:38px;height:38px;border-radius:50%;background:#B4440E;color:#FFFFFF;display:flex;align-items:center;justify-content:center}
+.cp-ic svg{width:18px;height:18px}
+.cp-txt{display:flex;flex-direction:column;line-height:1.25}
+.cp-txt strong{font-family:'Chakra Petch',sans-serif;font-size:21px;letter-spacing:.01em}
+.cp-txt small{font-size:13.5px;color:#4A5361}
+.cp-close{margin-top:4px;min-height:46px;border:0;border-radius:10px;background:#EEEFEC;color:#18202B;font:inherit;font-weight:600;font-size:16px;cursor:pointer}
+.cp-close:hover{background:#E3E5E1}
+@media (max-width:760px){.cp[open]{margin:auto auto 0;width:100%;border-radius:16px 16px 0 0}.cp-body{padding-bottom:calc(18px + env(safe-area-inset-bottom,0px))}}
+.callbar{display:none}
+@media (max-width:760px){
+.callbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:50;gap:6px;padding:6px 10px calc(6px + env(safe-area-inset-bottom,0px));background:rgba(255,255,255,.97);border-top:1px solid #D3D5D0;box-shadow:0 -4px 16px rgba(24,32,43,.10);font-family:'IBM Plex Sans Thai','Noto Sans Thai',Tahoma,sans-serif}
+.callbar a{display:flex;align-items:center;justify-content:center;gap:6px;min-height:42px;border-radius:7px;font-weight:600;font-size:15px;text-decoration:none}
+.callbar .call{flex:2;background:#B4440E;color:#FFFFFF}
+.callbar .call:hover{color:#FFFFFF}
+.callbar .calc{flex:1;background:#FFFFFF;color:#18202B;border:2px solid #18202B}
+body{padding-bottom:calc(56px + env(safe-area-inset-bottom,0px))}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body style="font-family: 'IBM Plex Sans Thai', 'Noto Sans Thai', Tahoma, sans-serif; color: #18202B; background: #EEEFEC; line-height: 1.6; margin: 0">
+<main style="min-height: 100vh; min-height: 100dvh; box-sizing: border-box; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 32px 20px; gap: 14px">
+<a href="/"><img src="/images/logo-full.webp" alt="บริษัท พันธุ์ทองรุ่งเรือง (1996) จำกัด" width="896" height="632" style="width: 180px; height: auto; display: block"></a>
+<p style="margin: 12px 0 0; font-family: 'Chakra Petch', sans-serif; font-weight: 700; font-size: 72px; line-height: 1; color: #B9BDB6">404</p>
+<h1 style="margin: 0; font-family: 'Chakra Petch', sans-serif; font-size: clamp(26px, 5vw, 34px); line-height: 1.25">ไม่พบหน้าที่คุณกำลังหา</h1>
+<p style="margin: 0; color: #3A4350; max-width: 30em">ลิงก์อาจพิมพ์ผิดหรือหน้านี้ถูกย้ายแล้ว ลองไปที่หน้าด้านล่าง หรือโทรหาเราได้เลย</p>
+<div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-top: 8px">
+<a href="/" style="background: #18202B; color: #FFFFFF; text-decoration: none; padding: 13px 22px; border-radius: 8px; font-weight: 600">กลับหน้าแรก</a>
+<a href="/booking.html" style="background: #FFFFFF; color: #18202B; text-decoration: none; padding: 13px 22px; border-radius: 8px; font-weight: 600; border: 2px solid #18202B">จองคิว</a>
+<a href="/calculator.html" style="background: #FFFFFF; color: #18202B; text-decoration: none; padding: 13px 22px; border-radius: 8px; font-weight: 600; border: 2px solid #18202B">คำนวณคอนกรีต</a>
+</div>
+<p style="margin: 10px 0 0; font-size: 16px">เปิดทุกวัน 08:00–17:00 • โทร <a href="tel:0892216221">089-221-6221</a> • <a href="tel:035612345">035-612-345</a> • <a href="tel:0978736666">097-873-6666</a></p>
+</main>
+<script src="/i18n.js"></script>
+</body>
+</html>

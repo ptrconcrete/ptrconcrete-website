@@ -1,0 +1,1874 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<script>try{var l=new URLSearchParams(location.search).get('lang')||localStorage.getItem('ptr_lang');if(l==='en'||l==='zh'){document.documentElement.lang=l==='zh'?'zh-Hans':'en';document.documentElement.className+=' i18n-wait';setTimeout(function(){document.documentElement.classList.remove('i18n-wait')},2500);}}catch(e){}</script>
+<style>.i18n-wait body{opacity:0}</style>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>จองคิวเทคอนกรีต | พันธุ์ทองรุ่งเรือง อ่างทอง</title>
+<meta name="description" content="จองคิวคอนกรีตผสมเสร็จออนไลน์ กรอกจำนวนคิว ที่อยู่หน้างาน และเบอร์โทร เจ้าหน้าที่โทรยืนยัน ดูประวัติการจองด้วยเบอร์โทร พันธุ์ทองรุ่งเรือง อ่างทอง">
+<meta property="og:title" content="พันธุ์ทองรุ่งเรือง คอนกรีตผสมเสร็จ อ่างทอง">
+<meta property="og:description" content="คอนกรีตผสมเสร็จ ส่งถึงหน้างานทั่วอ่างทอง โทร 089-221-6221">
+<meta property="og:image" content="images/plant3.jpg">
+<link rel="icon" type="image/png" href="images/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=IBM+Plex+Sans+Thai:wght@400;500;600&display=swap">
+<style>
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#EEEFEC}
+img{max-width:100%}
+a{color:#1E4E9E}a:hover{color:#163A77}
+input:focus-visible,a:focus-visible,button:focus-visible{outline:3px solid #1E4E9E;outline-offset:2px}
+#calc input:focus-visible,#calc button:focus-visible{outline-color:#FFFFFF}
+.mode{font:inherit;font-weight:600;font-size:16px;padding:12px 18px;min-height:48px;border-radius:6px;cursor:pointer;background:transparent;color:#FFFFFF;border:2px solid #9FB6E0}
+.mode.on{background:#FFFFFF;color:#18202B;border-color:#FFFFFF}
+[hidden]{display:none!important}
+.site-header{position:sticky;top:0;z-index:40;background:#FFFFFF;border-bottom:1px solid #D3D5D0}
+.hwrap{max-width:1200px;margin:0 auto;padding:4px 20px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.tabs{display:flex;align-items:center;gap:0;font-size:14.5px}
+.tab{position:relative;color:#18202B;text-decoration:none;padding:9px 10px;border-radius:6px;font-weight:500}
+.tab:hover{background:#EEEFEC;color:#18202B}
+.tab.active{color:#1E4E9E;font-weight:600}
+.tab.active::after{content:"";position:absolute;left:10px;right:10px;bottom:3px;height:3px;border-radius:2px;background:#1E4E9E}
+.tab-call{margin-left:8px;background:#B4440E;color:#FFFFFF;text-decoration:none;padding:7px 14px;font-size:14.5px;border-radius:6px;font-weight:600;white-space:nowrap}
+.tab-call:hover{color:#FFFFFF;background:#9A3A0C}
+.menu-btn{display:none;align-items:center;gap:6px;min-height:38px;padding:4px 12px;border:1.5px solid #18202B;border-radius:6px;background:#FFFFFF;color:#18202B;font:inherit;font-weight:600;font-size:14.5px;cursor:pointer}
+section[id]{scroll-margin-top:60px}
+@media (max-width:1240px){
+.menu-btn{display:flex}
+.tabs{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;gap:0;background:#FFFFFF;border-bottom:1px solid #D3D5D0;box-shadow:0 10px 20px rgba(24,32,43,.10);padding:6px 16px 14px}
+.tabs.open{display:flex}
+.tab{padding:11px 10px;font-size:15.5px;border-bottom:1px solid #EEEFEC;border-radius:0}
+.tab.active{background:#EEF3FB}
+.tab.active::after{left:0;right:auto;top:8px;bottom:8px;width:4px;height:auto}
+.tab-call{margin:10px 0 0;text-align:center;padding:11px}
+}
+.cp{border:0;padding:0;border-radius:14px;width:min(400px,calc(100% - 32px));max-width:none;background:#FFFFFF;color:#18202B;box-shadow:0 20px 50px rgba(24,32,43,.25);font-family:'IBM Plex Sans Thai','Noto Sans Thai',Tahoma,sans-serif}
+.cp::backdrop{background:rgba(24,32,43,.55)}
+.cp-body{padding:22px 20px 18px;display:flex;flex-direction:column;gap:10px}
+.cp-hours{margin:-8px 0 4px;font-size:14.5px;color:#4A5361}
+.cp h2{margin:0 0 6px;font-family:'Chakra Petch',sans-serif;font-size:21px}
+.cp-num{display:flex;align-items:center;gap:14px;padding:12px 14px;border:1.5px solid #D3D5D0;border-radius:10px;text-decoration:none;color:#18202B;min-height:56px}
+.cp-num:hover{border-color:#B4440E;background:#FBF3EE;color:#18202B}
+.cp-ic{flex:none;width:38px;height:38px;border-radius:50%;background:#B4440E;color:#FFFFFF;display:flex;align-items:center;justify-content:center}
+.cp-ic svg{width:18px;height:18px}
+.cp-txt{display:flex;flex-direction:column;line-height:1.25}
+.cp-txt strong{font-family:'Chakra Petch',sans-serif;font-size:21px;letter-spacing:.01em}
+.cp-txt small{font-size:13.5px;color:#4A5361}
+.cp-close{margin-top:4px;min-height:46px;border:0;border-radius:10px;background:#EEEFEC;color:#18202B;font:inherit;font-weight:600;font-size:16px;cursor:pointer}
+.cp-close:hover{background:#E3E5E1}
+@media (max-width:760px){.cp[open]{margin:auto auto 0;width:100%;border-radius:16px 16px 0 0}.cp-body{padding-bottom:calc(18px + env(safe-area-inset-bottom,0px))}}
+.bk-wrap{max-width:860px;margin:0 auto;padding:24px 24px 0;display:flex;flex-direction:column;gap:16px}
+.bk-h1{margin:0;font-family:'Chakra Petch',sans-serif;font-size:clamp(30px,4.5vw,42px);line-height:1.2}
+.bk-lead{margin:0;color:#3A4350}
+.bk-demo{background:#FFF4D6;border:1px solid #E6C66B;color:#5A4300;border-radius:8px;padding:12px 14px;font-size:15px}
+.bk-tabs{display:flex;gap:4px;background:#E3E5E1;padding:4px;border-radius:10px;align-self:flex-start;max-width:100%}
+.bk-tab{font:inherit;font-weight:600;font-size:16px;border:0;background:transparent;color:#3A4350;padding:10px 18px;border-radius:7px;cursor:pointer;min-height:44px}
+.bk-tab.on{background:#FFFFFF;color:#18202B;box-shadow:0 1px 3px rgba(24,32,43,.15)}
+.bk-panel{background:#FFFFFF;border:1px solid #D3D5D0;border-radius:12px;padding:clamp(18px,4vw,32px)}
+.bk-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 20px}
+.bk-f{display:flex;flex-direction:column;gap:6px;font-size:15px;font-weight:500;min-width:0}
+.bk-full{grid-column:1 / -1}
+.req{color:#B4440E}
+.bk-f input,.bk-f select,.bk-f textarea,.bk-maprow input{font:inherit;font-size:17px;font-weight:400;padding:11px 13px;border:1.5px solid #B9BDB6;border-radius:8px;background:#FFFFFF;color:#18202B;min-height:48px;width:100%;box-sizing:border-box}
+.bk-f textarea{resize:vertical}
+.bk-f input:focus,.bk-f select:focus,.bk-f textarea:focus,.bk-maprow input:focus{border-color:#1E4E9E;outline:2px solid #1E4E9E;outline-offset:0}
+.bk-f input[aria-invalid="true"],.bk-f textarea[aria-invalid="true"]{border-color:#B42318;background:#FFF6F5}
+.bk-maprow{display:flex;gap:8px;flex-wrap:wrap}
+.bk-maprow input{flex:1 1 240px}
+.bk-hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.bk-btn{font:inherit;font-weight:600;font-size:17px;border:0;border-radius:8px;background:#B4440E;color:#FFFFFF;padding:13px 26px;min-height:50px;cursor:pointer}
+.bk-btn:hover{background:#9A3A0C}
+.bk-btn:disabled{opacity:.6;cursor:wait}
+.bk-btn2{font:inherit;font-weight:600;font-size:15px;border:1.5px solid #18202B;border-radius:8px;background:#FFFFFF;color:#18202B;padding:10px 16px;min-height:48px;cursor:pointer}
+.bk-btn2:hover{background:#EEEFEC}
+.bk-actions{display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px;margin-top:6px}
+.bk-hint{color:#4A5361;font-size:14px;margin:0}
+.bk-err{color:#B42318;font-weight:500;margin:12px 0 0;min-height:0}
+.bk-err:empty{display:none}
+.bk-done{text-align:center;display:flex;flex-direction:column;align-items:center;gap:8px;padding:10px 0}
+.bk-done h2{margin:0;font-family:'Chakra Petch',sans-serif;font-size:28px}
+.bk-done p{margin:0}
+.bk-done .bk-actions{justify-content:center}
+.bk-check{width:56px;height:56px;border-radius:50%;background:#1E7A46;color:#FFFFFF;font-size:30px;display:flex;align-items:center;justify-content:center}
+.bk-id{font-family:'Chakra Petch',sans-serif;font-size:24px;letter-spacing:.03em}
+.bk-sum{color:#3A4350}
+.bk-hform{display:flex;flex-wrap:wrap;align-items:flex-end;gap:12px}
+.bk-hform .bk-f{flex:1 1 240px}
+.bk-list{display:flex;flex-direction:column;gap:12px;margin:18px 0 12px}
+.bk-item{border:1px solid #D3D5D0;border-radius:10px;padding:16px 18px;display:flex;flex-direction:column;gap:6px}
+.bk-item-top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px}
+.bk-item-id{font-family:'Chakra Petch',sans-serif;font-weight:700;font-size:18px}
+.bk-item-main{font-size:17px;font-weight:600}
+.bk-item-sub{color:#4A5361;font-size:15px}
+.bk-badge{font-size:14px;font-weight:600;padding:4px 12px;border-radius:999px;white-space:nowrap}
+.s-wait{background:#FFF1D6;color:#7A4B00}
+.s-ok{background:#E2EEFB;color:#163A77}
+.s-done{background:#DDF3E5;color:#155C33}
+.s-cancel{background:#EEEFEC;color:#4A5361}
+.bk-empty{text-align:center;color:#4A5361;padding:20px 0}
+@media (max-width:640px){.bk-grid{grid-template-columns:minmax(0,1fr)}.bk-tabs{align-self:stretch}.bk-tab{flex:1;padding:10px 8px}.bk-btn{width:100%}}
+.ad-top{position:sticky;top:0;z-index:30;background:#18202B;color:#FFFFFF}
+.ad-top-in{max-width:1200px;margin:0 auto;padding:10px 20px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.ad-brand{display:flex;align-items:center;gap:10px;font-family:'Chakra Petch',sans-serif;font-weight:700;font-size:18px}
+.ad-brand img{height:22px;width:auto;background:#FFFFFF;border-radius:4px;padding:3px 5px}
+.ad-top a,.ad-top button{color:#FFFFFF}
+.ad-link{font-size:14px;padding:8px 4px}
+.ad-out{font:inherit;font-size:14px;font-weight:600;background:transparent;border:1.5px solid #8A93A0;border-radius:6px;padding:7px 14px;cursor:pointer;min-height:38px}
+.ad-out:hover{border-color:#FFFFFF}
+.ad-wrap{max-width:1200px;margin:0 auto;padding:20px 20px 60px;display:flex;flex-direction:column;gap:16px}
+.ad-login{max-width:400px;margin:8vh auto 0;background:#FFFFFF;border:1px solid #D3D5D0;border-radius:14px;padding:28px;display:flex;flex-direction:column;gap:14px}
+.ad-login h1{margin:0;font-family:'Chakra Petch',sans-serif;font-size:26px}
+.ad-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.ad-stat{background:#FFFFFF;border:1px solid #D3D5D0;border-radius:10px;padding:14px 16px;display:flex;flex-direction:column;gap:2px;min-width:0}
+.ad-stat b{font-family:'Chakra Petch',sans-serif;font-size:28px;line-height:1.1}
+.ad-stat span{font-size:13.5px;color:#4A5361}
+.ad-stat.warn{border-color:#E6C66B;background:#FFFBEF}
+.ad-bar{background:#FFFFFF;border:1px solid #D3D5D0;border-radius:10px;padding:12px;display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.ad-chips{display:flex;flex-wrap:wrap;gap:6px}
+.ad-chip{font:inherit;font-size:14px;font-weight:600;border:1.5px solid #D3D5D0;background:#FFFFFF;color:#3A4350;border-radius:999px;padding:6px 14px;cursor:pointer;min-height:36px}
+.ad-chip.on{background:#18202B;border-color:#18202B;color:#FFFFFF}
+.ad-chip .n{opacity:.7;font-weight:500;margin-left:4px}
+.ad-bar select,.ad-bar input{font:inherit;font-size:15px;padding:8px 10px;border:1.5px solid #B9BDB6;border-radius:8px;min-height:40px;background:#FFFFFF;color:#18202B}
+.ad-bar input{flex:1 1 200px;min-width:0}
+.ad-refresh{font:inherit;font-size:14px;font-weight:600;border:1.5px solid #18202B;background:#FFFFFF;color:#18202B;border-radius:8px;padding:8px 14px;cursor:pointer;min-height:40px}
+.ad-meta{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;font-size:14px;color:#4A5361}
+.ad-list{display:flex;flex-direction:column;gap:10px}
+.ad-day{font-family:'Chakra Petch',sans-serif;font-weight:700;font-size:18px;margin:10px 0 0;display:flex;gap:10px;align-items:baseline}
+.ad-day small{font-family:'IBM Plex Sans Thai',sans-serif;font-weight:500;font-size:14px;color:#4A5361}
+.ad-card{background:#FFFFFF;border:1px solid #D3D5D0;border-left:5px solid #E6B54A;border-radius:10px;padding:14px 16px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 16px}
+.ad-card.st-ok{border-left-color:#1E4E9E}.ad-card.st-done{border-left-color:#1E7A46}.ad-card.st-cancel{border-left-color:#A0A6AE;opacity:.75}
+.ad-c-main{display:flex;flex-direction:column;gap:4px;min-width:0}
+.ad-c-qty{font-family:'Chakra Petch',sans-serif;font-weight:700;font-size:22px}
+.ad-c-qty span{font-family:'IBM Plex Sans Thai',sans-serif;font-weight:500;font-size:15px;color:#3A4350}
+.ad-c-line{font-size:15px;color:#18202B;overflow-wrap:anywhere}
+.ad-c-sub{font-size:13.5px;color:#4A5361}
+.ad-c-side{display:flex;flex-direction:column;align-items:flex-end;gap:8px}
+.ad-c-side select{font:inherit;font-size:14px;font-weight:600;padding:6px 8px;border:1.5px solid #B9BDB6;border-radius:8px;min-height:38px;background:#FFFFFF}
+.ad-c-acts{display:flex;flex-wrap:wrap;gap:6px;justify-content:flex-end}
+.ad-c-acts a{font-size:14px;font-weight:600;text-decoration:none;border:1.5px solid #D3D5D0;border-radius:8px;padding:6px 12px;color:#18202B;white-space:nowrap}
+.ad-c-acts a:hover{border-color:#18202B}
+.ad-c-acts a.tel{background:#B4440E;border-color:#B4440E;color:#FFFFFF}
+.ad-saving{font-size:12.5px;color:#4A5361;min-height:1em}
+.ad-empty{text-align:center;color:#4A5361;padding:40px 0;background:#FFFFFF;border:1px dashed #D3D5D0;border-radius:10px}
+@media (max-width:760px){.ad-stats{grid-template-columns:repeat(2,minmax(0,1fr))}.ad-card{grid-template-columns:minmax(0,1fr)}.ad-c-side{align-items:stretch;flex-direction:row;flex-wrap:wrap;justify-content:space-between}.ad-c-acts{justify-content:flex-start}.ad-wrap{padding:14px 12px 48px}}
+.ad-view{max-width:1200px;margin:0 auto;padding:20px 20px 0}
+.ad-head{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 16px;margin-bottom:4px}
+.ad-head h1{margin:0;font-family:'Chakra Petch',sans-serif;font-size:clamp(26px,4vw,34px)}
+.ad-head-acts{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;font-size:15px}
+.ad-head .ad-out{color:#18202B;border-color:#18202B}
+.ad-view .ad-wrap{padding:16px 0 40px}
+.ad-staff{margin:8px 0 0;text-align:right;font-size:13.5px}
+.ad-staff a{color:#4A5361}
+@media (max-width:760px){.ad-view{padding:14px 12px 0}}
+.bk-consent{display:flex;gap:10px;align-items:flex-start;margin-top:20px;padding:14px 16px;background:#F5F6F3;border:1.5px solid #D3D5D0;border-radius:10px;font-size:15px;line-height:1.55;cursor:pointer}
+.bk-consent input{flex:none;width:22px;height:22px;margin:2px 0 0;accent-color:#B4440E;cursor:pointer}
+.bk-consent a{margin-left:4px}
+.bk-consent input[aria-invalid="true"]{outline:2px solid #B42318;outline-offset:2px}
+.bk-consent:has(input[aria-invalid="true"]){border-color:#B42318;background:#FFF6F5}
+.bk-checking{text-align:center;color:#4A5361}
+.bk-auth{display:flex;flex-direction:column;align-items:center;text-align:center;gap:12px}
+.bk-auth h2{margin:0;font-family:'Chakra Petch',sans-serif;font-size:26px}
+.bk-auth p{margin:0;max-width:34em}
+.bk-line{font:inherit;font-weight:700;font-size:18px;border:0;border-radius:10px;background:#06C755;color:#FFFFFF;padding:14px 32px;min-height:54px;min-width:min(320px,100%);cursor:pointer;margin-top:6px}
+.bk-line:hover{background:#05B34C}
+.bk-line:disabled{opacity:.6;cursor:wait}
+.bk-remember{display:flex;align-items:center;gap:8px;font-size:15px;cursor:pointer}
+.bk-remember input{width:20px;height:20px;accent-color:#06C755}
+.bk-user{display:flex;align-items:center;gap:12px;flex-wrap:wrap;background:#FFFFFF;border:1px solid #D3D5D0;border-radius:12px;padding:10px 14px;margin-bottom:12px}
+.bk-user img{width:40px;height:40px;border-radius:50%;object-fit:cover}
+.bk-user-name{flex:1 1 auto;font-size:16px}
+.bk-linkbtn{font:inherit;font-size:15px;font-weight:600;background:none;border:0;color:#1E4E9E;text-decoration:underline;cursor:pointer;padding:8px 4px;min-height:40px}
+.bk-his-head{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.bk-his-head h2{margin:0;font-family:'Chakra Petch',sans-serif;font-size:22px}
+#bk-main .bk-tabs{margin-bottom:12px}
+.ad-assign-btn{font:inherit;font-size:14px;font-weight:600;border:1.5px solid #1E4E9E;background:#FFFFFF;color:#1E4E9E;border-radius:8px;padding:6px 12px;min-height:38px;cursor:pointer}
+.ad-assign-btn:hover{background:#EEF3FB}
+.ad-truck-list{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:2px}
+.ad-truck-chip{font-size:14px;background:#EEF3FB;color:#163A77;border-radius:6px;padding:3px 9px}
+.ad-truck-chip a{color:#163A77}
+.ad-trips{font-size:13.5px;color:#4A5361}
+.ad-truck-none{font-size:14px;color:#9A3A0C;font-weight:500}
+.ad-trucks{background:#FFFFFF;border:1px solid #D3D5D0;border-radius:12px;padding:16px 18px;display:flex;flex-direction:column;gap:12px}
+.tk-head{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.tk-head h2{margin:0;font-family:'Chakra Petch',sans-serif;font-size:22px}
+.tk-head-acts{display:flex;gap:8px;align-items:center}
+.tk-form{border:1.5px solid #B9BDB6;border-radius:10px;padding:14px;background:#F8F9F7}
+.tk-form h3{margin:0 0 10px;font-family:'Chakra Petch',sans-serif;font-size:18px}
+.tk-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px 14px;align-items:end}
+.tk-active{display:flex;align-items:center;gap:8px;font-size:15px;min-height:48px}
+.tk-active input{width:20px;height:20px}
+.tk-list{display:flex;flex-direction:column;gap:8px}
+.tk-row{display:flex;align-items:center;gap:10px 14px;flex-wrap:wrap;border:1px solid #E3E5E1;border-radius:8px;padding:10px 12px}
+.tk-row.off{opacity:.6}
+.tk-main{flex:1 1 240px;display:flex;flex-direction:column;gap:2px;min-width:0}
+.tk-up{font-size:13.5px;color:#4A5361}
+.as-type{font-size:13.5px;color:#4A5361;font-weight:500}
+.as-drv{font-size:14px;color:#3A4350}
+.as-dlg{width:min(560px,calc(100% - 24px))}
+.as-info{margin:-4px 0 4px;color:#3A4350;font-size:15px}
+.as-list{display:flex;flex-direction:column;gap:8px;max-height:50vh;overflow:auto}
+.as-row{display:flex;align-items:flex-start;gap:12px;border:1.5px solid #D3D5D0;border-radius:10px;padding:10px 12px;cursor:pointer}
+.as-row:has(input:checked){border-color:#1E4E9E;background:#EEF3FB}
+.as-row input{width:22px;height:22px;margin-top:2px;flex:none;accent-color:#1E4E9E}
+.as-main{flex:1;display:flex;flex-direction:column;gap:2px;min-width:0}
+.as-busy{font-size:13px;color:#1E7A46;white-space:nowrap;text-align:right}
+.as-row.busy .as-busy{color:#9A3A0C;white-space:normal;max-width:9em}
+.as-sum{margin:4px 0 0;font-weight:600}
+.as-acts{display:flex;gap:10px;flex-wrap:wrap}
+.as-acts .bk-btn{flex:1}
+.as-acts .cp-close{flex:1;margin-top:0}
+@media (max-width:760px){.tk-grid{grid-template-columns:minmax(0,1fr)}.ad-c-side .ad-assign-btn{flex:1 1 auto}}
+.bk-item-truck{color:#163A77 !important;font-weight:500}
+.bk-maprow{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:8px}
+.bk-maprow .bk-btn2{text-decoration:none;display:inline-flex;align-items:center}
+.bk-pinbtn{border-color:#B4440E;color:#B4440E}
+.bk-pinbtn:hover{background:#FBF3EE}
+#f-map{font:inherit;font-size:16px;padding:10px 12px;border:1.5px solid #B9BDB6;border-radius:8px;width:100%;box-sizing:border-box;min-height:46px}
+.bk-mapprev{display:flex;align-items:center;gap:6px 14px;flex-wrap:wrap;margin-top:8px;padding:8px 12px;background:#EEF3FB;border-radius:8px;font-size:15px;color:#163A77}
+.bk-mapprev a{font-weight:600}
+.mp-dlg{padding:0;border:0;border-radius:14px;width:min(760px,calc(100% - 24px));height:min(680px,calc(100% - 24px));max-height:none;max-width:none;overflow:hidden;box-shadow:0 20px 50px rgba(24,32,43,.3)}
+.mp-dlg[open]{display:flex;flex-direction:column}
+.mp-dlg::backdrop{background:rgba(24,32,43,.55)}
+.mp-top{display:flex;gap:8px;padding:10px;border-bottom:1px solid #D3D5D0;background:#FFFFFF}
+.mp-search{flex:1;display:flex;gap:8px;min-width:0}
+.mp-search input{flex:1;min-width:0;font:inherit;font-size:16px;padding:10px 12px;border:1.5px solid #B9BDB6;border-radius:8px;min-height:46px}
+.mp-close{flex:none;width:46px;min-height:46px;border:0;border-radius:8px;background:#EEEFEC;font-size:18px;cursor:pointer}
+.mp-results{max-height:40%;overflow:auto;border-bottom:1px solid #D3D5D0;background:#FFFFFF}
+.mp-res{display:block;width:100%;text-align:left;font:inherit;font-size:15px;padding:11px 14px;border:0;border-bottom:1px solid #EEEFEC;background:#FFFFFF;cursor:pointer;color:#18202B}
+.mp-res:hover,.mp-res:focus{background:#EEF3FB}
+.mp-msg{margin:0;padding:12px 14px;color:#4A5361;font-size:15px}
+.mp-mapwrap{position:relative;flex:1;min-height:0;background:#E3E5E1}
+#mp-map{position:absolute;inset:0}
+.mp-pin{position:absolute;left:50%;top:50%;transform:translate(-50%,-100%);z-index:500;pointer-events:none;filter:drop-shadow(0 3px 3px rgba(0,0,0,.35))}
+.mp-gps{position:absolute;right:10px;bottom:24px;z-index:500;font:inherit;font-size:14px;font-weight:600;border:0;border-radius:999px;background:#FFFFFF;color:#18202B;padding:10px 14px;box-shadow:0 2px 8px rgba(0,0,0,.25);cursor:pointer;min-height:44px}
+.mp-bottom{display:flex;align-items:center;gap:10px;padding:10px 12px calc(10px + env(safe-area-inset-bottom,0px));border-top:1px solid #D3D5D0;background:#FFFFFF;flex-wrap:wrap}
+.mp-hint{flex:1 1 220px;margin:0;font-size:14px;color:#3A4350}
+.mp-bottom .bk-btn{flex:none}
+@media (max-width:760px){.mp-dlg{width:100%;height:100%;max-height:100%;border-radius:0;margin:0}.mp-bottom .bk-btn{flex:1 1 100%}}
+.bk-step{border:0;margin:0 0 22px;padding:0}
+.bk-step legend{display:flex;align-items:center;gap:10px;font-family:'Chakra Petch',sans-serif;font-weight:700;font-size:20px;margin-bottom:14px;padding:0}
+.bk-stepn{width:30px;height:30px;border-radius:50%;background:#18202B;color:#FFFFFF;display:inline-flex;align-items:center;justify-content:center;font-size:16px;flex:none}
+.bk-step + .bk-step{border-top:1px solid #E3E5E1;padding-top:20px}
+.bk-f > label{font-size:15px;font-weight:500}
+.bk-opt{font-weight:400;color:#4A5361;font-size:14px}
+.bk-help{font-size:14px;color:#4A5361;font-weight:400}
+.bk-ferr{font-size:14px;color:#B42318;font-weight:500}
+.bk-ferr:empty{display:none}
+.bk-f select[aria-invalid="true"],.bk-f input[aria-invalid="true"]{border-color:#B42318}
+.bk-quick{display:flex;flex-wrap:wrap;gap:6px}
+.bk-qbtn{font:inherit;font-size:14px;font-weight:600;border:1.5px solid #D3D5D0;background:#FFFFFF;color:#3A4350;border-radius:999px;padding:6px 12px;min-height:36px;cursor:pointer}
+.bk-qbtn.on{background:#18202B;border-color:#18202B;color:#FFFFFF}
+.bk-or{display:flex;align-items:center;gap:10px;width:100%;max-width:420px;color:#4A5361;font-size:14.5px;margin-top:8px}
+.bk-or::before,.bk-or::after{content:"";flex:1;height:1px;background:#D3D5D0}
+.bk-guest-acts{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
+.bk-guest-acts .bk-btn2{text-decoration:none;display:inline-flex;align-items:center}
+#p-his .bk-hform{margin-top:12px}
+.ad-types{background:#FFFFFF;border:1px solid #D3D5D0;border-radius:10px;padding:12px 14px}
+.ad-types-h{margin:0 0 10px;font-family:'Chakra Petch',sans-serif;font-size:18px}
+.ad-types-h small{font-family:'IBM Plex Sans Thai',sans-serif;font-weight:400;font-size:13px;color:#4A5361;margin-left:6px}
+.ad-types-list{display:flex;flex-wrap:wrap;gap:8px}
+.ad-type{font:inherit;text-align:left;display:flex;flex-direction:column;gap:1px;border:1.5px solid #D3D5D0;background:#FFFFFF;color:#18202B;border-radius:10px;padding:8px 12px;cursor:pointer;min-height:48px}
+.ad-type b{font-size:15px}
+.ad-type span{font-size:13.5px;color:#4A5361}
+.ad-type.on{background:#1E4E9E;border-color:#1E4E9E;color:#FFFFFF}
+.ad-type.on span{color:#DCE5F5}
+.ad-c-job{font-size:14px;font-weight:600;color:#1E4E9E}
+.ad-guest{display:inline-block;font-size:12.5px;font-weight:600;color:#7A4B00;background:#FFF1D6;border-radius:999px;padding:1px 9px;margin-left:6px}
+.ad-dlv{font-size:14.5px;font-weight:600;color:#163A77;background:#E2EEFB;border-radius:6px;padding:3px 9px;align-self:flex-start}
+.ad-inote{margin-top:2px;font-size:14.5px}
+.ad-inote summary{cursor:pointer;color:#3A4350;font-weight:500;padding:4px 0;overflow-wrap:anywhere}
+.ad-inote-prev{color:#18202B;font-weight:400}
+.ad-inote textarea{width:100%;box-sizing:border-box;font:inherit;font-size:15px;border:1.5px solid #B9BDB6;border-radius:8px;padding:8px 10px;margin-top:4px}
+.ad-inote-acts{display:flex;align-items:center;gap:10px;margin-top:6px}
+.ad-meta-r{display:flex;align-items:center;gap:6px 12px;flex-wrap:wrap}
+.ad-meta-r .bk-linkbtn{min-height:32px;padding:4px;font-size:14px}
+.tk-link{flex:1 1 100%;display:flex;flex-direction:column;gap:8px;background:#F8F9F7;border:1px solid #E3E5E1;border-radius:8px;padding:10px}
+.tk-link input{font:inherit;font-size:14px;padding:8px 10px;border:1.5px solid #B9BDB6;border-radius:8px;width:100%;box-sizing:border-box}
+.tk-link-acts{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.tk-line{background:#06C755 !important;border-color:#06C755 !important;color:#FFFFFF !important;text-decoration:none;display:inline-flex;align-items:center}
+.bk-track{display:flex;flex-direction:column;gap:4px;background:#E2EEFB;color:#163A77;border-radius:8px;padding:10px 12px;font-size:15px}
+.bk-track.arr{background:#FFF1D6;color:#7A4B00;font-weight:600}
+.bk-track.arr span{font-weight:400}
+.bk-trackbtn{align-self:flex-start;margin-top:4px;min-height:40px}
+#tr-map{position:absolute;inset:0}
+.tr-title{flex:1;margin:0;font-family:'Chakra Petch',sans-serif;font-size:20px;align-self:center;padding-left:6px}
+.ad-price{display:flex;align-items:center;flex-wrap:wrap;gap:4px 10px;font-size:15px}
+.ad-price small{font-size:12.5px;color:#4A5361}
+.ad-noprice{color:#9A3A0C;font-weight:500}
+.ad-pay{font-size:12.5px;font-weight:600;border-radius:999px;padding:2px 9px}
+.pay-ok{background:#DDF3E5;color:#155C33}.pay-dep{background:#E2EEFB;color:#163A77}.pay-cr{background:#EFE6FA;color:#4B2A7A}.pay-no{background:#FFF1D6;color:#7A4B00}
+.ad-xls{border-color:#1E7A46;color:#1E7A46}
+.pr-vatrow{display:flex;align-items:center;gap:10px;flex-wrap:wrap;font-size:15px;font-weight:500}
+.pr-vatrow select{font:inherit;font-size:15px;padding:7px 10px;border:1.5px solid #B9BDB6;border-radius:8px;min-height:40px}
+.pr-table{border:1px solid #E3E5E1;border-radius:8px;overflow:hidden}
+.pr-tr{display:grid;grid-template-columns:80px minmax(0,1fr) 70px 120px 60px;gap:8px;align-items:center;padding:9px 12px;border-top:1px solid #EEEFEC;font-size:15px}
+.pr-tr:first-child{border-top:0}
+.pr-th{background:#F3F4F1;font-weight:600;font-size:13.5px;color:#3A4350}
+.pr-tr.off{opacity:.55}
+.pr-num{text-align:right;font-variant-numeric:tabular-nums}
+.pr-zero{color:#9A3A0C;font-size:13.5px}
+.pl-dlg{width:min(720px,calc(100% - 24px))}
+.pl-lines{display:flex;flex-direction:column;gap:8px}
+.pl-row{display:grid;grid-template-columns:minmax(0,1fr) 90px 120px 100px 36px;gap:8px;align-items:end;border:1px solid #E3E5E1;border-radius:10px;padding:10px}
+.pl-row select,.pl-row input,.pl-foot input,.pl-foot select{font:inherit;font-size:15px;padding:8px 10px;border:1.5px solid #B9BDB6;border-radius:8px;min-height:42px;width:100%;box-sizing:border-box;background:#FFFFFF}
+.pl-name{grid-column:1 / -1;order:2}
+.pl-n{display:flex;flex-direction:column;gap:4px;font-size:13px;color:#4A5361;font-weight:500}
+.pl-amt{text-align:right;font-weight:700;font-variant-numeric:tabular-nums;padding-bottom:10px}
+.pl-del{border:0;background:#EEEFEC;border-radius:8px;min-height:42px;cursor:pointer}
+.pl-foot{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.pl-sum{margin:0;font-size:15px;line-height:1.7}
+.pl-sum small{color:#4A5361;font-size:13.5px}
+.ex-warn{color:#9A3A0C}
+@media (max-width:640px){.pl-row{grid-template-columns:minmax(0,1fr) minmax(0,1fr) 40px}.pl-row select{grid-column:1 / -1}.pl-amt{grid-column:1 / 3;text-align:left;padding:0}.pr-tr{grid-template-columns:60px minmax(0,1fr) 90px;}.pr-tr span:nth-child(3){display:none}.pr-tr span:nth-child(5){grid-column:1 / -1}}
+.ad-gs{border-color:#1E7A46;color:#1E7A46;text-decoration:none;display:inline-flex;align-items:center;background:#F1FAF4}
+.lang-sw{order:5;display:flex;align-items:center;gap:4px;flex:none;position:relative}
+.lang-sw svg{position:absolute;left:8px;pointer-events:none;color:#3A4350}
+.lang-sw select{font:inherit;font-size:14px;font-weight:600;color:#18202B;background:#FFFFFF;border:1.5px solid #B9BDB6;border-radius:6px;min-height:38px;padding:4px 8px 4px 28px;cursor:pointer}
+.tabs{order:4}.menu-btn{order:6}
+.hwrap > a:first-child{margin-right:auto;min-width:0}
+.hwrap > a:first-child > span{min-width:0}
+.hwrap > a:first-child > span > span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.i18n-note{display:none}
+html:not([lang="th"]) .i18n-note{display:block}
+@media (max-width:860px){.hwrap{gap:8px}}
+@media (max-width:430px){.hwrap{padding-left:12px;padding-right:12px}.hwrap > a:first-child span span:first-child{font-size:15px !important}.menu-btn{padding:4px 10px}.menu-btn .mb-txt{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}}
+.callbar{display:none}
+@media (max-width:760px){
+.callbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:50;gap:6px;padding:6px 8px calc(6px + env(safe-area-inset-bottom,0px));background:rgba(255,255,255,.97);border-top:1px solid #D3D5D0;box-shadow:0 -4px 16px rgba(24,32,43,.10);font-family:'IBM Plex Sans Thai','Noto Sans Thai',Tahoma,sans-serif}
+.callbar a{flex:1;display:flex;align-items:center;justify-content:center;gap:6px;min-height:44px;border-radius:8px;font-weight:600;font-size:15px;text-decoration:none}
+.callbar .call{background:#B4440E;color:#FFFFFF}
+.callbar .book{background:#18202B;color:#FFFFFF}
+.callbar .calc{background:#FFFFFF;color:#18202B;border:1.5px solid #18202B}
+.callbar .line{background:#06C755;color:#FFFFFF}
+.callbar a:hover{color:inherit;filter:brightness(1.08)}
+.callbar a[aria-current="page"]{background:#EEEFEC;color:#4A5361;border:1.5px solid #D3D5D0}
+body{padding-bottom:calc(58px + env(safe-area-inset-bottom,0px))}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+<style>
+.line-fab{position:fixed;right:22px;bottom:22px;z-index:60;display:flex;align-items:center;gap:10px;padding:10px 20px 10px 12px;border-radius:999px;background:#06C755;color:#FFFFFF;text-decoration:none;font-family:'IBM Plex Sans Thai','Noto Sans Thai',Tahoma,sans-serif;box-shadow:0 6px 20px rgba(24,32,43,.22);transition:transform .15s,box-shadow .15s}
+.line-fab:hover{color:#FFFFFF;transform:translateY(-2px);box-shadow:0 10px 26px rgba(24,32,43,.28)}
+.line-fab:focus-visible{outline:3px solid #18202B;outline-offset:3px}
+.line-fab .lf-t{display:flex;flex-direction:column;line-height:1.2}
+.line-fab strong{font-size:16px;font-weight:700}
+.line-fab small{font-size:12.5px;opacity:.92}
+@media (max-width:760px){.line-fab{display:none}}
+@media print{.line-fab{display:none}}
+.is-admin .line-fab{display:none}
+</style>
+</head>
+<body>
+<div style="font-family: 'IBM Plex Sans Thai', 'Noto Sans Thai', Tahoma, sans-serif; color: #18202B; background: #EEEFEC; line-height: 1.6; font-size: 17px">
+
+<header class="site-header">
+<div class="hwrap">
+<a href="index.html" style="display: flex; align-items: center; gap: 10px; text-decoration: none; color: #18202B">
+<img src="images/logo-mark.webp" alt="" width="33" height="21" style="height: 21px; width: auto; display: block">
+<span style="display: flex; flex-direction: column; line-height: 1.15"><span style="font-family: 'Chakra Petch', sans-serif; font-weight: 700; font-size: 17px">พันธุ์ทองรุ่งเรือง (1996)</span><span style="font-size: 12px; color: #4A5361">คอนกรีตผสมเสร็จ อ่างทอง</span></span>
+</a>
+<label class="lang-sw" data-noi18n><svg width="15" height="15" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/></svg><select id="lang-sel" aria-label="ภาษา / Language / 语言"><option value="th">ไทย</option><option value="en">EN</option><option value="zh">中文</option></select></label>
+<button type="button" class="menu-btn" id="menu-btn" aria-expanded="false" aria-controls="mainnav"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span class="mb-txt">เมนู</span></button>
+<nav id="mainnav" class="tabs" aria-label="เมนูหลัก">
+<a class="tab" href="index.html#top">หน้าแรก</a>
+<a class="tab" href="index.html#products">สินค้าและราคา</a>
+<a class="tab" href="calculator.html">คำนวณคอนกรีต</a>
+<a class="tab active" href="booking.html" aria-current="page">จองคิว</a>
+<a class="tab" href="index.html#plant">แพลนท์ของเรา</a>
+<a class="tab" href="index.html#projects">ผลงาน</a>
+<a class="tab" href="index.html#branches">สาขา/ติดต่อ</a>
+<a class="tab-call" href="tel:0892216221" data-pick>โทรสั่งคอนกรีต</a>
+</nav>
+</div>
+</header>
+
+<main>
+<nav aria-label="ตำแหน่งหน้า" style="max-width: 1200px; margin: 0 auto; padding: 20px 24px 0; font-size: 15px; color: #4A5361"><a href="index.html" style="padding: 6px 0">หน้าแรก</a> <span aria-hidden="true">›</span> จองคิวเทคอนกรีต</nav>
+
+<section id="book" class="bk-wrap">
+<h1 class="bk-h1">จองคิวเทคอนกรีต</h1>
+<p class="bk-lead">กรอกข้อมูลหน้างาน เจ้าหน้าที่จะโทรกลับเพื่อยืนยันคิว ราคา และเวลาจัดส่ง</p>
+
+<div id="bk-demo" class="bk-demo" hidden>โหมดทดลอง: ยังไม่ได้เชื่อมกับ LINE และ Google Sheets กดปุ่มเข้าสู่ระบบเพื่อทดลองได้ ข้อมูลที่กรอกจะไม่ถูกส่งจริง</div>
+
+<div id="bk-checking" class="bk-panel bk-checking" aria-live="polite">กำลังตรวจสอบการเข้าสู่ระบบ...</div>
+
+<div id="bk-auth" class="bk-panel bk-auth" hidden>
+<h2>เข้าสู่ระบบด้วย LINE</h2>
+<p>เพื่อจองคิวและดูประวัติการจองของคุณ เข้าสู่ระบบครั้งเดียว เครื่องนี้จะจำไว้ 90 วัน</p>
+<button type="button" id="a-line" class="bk-line">เข้าสู่ระบบด้วย LINE</button>
+<label class="bk-remember"><input type="checkbox" id="a-remember" checked> จำการเข้าสู่ระบบในเครื่องนี้</label>
+<p id="a-err" class="bk-err" role="alert"></p>
+<p class="bk-hint">เราได้รับเฉพาะชื่อและรูปโปรไฟล์ LINE ของคุณ ไม่ได้รับเบอร์โทร รายชื่อเพื่อน หรือแชต • <a href="privacy.html" target="_blank" rel="noopener">นโยบายความเป็นส่วนตัว</a></p>
+<div class="bk-or"><span>ไม่สะดวกใช้ LINE?</span></div>
+<div class="bk-guest-acts">
+<button type="button" id="a-guest" class="bk-btn2">จองโดยไม่ใช้ LINE</button>
+<button type="button" id="a-lookup" class="bk-btn2">เช็กการจองด้วยเบอร์โทร</button>
+<a href="tel:0892216221" data-pick class="bk-btn2">โทรสั่ง</a>
+</div>
+</div>
+
+<div id="bk-main" hidden>
+<div class="bk-user">
+<img id="u-pic" alt="" width="40" height="40" hidden>
+<span class="bk-user-name" id="u-line-text">สวัสดี คุณ<strong id="u-name"></strong></span>
+<span class="bk-user-name" id="u-guest-text" hidden>คุณกำลังใช้งาน<strong>โดยไม่เข้าสู่ระบบ LINE</strong></span>
+<button type="button" id="u-logout" class="bk-linkbtn">ออกจากระบบ</button>
+<button type="button" id="u-toline" class="bk-linkbtn" hidden>เข้าสู่ระบบด้วย LINE แทน</button>
+</div>
+
+<div class="bk-tabs" role="tablist" aria-label="เลือกเมนูการจอง">
+<button type="button" role="tab" id="t-new" aria-controls="p-new" aria-selected="true" class="bk-tab on">จองคิวใหม่</button>
+<button type="button" role="tab" id="t-his" aria-controls="p-his" aria-selected="false" class="bk-tab" tabindex="-1">การจองของฉัน</button>
+</div>
+
+<div id="p-new" role="tabpanel" aria-labelledby="t-new" class="bk-panel">
+<form id="bk-form" novalidate>
+<fieldset class="bk-step">
+<legend><span class="bk-stepn">1</span>งานที่ต้องการ</legend>
+<div class="bk-grid">
+<div class="bk-f bk-full">
+<label for="f-job">ประเภทงาน <span class="req">*</span></label>
+<select id="f-job" name="job" required aria-describedby="e-job">
+<option value="">— เลือกประเภทงาน —</option>
+<option>พื้นบ้าน / พื้นอาคาร</option>
+<option>ลานจอดรถ / ลานบ้าน</option>
+<option>ถนน / ทางเข้า</option>
+<option>ฐานราก / เสา / คาน</option>
+<option>รั้ว / กำแพง</option>
+<option>งานฟาร์ม / โรงงาน</option>
+<option>อื่นๆ</option>
+</select>
+<small id="e-job" class="bk-ferr"></small>
+</div>
+<div class="bk-f">
+<label for="f-qty">จำนวน (คิว) <span class="req">*</span></label>
+<input id="f-qty" name="qty" type="number" inputmode="decimal" min="0.5" max="200" step="0.5" placeholder="เช่น 3" required aria-describedby="h-qty e-qty">
+<small id="h-qty" class="bk-help">1 คิว = 1 ลูกบาศก์เมตร • <a href="calculator.html">ไม่รู้กี่คิว? คำนวณเลย</a></small>
+<small id="e-qty" class="bk-ferr"></small>
+</div>
+<div class="bk-f">
+<label for="f-strength">กำลังอัดคอนกรีต</label>
+<select id="f-strength" name="strength" aria-describedby="h-strength">
+<option value="ไม่แน่ใจ ให้เจ้าหน้าที่แนะนำ">ไม่แน่ใจ ให้เจ้าหน้าที่แนะนำ</option>
+<option>180 ksc</option><option>210 ksc</option><option>240 ksc</option><option>280 ksc</option><option>320 ksc</option>
+</select>
+<small id="h-strength" class="bk-help">ไม่แน่ใจก็เลือกข้อแรกได้ • <a href="index.html#products">ดูว่าแบบไหนเหมาะกับงาน</a></small>
+</div>
+<div class="bk-f">
+<label for="f-date">วันที่ต้องการเท <span class="req">*</span></label>
+<input id="f-date" name="date" type="date" required aria-describedby="e-date">
+<div class="bk-quick" role="group" aria-label="เลือกวันด่วน"><button type="button" class="bk-qbtn" data-days="1">พรุ่งนี้</button><button type="button" class="bk-qbtn" data-days="2">มะรืนนี้</button><button type="button" class="bk-qbtn" data-days="7">อีก 1 สัปดาห์</button></div>
+<small id="e-date" class="bk-ferr"></small>
+</div>
+<div class="bk-f">
+<label for="f-slot">ช่วงเวลา</label>
+<select id="f-slot" name="slot">
+<option>เช้า (08:00–10:00)</option><option>สาย (10:00–12:00)</option><option>บ่าย (13:00–17:00)</option><option>ให้เจ้าหน้าที่นัดเวลา</option>
+</select>
+</div>
+</div>
+</fieldset>
+
+<fieldset class="bk-step">
+<legend><span class="bk-stepn">2</span>หน้างาน</legend>
+<div class="bk-grid">
+<div class="bk-f bk-full">
+<label for="f-address">ที่อยู่หน้างาน <span class="req">*</span></label>
+<textarea id="f-address" name="address" rows="3" maxlength="400" placeholder="บ้านเลขที่ ซอย ถนน ตำบล อำเภอ จุดสังเกต" required aria-describedby="e-address"></textarea>
+<small id="e-address" class="bk-ferr"></small>
+</div>
+<div class="bk-f bk-full">
+<label for="f-map">ตำแหน่งบนแผนที่ <span class="bk-opt">(ไม่บังคับ แต่ช่วยให้รถหาหน้างานเจอเร็วขึ้น)</span></label>
+<div class="bk-maprow">
+<button type="button" id="bk-pin" class="bk-btn2 bk-pinbtn">📍 ปักหมุดบนแผนที่</button>
+<button type="button" id="bk-loc" class="bk-btn2">ใช้ตำแหน่งปัจจุบัน</button>
+<a id="bk-gmaps" class="bk-btn2" href="https://www.google.com/maps" target="_blank" rel="noopener">ค้นใน Google Maps</a>
+</div>
+<input id="f-map" name="map" maxlength="300" placeholder="หรือวางลิงก์ที่แชร์จาก Google Maps">
+<div id="bk-mapprev" class="bk-mapprev" hidden><span id="bk-mapcoord"></span><a id="bk-mapopen" href="#" target="_blank" rel="noopener">เปิดดู</a><button type="button" id="bk-mapclear" class="bk-linkbtn">ลบ</button></div>
+<small id="bk-locmsg" class="bk-hint"></small>
+</div>
+<div class="bk-f bk-full">
+<label for="f-note">หมายเหตุ <span class="bk-opt">(ไม่บังคับ)</span></label>
+<textarea id="f-note" name="note" rows="2" maxlength="500" placeholder="เช่น ซอยแคบ ต้องใช้รถหกล้อ, ต้องการรถปั๊ม"></textarea>
+</div>
+</div>
+</fieldset>
+
+<fieldset class="bk-step">
+<legend><span class="bk-stepn">3</span>ผู้ติดต่อ</legend>
+<div class="bk-grid">
+<div class="bk-f">
+<label for="f-name">ชื่อผู้จอง / ชื่อบริษัท <span class="req">*</span></label>
+<input id="f-name" name="name" autocomplete="name" maxlength="80" required aria-describedby="e-name">
+<small id="e-name" class="bk-ferr"></small>
+</div>
+<div class="bk-f">
+<label for="f-phone">เบอร์โทรที่ติดต่อได้ในวันเท <span class="req">*</span></label>
+<input id="f-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" maxlength="15" placeholder="08X-XXX-XXXX" required aria-describedby="e-phone">
+<small id="e-phone" class="bk-ferr"></small>
+</div>
+<label class="bk-hp" aria-hidden="true">เว็บไซต์<input name="website" tabindex="-1" autocomplete="off"></label>
+</div>
+</fieldset>
+<label class="bk-consent"><input type="checkbox" name="consent" required><span>ข้าพเจ้ายินยอมให้บริษัท พันธุ์ทองรุ่งเรือง (1996) จำกัด เก็บและใช้ชื่อ เบอร์โทร และที่อยู่หน้างาน เพื่อติดต่อยืนยันและจัดส่งคอนกรีต ตาม<a href="privacy.html" target="_blank" rel="noopener">นโยบายความเป็นส่วนตัว</a> <span class="req">*</span></span></label>
+<p id="bk-err" class="bk-err" role="alert"></p>
+<div class="bk-actions">
+<button type="submit" id="bk-submit" class="bk-btn">ส่งคำขอจองคิว</button>
+<span class="bk-hint">การจองจะสมบูรณ์เมื่อเจ้าหน้าที่โทรยืนยัน</span>
+</div>
+</form>
+
+<div id="bk-done" class="bk-done" hidden tabindex="-1">
+<div class="bk-check" aria-hidden="true">✓</div>
+<h2>ส่งคำขอจองแล้ว</h2>
+<p>เลขที่จอง <strong id="d-id" class="bk-id"></strong></p>
+<p id="d-sum" class="bk-sum"></p>
+<p class="bk-hint">เจ้าหน้าที่จะโทรกลับเพื่อยืนยันคิว หากต้องการด่วนโทรหาเราได้เลย</p>
+<div class="bk-actions">
+<button type="button" id="d-his" class="bk-btn">ดูการจองของฉัน</button>
+<button type="button" id="d-new" class="bk-btn2">จองคิวอีกรายการ</button>
+</div>
+</div>
+</div>
+
+<div id="p-his" role="tabpanel" aria-labelledby="t-his" class="bk-panel" hidden>
+<div class="bk-his-head"><h2 id="h-title">การจองของฉัน</h2><button type="button" id="h-refresh" class="bk-btn2">รีเฟรช</button></div>
+<form id="h-lookup" class="bk-hform" hidden novalidate>
+<label class="bk-f">เบอร์โทรที่ใช้จอง<input id="h-phone" type="tel" inputmode="tel" autocomplete="tel" maxlength="15" placeholder="08X-XXX-XXXX" required></label>
+<button type="submit" id="h-lbtn" class="bk-btn">เช็กการจอง</button>
+</form>
+<p id="h-lhint" class="bk-hint" hidden>เพื่อความเป็นส่วนตัว ระบบแสดงชื่อและที่อยู่เพียงบางส่วน เข้าสู่ระบบด้วย LINE เพื่อดูรายละเอียดเต็ม</p>
+<p id="h-err" class="bk-err" role="alert"></p>
+<div id="h-list" class="bk-list" aria-live="polite"></div>
+</div>
+</div>
+<p class="ad-staff"><a href="#admin">สำหรับเจ้าหน้าที่</a></p>
+</section>
+<section id="admin-view" data-noi18n class="ad-view" hidden aria-labelledby="ad-title">
+<div class="ad-head">
+<h1 id="ad-title">รายการจองคิว <span style="font-size: 0.6em; font-weight: 600; color: #4A5361">สำหรับเจ้าหน้าที่</span></h1>
+<div class="ad-head-acts">
+<a id="ad-sheet" href="#" target="_blank" rel="noopener" hidden>เปิด Google Sheets</a>
+<a href="#">กลับหน้าจองคิว</a>
+<button type="button" id="ad-prices-btn" class="ad-out" hidden>ราคาสินค้า</button>
+<button type="button" id="ad-trucks-btn" class="ad-out" hidden>รถและคนขับ</button>
+<button type="button" id="ad-logout" class="ad-out" hidden>ออกจากระบบ</button>
+</div>
+</div>
+<div id="ad-demo" class="bk-demo" hidden>โหมดทดลอง: ยังไม่ได้เชื่อมกับ Google Sheets รายการด้านล่างเป็นข้อมูลตัวอย่าง ใส่ชื่อผู้ใช้และรหัสผ่านอะไรก็ได้เพื่อเข้าดู</div>
+<form id="ad-login" class="ad-login" style="margin-top: 24px" novalidate>
+<h1>เข้าสู่ระบบแอดมิน</h1>
+<label class="bk-f">ชื่อผู้ใช้<input id="ad-user" autocomplete="username" autocapitalize="none" spellcheck="false" required></label>
+<label class="bk-f">รหัสผ่าน<input id="ad-pass" type="password" autocomplete="current-password" required></label>
+<p id="ad-lerr" class="bk-err" role="alert"></p>
+<button type="submit" id="ad-lbtn" class="bk-btn">เข้าสู่ระบบ</button>
+</form>
+
+<div id="ad-app" class="ad-wrap" hidden>
+<div id="ad-weak" class="bk-demo" hidden>รหัสผ่านนี้สั้นและเดาง่าย เหมาะสำหรับทดสอบเท่านั้น ก่อนเปิดใช้จริงให้เปลี่ยนเป็นรหัสที่ยาวอย่างน้อย 8 ตัวอักษรในโค้ด Apps Script</div>
+<section id="ad-trucks" class="ad-trucks" hidden aria-labelledby="tk-title">
+<div class="tk-head"><h2 id="tk-title">รถและคนขับประจำ</h2><div class="tk-head-acts"><button type="button" id="tk-add" class="ad-refresh">+ เพิ่มรถ</button><button type="button" id="tk-close" class="bk-linkbtn">ปิด</button></div></div>
+<form id="tk-form" class="tk-form" hidden novalidate>
+<h3 id="tk-ftitle">เพิ่มรถใหม่</h3>
+<div class="tk-grid">
+<label class="bk-f">ทะเบียนรถ<input name="plate" maxlength="20" placeholder="เช่น 70-1234 อ่างทอง" required></label>
+<label class="bk-f">ประเภท<select name="type"><option>สิบล้อ</option><option>หกล้อ</option><option>อื่นๆ</option></select></label>
+<label class="bk-f">ความจุต่อเที่ยว (คิว)<input name="cap" type="number" inputmode="decimal" min="0.5" max="20" step="0.5" required></label>
+<label class="bk-f">คนขับประจำ<input name="driver" maxlength="60" required></label>
+<label class="bk-f">เบอร์คนขับ<input name="driverPhone" type="tel" inputmode="tel" maxlength="15" placeholder="08X-XXX-XXXX"></label>
+<label class="tk-active"><input type="checkbox" name="active" checked> ใช้งานอยู่</label>
+</div>
+<p id="tk-err" class="bk-err" role="alert"></p>
+<div class="bk-actions"><button type="submit" id="tk-save" class="bk-btn">บันทึก</button><button type="button" id="tk-cancel" class="bk-btn2">ยกเลิก</button></div>
+</form>
+<div id="tk-list" class="tk-list"></div>
+<p class="bk-hint">รถที่เลิกใช้แล้วให้เอาติ๊ก “ใช้งานอยู่” ออกแทนการลบ เพื่อให้ประวัติงานเดิมยังแสดงรถคันนั้นได้</p>
+</section>
+<section id="ad-prices" class="ad-trucks" hidden aria-labelledby="pr-title">
+<div class="tk-head"><h2 id="pr-title">ราคาสินค้า</h2><div class="tk-head-acts"><button type="button" id="pr-add" class="ad-refresh">+ เพิ่มสินค้า</button><button type="button" id="pr-close" class="bk-linkbtn">ปิด</button></div></div>
+<label class="pr-vatrow">ราคาในตารางนี้<select id="pr-vat"><option value="incl">รวม VAT 7% แล้ว</option><option value="excl">ยังไม่รวม VAT (คิดเพิ่ม 7%)</option><option value="none">ไม่มี VAT</option></select></label>
+<form id="pr-form" class="tk-form" hidden novalidate>
+<h3 id="pr-ftitle">เพิ่มสินค้าใหม่</h3>
+<div class="tk-grid">
+<label class="bk-f">รหัสสินค้า<input name="code" maxlength="30" placeholder="ควรตรงกับรหัสในโปรแกรมบัญชี" autocapitalize="characters" required></label>
+<label class="bk-f">ชื่อสินค้า<input name="pname" maxlength="120" required></label>
+<label class="bk-f">หน่วย<input name="unit" maxlength="20" placeholder="คิว / ครั้ง / เที่ยว"></label>
+<label class="bk-f">ราคาต่อหน่วย (บาท)<input name="price" type="number" inputmode="decimal" min="0" step="1" required></label>
+<label class="tk-active"><input type="checkbox" name="active" checked> ใช้งานอยู่</label>
+</div>
+<p id="pr-err" class="bk-err" role="alert"></p>
+<div class="bk-actions"><button type="submit" id="pr-save" class="bk-btn">บันทึก</button><button type="button" id="pr-cancel" class="bk-btn2">ยกเลิก</button></div>
+</form>
+<div id="pr-list"></div>
+<p class="bk-hint">เปลี่ยนราคาที่นี่มีผลกับงานที่ใส่ราคาหลังจากนี้ งานที่บันทึกราคาไปแล้วจะคงราคาเดิม</p>
+</section>
+<div class="ad-stats" id="ad-stats"></div>
+<section id="ad-types" class="ad-types" aria-label="สรุปงานตามประเภท"></section>
+<div class="ad-bar">
+<div class="ad-chips" id="ad-chips" role="group" aria-label="กรองตามสถานะ"></div>
+<select id="ad-range" aria-label="ช่วงวันที่เท">
+<option value="upcoming">ตั้งแต่วันนี้</option>
+<option value="today">วันนี้</option>
+<option value="tomorrow">พรุ่งนี้</option>
+<option value="past">ที่ผ่านมาแล้ว</option>
+<option value="all">ทั้งหมด</option>
+</select>
+<select id="ad-truckf" aria-label="กรองตามรถ"><option value="">รถทุกคัน</option></select>
+<input id="ad-q" type="search" placeholder="ค้นหา ชื่อ เบอร์ ที่อยู่ เลขที่จอง" aria-label="ค้นหา">
+<button type="button" id="ad-refresh" class="ad-refresh">รีเฟรช</button>
+</div>
+<div class="ad-meta"><span id="ad-count"></span><span class="ad-meta-r"><a id="ad-sheet2" class="ad-refresh ad-gs" href="#" target="_blank" rel="noopener" hidden title="ต้องเข้าสู่ระบบ Google ด้วยบัญชีที่ได้รับแชร์ชีตนี้">📊 เปิด Google Sheets</a><button type="button" id="ad-export" class="ad-refresh ad-xls">ส่งออก Excel</button><span id="ad-backup-info"></span><button type="button" id="ad-backup" class="bk-linkbtn">สำรองตอนนี้</button><span id="ad-updated"></span></span></div>
+<p id="ad-err" class="bk-err" role="alert"></p>
+<div id="ad-list" class="ad-list"></div>
+</div>
+<dialog id="ad-pricedlg" class="cp as-dlg pl-dlg" aria-labelledby="pl-title">
+<div class="cp-body">
+<h2 id="pl-title">ราคา</h2>
+<p id="pl-info" class="as-info"></p>
+<p id="pl-noprod" class="bk-demo" hidden>ยังไม่มีรายการสินค้า กด “ราคาสินค้า” ด้านบนเพื่อเพิ่มก่อน หรือเลือก “อื่นๆ (พิมพ์เอง)”</p>
+<div id="pl-lines" class="pl-lines"></div>
+<button type="button" id="pl-add" class="bk-linkbtn" style="align-self:flex-start">+ เพิ่มรายการ (เช่น ค่ารถปั๊ม)</button>
+<div class="pl-foot">
+<label class="pl-n">ส่วนลด (บาท)<input id="pl-disc" type="number" inputmode="decimal" min="0" step="1" placeholder="0"></label>
+<label class="pl-n">การชำระเงิน<select id="pl-pay"></select></label>
+</div>
+<p id="pl-sum" class="pl-sum"></p>
+<p id="pl-err" class="bk-err" role="alert"></p>
+<div class="as-acts"><button type="button" id="pl-save" class="bk-btn">บันทึก</button><button type="button" id="pl-cancel" class="cp-close">ยกเลิก</button></div>
+</div>
+</dialog>
+<dialog id="ad-exportdlg" class="cp" aria-labelledby="ex-title">
+<div class="cp-body">
+<h2 id="ex-title">ส่งออก Excel</h2>
+<div class="pl-foot">
+<label class="pl-n">ตั้งแต่วันที่เท<input id="ex-from" type="date"></label>
+<label class="pl-n">ถึงวันที่<input id="ex-to" type="date"></label>
+</div>
+<label class="bk-remember"><input type="radio" name="ex-scope" id="ex-done" checked> เฉพาะงานที่จัดส่งแล้ว</label>
+<label class="bk-remember"><input type="radio" name="ex-scope" id="ex-all"> ทุกสถานะ (ยกเว้นยกเลิก)</label>
+<p id="ex-info" class="as-sum"></p>
+<p class="bk-hint">ไฟล์มี 3 แผ่นงาน: รายการสินค้า (1 แถวต่อ 1 รายการ), สรุปรายบิล (พร้อม VAT และสถานะชำระเงิน) และข้อมูลไฟล์ ใช้ส่งให้ฝ่ายบัญชีหรือนำเข้าโปรแกรมบัญชี</p>
+<p id="ex-err" class="bk-err" role="alert"></p>
+<div class="as-acts"><button type="button" id="ex-go" class="bk-btn">ดาวน์โหลด Excel</button><button type="button" id="ex-cancel" class="cp-close">ยกเลิก</button></div>
+</div>
+</dialog>
+<dialog id="ad-assign" class="cp as-dlg" aria-labelledby="as-title">
+<div class="cp-body">
+<h2 id="as-title">มอบหมายรถ</h2>
+<p id="as-info" class="as-info"></p>
+<div id="as-list" class="as-list"></div>
+<p id="as-sum" class="as-sum"></p>
+<p id="as-err" class="bk-err" role="alert"></p>
+<div class="as-acts"><button type="button" id="as-save" class="bk-btn">บันทึก</button><button type="button" id="as-cancel" class="cp-close">ยกเลิก</button></div>
+</div>
+</dialog>
+</section>
+</main>
+
+<footer style="margin-top: 72px; border-top: 1px solid #D3D5D0; background: #FFFFFF">
+<div style="max-width: 1200px; margin: 0 auto; padding: 28px 24px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; font-size: 15px; color: #4A5361">
+<span style="display: flex; align-items: center; gap: 16px; flex-wrap: wrap"><img src="images/logo-full.webp" alt="บริษัท พันธุ์ทองรุ่งเรือง (1996) จำกัด" width="136" height="96" style="height: 96px; width: auto; display: block"><span>บริษัท พันธุ์ทองรุ่งเรือง (1996) จำกัด ผลิตและจำหน่ายคอนกรีตผสมเสร็จและวัสดุก่อสร้าง จังหวัดอ่างทอง • เปิดทุกวัน 08:00–17:00</span></span>
+<span style="display: flex; flex-wrap: wrap; gap: 4px 20px; align-items: center"><a href="privacy.html" style="padding: 4px 0">นโยบายความเป็นส่วนตัว</a><a href="#" style="padding: 4px 0">กลับขึ้นด้านบน</a></span>
+</div>
+</footer>
+
+</div>
+<dialog id="mp-dlg" class="mp-dlg" aria-label="ปักหมุดตำแหน่งหน้างาน">
+<div class="mp-top">
+<form id="mp-search" class="mp-search" role="search"><input id="mp-q" type="search" placeholder="ค้นหา เช่น ชื่อวัด ตำบล อำเภอ" aria-label="ค้นหาสถานที่"><button type="submit" class="bk-btn2">ค้นหา</button></form>
+<button type="button" id="mp-close" class="mp-close" aria-label="ปิดแผนที่">✕</button>
+</div>
+<div id="mp-results" class="mp-results" hidden></div>
+<div class="mp-mapwrap">
+<div id="mp-map"></div>
+<svg class="mp-pin" width="38" height="50" viewBox="0 0 38 50" aria-hidden="true"><path d="M19 1C9 1 1 9 1 19c0 13 18 30 18 30s18-17 18-30C37 9 29 1 19 1z" fill="#B4440E" stroke="#FFFFFF" stroke-width="2"/><circle cx="19" cy="19" r="6.5" fill="#FFFFFF"/></svg>
+<button type="button" id="mp-gps" class="mp-gps">◎ ตำแหน่งปัจจุบัน</button>
+</div>
+<div class="mp-bottom">
+<p id="mp-hint" class="mp-hint"></p>
+<button type="button" id="mp-use" class="bk-btn">ใช้ตำแหน่งนี้</button>
+</div>
+</dialog>
+<dialog id="tr-dlg" class="mp-dlg" aria-labelledby="tr-title">
+<div class="mp-top"><h2 id="tr-title" class="tr-title">ตำแหน่งรถ</h2><button type="button" id="tr-close" class="mp-close" aria-label="ปิดแผนที่">✕</button></div>
+<div class="mp-mapwrap"><div id="tr-map"></div></div>
+<div class="mp-bottom"><p id="tr-info" class="mp-hint"></p><button type="button" id="tr-close2" class="bk-btn2">ปิด</button></div>
+</dialog>
+<dialog id="callpick" class="cp" aria-labelledby="cp-title">
+<div class="cp-body">
+<h2 id="cp-title">เลือกเบอร์ที่ต้องการโทร</h2>
+<p class="cp-hours">เปิดทุกวัน 08:00–17:00</p>
+<a class="cp-num" href="tel:0892216221"><span class="cp-ic"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg></span><span class="cp-txt"><strong>089-221-6221</strong><small>มือถือ</small></span></a>
+<a class="cp-num" href="tel:035612345"><span class="cp-ic"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg></span><span class="cp-txt"><strong>035-612-345</strong><small>สำนักงาน</small></span></a>
+<a class="cp-num" href="tel:0978736666"><span class="cp-ic"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg></span><span class="cp-txt"><strong>097-873-6666</strong><small>มือถือ</small></span></a>
+<button type="button" class="cp-close">ยกเลิก</button>
+</div>
+</dialog>
+<a class="line-fab" href="https://lin.ee/pB8bsdM" target="_blank" rel="noopener" aria-label="แชตกับเจ้าหน้าที่ทาง LINE"><svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12 3C6.5 3 2 6.6 2 11c0 3.9 3.5 7.2 8.3 7.9.3.1.8.2.9.5.1.3.1.7 0 1l-.1.9c0 .3-.2 1 .9.6 1.1-.5 6-3.5 8.2-6.1C21.6 14.3 22 12.7 22 11c0-4.4-4.5-8-10-8zM8.3 13.4H6.4c-.3 0-.5-.2-.5-.5V9.1c0-.3.2-.5.5-.5s.5.2.5.5v3.3h1.4c.3 0 .5.2.5.5s-.2.5-.5.5zm2-.5c0 .3-.2.5-.5.5s-.5-.2-.5-.5V9.1c0-.3.2-.5.5-.5s.5.2.5.5v3.8zm4.6 0c0 .2-.1.4-.3.5h-.2c-.2 0-.3-.1-.4-.2l-2-2.6v2.3c0 .3-.2.5-.5.5s-.5-.2-.5-.5V9.1c0-.2.1-.4.3-.5h.2c.2 0 .3.1.4.2l2 2.6V9.1c0-.3.2-.5.5-.5s.5.2.5.5v3.8zm3.1-2.4c.3 0 .5.2.5.5s-.2.5-.5.5h-1.4v.9h1.4c.3 0 .5.2.5.5s-.2.5-.5.5h-1.9c-.3 0-.5-.2-.5-.5V9.1c0-.3.2-.5.5-.5H18c.3 0 .5.2.5.5s-.2.5-.5.5h-1.4v.9H18z"/></svg><span class="lf-t"><strong>แชตกับเรา</strong><small>ตอบทาง LINE 08:00–17:00 น.</small></span></a>
+<div class="callbar" role="region" aria-label="ติดต่อด่วน">
+<a class="call" href="tel:0892216221" data-pick><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg><span>โทรสั่ง</span></a>
+<a class="book" href="booking.html" aria-current="page"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg><span>จองคิว</span></a>
+<a class="line" href="https://lin.ee/pB8bsdM" target="_blank" rel="noopener" aria-label="เพิ่มเพื่อน LINE Official Account ของบริษัท"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12 3C6.5 3 2 6.6 2 11c0 3.9 3.5 7.2 8.3 7.9.3.1.8.2.9.5.1.3.1.7 0 1l-.1.9c0 .3-.2 1 .9.6 1.1-.5 6-3.5 8.2-6.1C21.6 14.3 22 12.7 22 11c0-4.4-4.5-8-10-8zM8.3 13.4H6.4c-.3 0-.5-.2-.5-.5V9.1c0-.3.2-.5.5-.5s.5.2.5.5v3.3h1.4c.3 0 .5.2.5.5s-.2.5-.5.5zm2-.5c0 .3-.2.5-.5.5s-.5-.2-.5-.5V9.1c0-.3.2-.5.5-.5s.5.2.5.5v3.8zm4.6 0c0 .2-.1.4-.3.5h-.2c-.2 0-.3-.1-.4-.2l-2-2.6v2.3c0 .3-.2.5-.5.5s-.5-.2-.5-.5V9.1c0-.2.1-.4.3-.5h.2c.2 0 .3.1.4.2l2 2.6V9.1c0-.3.2-.5.5-.5s.5.2.5.5v3.8zm3.1-2.4c.3 0 .5.2.5.5s-.2.5-.5.5h-1.4v.9h1.4c.3 0 .5.2.5.5s-.2.5-.5.5h-1.9c-.3 0-.5-.2-.5-.5V9.1c0-.3.2-.5.5-.5H18c.3 0 .5.2.5.5s-.2.5-.5.5h-1.4v.9H18z"/></svg><span>แอดไลน์</span></a>
+</div>
+<script src="i18n.js"></script>
+<script src="https://static.line-scdn.net/liff/edge/2/sdk.js" charset="utf-8"></script>
+<script src="config.js"></script>
+<script>
+(function(){
+  var btn=document.getElementById('menu-btn'),nav=document.getElementById('mainnav');
+  function close(){nav.classList.remove('open');btn.setAttribute('aria-expanded','false');}
+  btn.addEventListener('click',function(){var o=nav.classList.toggle('open');btn.setAttribute('aria-expanded',o);});
+  nav.querySelectorAll('a').forEach(function(a){a.addEventListener('click',close);});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')close();});
+  document.addEventListener('click',function(e){if(!nav.contains(e.target)&&!btn.contains(e.target))close();});
+})();
+
+(function(){
+  var d=document.getElementById('callpick');
+  if(!d||typeof d.showModal!=='function')return;
+  document.querySelectorAll('[data-pick]').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();d.showModal();});});
+  d.querySelector('.cp-close').addEventListener('click',function(){d.close();});
+  d.addEventListener('click',function(e){if(e.target===d)d.close();});
+})();
+
+(function(){
+  var API_URL = window.PTR_API_URL || '';   /* ตั้งค่าในไฟล์ config.js */
+  var LIFF_ID = window.PTR_LIFF_ID || '';
+  var DEMO = !/^https:\/\/script\.google\.com\//.test(API_URL);
+  var LINE_OK = DEMO || /^\d+-\w+$/.test(LIFF_ID); /* ยังไม่ตั้ง LINE ก็จอง/เช็กด้วยเบอร์โทรได้ */
+  var $ = function(id){return document.getElementById(id);};
+  var session = null, profile = null, liffReady = false, mode = 'line';
+
+  /* ---------- helpers ---------- */
+  function normPhone(v){ var d=String(v||'').replace(/\D/g,''); if(d.indexOf('66')===0&&d.length===11) d='0'+d.slice(2); return d; }
+  function validPhone(p){return /^0\d{8,9}$/.test(p);}
+  function pad(n){return (n<10?'0':'')+n;}
+  function isoDate(d){return d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate());}
+  function thaiDate(s){
+    var m=/^(\d{4})-(\d{2})-(\d{2})$/.exec(s||''); if(!m) return s||'';
+    var d=new Date(+m[1],+m[2]-1,+m[3]);
+    try{return d.toLocaleDateString('th-TH',{day:'numeric',month:'short',year:'numeric'});}catch(e){return s;}
+  }
+  function fmtPhone(p){p=String(p||'');return p.length===10?p.slice(0,3)+'-'+p.slice(3,6)+'-'+p.slice(6):p;}
+  function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
+  function safeUrl(u){return /^https?:\/\//i.test(u||'')?u:'';}
+  function ss(k,v){ try{ if(v===undefined) return sessionStorage.getItem(k); if(v===null) sessionStorage.removeItem(k); else sessionStorage.setItem(k,v); }catch(e){} return null; }
+  function loadSession(){ try{ return localStorage.getItem('ptr_session')||sessionStorage.getItem('ptr_session'); }catch(e){ return null; } }
+  function saveSession(s,remember){ try{ (remember?localStorage:sessionStorage).setItem('ptr_session',s); (remember?sessionStorage:localStorage).removeItem('ptr_session'); }catch(e){} }
+  function clearSession(){ try{ localStorage.removeItem('ptr_session'); sessionStorage.removeItem('ptr_session'); }catch(e){} }
+
+  /* ---------- API (with demo fallback) ---------- */
+  var demo={bookings:[],sessions:{},n:0};
+  function api(p){
+    if(DEMO) return new Promise(function(res){ setTimeout(function(){ res(demoHandle(p)); },450); });
+    return fetch(API_URL,{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(p)})
+      .then(function(r){return r.json();});
+  }
+  function demoProfile(){ var b=demo.bookings[demo.bookings.length-1]; return b?{name:b.name,phone:b.phone,address:b.address,map:b.map}:null; }
+  function demoHandle(p){
+    if(p.action==='line_login'){ var s='demo-'+Date.now(); demo.sessions[s]=1; return {ok:true,session:s,user:{name:'ลูกค้าทดลอง',picture:''},profile:demoProfile()}; }
+    if(p.action==='lookup') return {ok:true,items:demo.bookings.filter(function(b){return b.phone===p.phone;}).slice().reverse().map(function(b){return {id:b.id,created:b.created,name:String(b.name).slice(0,2)+'•••',qty:b.qty,strength:b.strength,job:b.job,date:b.date,slot:b.slot,address:String(b.address).slice(0,14)+'•••',status:b.status};})};
+    if(p.action==='book_guest'){ p.action='book'; p.session='__guest'; demo.sessions.__guest=1; }
+    if(!demo.sessions[p.session]) return {ok:false,auth:false,error:'กรุณาเข้าสู่ระบบด้วย LINE อีกครั้ง'};
+    if(p.action==='me') return {ok:true,user:{name:'ลูกค้าทดลอง',picture:''},profile:demoProfile()};
+    if(p.action==='logout'){ delete demo.sessions[p.session]; return {ok:true}; }
+    if(p.action==='my_history') return {ok:true,items:demo.bookings.slice().reverse().map(function(b,i,arr){ var o=JSON.parse(JSON.stringify(b)); if(i===arr.length-1){ o.trucks=[{plate:'ตัวอย่าง 70-1234',driver:'สมชาย'}]; o.tracking={state:'กำลังไป',text:'กำลังไป 08:20',site:{lat:14.5896,lng:100.4551},trucks:[{plate:'ตัวอย่าง 70-1234',driver:'สมชาย',lat:14.6120,lng:100.4300,km:3.4,ts:Date.now()-120000}]}; } return o; })};
+    if(p.action==='book'){
+      var id='PTR-ทดลอง-'+pad(++demo.n);
+      demo.bookings.push({id:id,created:new Date().toLocaleString('th-TH'),job:p.job,name:p.name,phone:p.phone,qty:p.qty,strength:p.strength,date:p.date,slot:p.slot,address:p.address,map:p.map,note:p.note,status:'รอยืนยัน'});
+      return {ok:true,id:id};
+    }
+    return {ok:false,error:'คำสั่งไม่ถูกต้อง'};
+  }
+
+  /* ---------- views ---------- */
+  function show(view){ // 'checking' | 'auth' | 'main'
+    $('bk-checking').hidden = view!=='checking';
+    $('bk-auth').hidden = view!=='auth';
+    $('bk-main').hidden = view!=='main';
+  }
+  function authError(msg){ $('a-err').textContent = msg||''; }
+
+  function setLoggedIn(user, prof){
+    mode='line'; setModeUI();
+    profile = prof || null;
+    $('u-name').textContent = (user&&user.name)||'ลูกค้า';
+    var pic = $('u-pic'), url = safeUrl(user&&user.picture);
+    if(url){ pic.src=url; pic.hidden=false; } else { pic.hidden=true; pic.removeAttribute('src'); }
+    if(profile){
+      if(!f.name.value) f.name.value = profile.name||'';
+      if(!f.phone.value) f.phone.value = fmtPhone(profile.phone||'');
+      if(!f.address.value) f.address.value = profile.address||'';
+      if(!f.map.value) f.map.value = profile.map||'';
+      if(window.ptrMapSync) ptrMapSync();
+    } else if(!f.name.value && user && user.name){ f.name.value = user.name; }
+    show('main');
+    if(location.hash==='#history'){ showTab('his'); loadHistory(); }
+  }
+
+  function setModeUI(){
+    var g = mode==='guest';
+    $('u-line-text').hidden=g; $('u-guest-text').hidden=!g;
+    $('u-logout').hidden=g; $('u-toline').hidden=!g;
+    if(g) $('u-pic').hidden=true;
+    $('h-title').textContent = g ? 'เช็กการจองด้วยเบอร์โทร' : 'การจองของฉัน';
+    $('h-refresh').hidden=g; $('h-lookup').hidden=!g; $('h-lhint').hidden=!g;
+    $('t-his').textContent = g ? 'เช็กการจอง' : 'การจองของฉัน';
+  }
+  function startGuest(tab){
+    mode='guest'; session=null; setModeUI(); $('h-list').innerHTML=''; $('h-err').textContent='';
+    try{ var gp=localStorage.getItem('ptr_guest_phone'); if(gp){ $('h-phone').value=fmtPhone(gp); if(!f.phone.value) f.phone.value=fmtPhone(gp); } }catch(e){}
+    show('main'); showTab(tab||'new');
+    if(tab==='his') $('h-phone').focus();
+  }
+  $('a-guest').addEventListener('click',function(){ startGuest('new'); });
+  $('a-lookup').addEventListener('click',function(){ startGuest('his'); });
+  $('u-toline').addEventListener('click',function(){ mode='line'; show('auth'); authError(''); });
+  function logout(msg){
+    var s=session; session=null; clearSession();
+    if(s) api({action:'logout',session:s}).catch(function(){});
+    try{ if(liffReady && window.liff && liff.isLoggedIn()) liff.logout(); }catch(e){}
+    $('h-list').innerHTML=''; show('auth'); authError(msg||'');
+  }
+  $('u-logout').addEventListener('click',function(){ logout(); });
+
+  /* ---------- LINE login ---------- */
+  function exchange(idToken){
+    return api({action:'line_login',idToken:idToken}).then(function(r){
+      if(!r||!r.ok){
+        if(r&&r.relogin){ try{ liff.logout(); }catch(e){} }
+        throw new Error(r&&r.error||'เข้าสู่ระบบไม่สำเร็จ');
+      }
+      session=r.session; saveSession(session, ss('ptr_remember')!=='0'); ss('ptr_remember',null);
+      setLoggedIn(r.user, r.profile);
+    });
+  }
+
+  $('a-line').addEventListener('click',function(){
+    authError('');
+    var remember = $('a-remember').checked;
+    ss('ptr_remember', remember?'1':'0');
+    if(f.qty.value) ss('ptr_qty', f.qty.value);
+    if(f.strength.selectedIndex>0) ss('ptr_strength', f.strength.value);
+    var btn=$('a-line'); btn.disabled=true;
+    if(DEMO){
+      exchange('demo').catch(function(x){ authError(x.message); }).then(function(){ btn.disabled=false; });
+      return;
+    }
+    if(!liffReady){ btn.disabled=false; authError('ระบบ LINE ยังโหลดไม่เสร็จ กรุณาลองใหม่อีกครั้ง'); return; }
+    if(liff.isLoggedIn()){
+      var t=liff.getIDToken();
+      if(t){ exchange(t).catch(function(x){ authError(x.message); }).then(function(){ btn.disabled=false; }); return; }
+    }
+    liff.login({ redirectUri: location.origin + location.pathname });
+  });
+
+  function boot(){
+    var q=null;
+    try{ q=new URLSearchParams(location.search).get('qty'); }catch(e){}
+    q = q || ss('ptr_qty'); ss('ptr_qty',null);
+    if(q && +q>0) f.qty.value=q;
+    var st=null; try{ st=new URLSearchParams(location.search).get('strength'); }catch(e){}
+    st = st || ss('ptr_strength'); ss('ptr_strength',null);
+    if(st){ Array.prototype.forEach.call(f.strength.options,function(o){ if(o.value===st) f.strength.value=st; }); }
+
+    var saved = loadSession();
+    var start = saved
+      ? api({action:'me',session:saved}).then(function(r){
+          if(r&&r.ok){ session=saved; setLoggedIn(r.user,r.profile); return true; }
+          clearSession(); return false;
+        }).catch(function(){ return false; })
+      : Promise.resolve(false);
+
+    start.then(function(done){
+      if(done) return;
+      if(DEMO || !LINE_OK){ show('auth'); return; }
+      if(!window.liff){ show('auth'); authError('โหลดระบบ LINE ไม่สำเร็จ กรุณารีเฟรชหน้า หรือโทรสั่งโดยตรง'); return; }
+      return liff.init({ liffId: LIFF_ID }).then(function(){
+        liffReady=true;
+        if(liff.isLoggedIn()){
+          var t=liff.getIDToken();
+          try{ history.replaceState(null,'',location.pathname+location.hash); }catch(e){}
+          if(t) return exchange(t).catch(function(x){ show('auth'); authError(x.message); });
+        }
+        show('auth');
+      }).catch(function(){ show('auth'); authError('เชื่อมต่อ LINE ไม่สำเร็จ กรุณาลองใหม่อีกครั้ง'); });
+    });
+  }
+
+  /* ---------- tabs ---------- */
+  var tNew=$('t-new'), tHis=$('t-his'), pNew=$('p-new'), pHis=$('p-his');
+  function showTab(which, focus){
+    var his = which==='his';
+    tNew.classList.toggle('on',!his); tHis.classList.toggle('on',his);
+    tNew.setAttribute('aria-selected',!his); tHis.setAttribute('aria-selected',his);
+    tNew.tabIndex = his?-1:0; tHis.tabIndex = his?0:-1;
+    pNew.hidden = his; pHis.hidden = !his;
+    if(focus) (his?tHis:tNew).focus();
+  }
+  tNew.addEventListener('click',function(){ showTab('new'); });
+  tHis.addEventListener('click',function(){ showTab('his'); loadHistory(); });
+  [tNew,tHis].forEach(function(t){ t.addEventListener('keydown',function(e){
+    if(e.key==='ArrowRight'||e.key==='ArrowLeft'){ e.preventDefault(); var to=t===tNew?'his':'new'; showTab(to,true); if(to==='his') loadHistory(); }
+  }); });
+
+  /* ---------- form ---------- */
+  var f=$('bk-form');
+  var today=new Date(); f.date.min=isoDate(today);
+  var tmr=new Date(today.getTime()+86400000); f.date.value=isoDate(tmr);
+  function syncQuick(){ Array.prototype.forEach.call(document.querySelectorAll('.bk-qbtn'),function(b){
+    var on = f.date.value===isoDate(new Date(today.getTime()+(+b.getAttribute('data-days'))*86400000));
+    b.classList.toggle('on',on); b.setAttribute('aria-pressed',on);
+  }); }
+  document.querySelector('.bk-quick').addEventListener('click',function(e){
+    var b=e.target.closest('.bk-qbtn'); if(!b) return;
+    f.date.value=isoDate(new Date(today.getTime()+(+b.getAttribute('data-days'))*86400000));
+    setInvalid(f.date,false); syncQuick();
+  });
+  f.date.addEventListener('change',syncQuick); syncQuick();
+
+
+  function setInvalid(el,bad,msg){
+    if(bad) el.setAttribute('aria-invalid','true'); else el.removeAttribute('aria-invalid');
+    var fe=el.id&&document.getElementById('e-'+el.id.replace(/^f-/,'')); if(fe) fe.textContent=bad?(msg||''):'';
+  }
+  f.addEventListener('input',function(e){ if(e.target.hasAttribute('aria-invalid')) setInvalid(e.target,false); });
+  f.addEventListener('change',function(e){ if(e.target.hasAttribute('aria-invalid')) setInvalid(e.target,false); });
+
+  f.addEventListener('submit',function(e){
+    e.preventDefault();
+    var err=$('bk-err'); err.textContent='';
+    var phone=normPhone(f.phone.value), qty=parseFloat(f.qty.value);
+    var checks=[
+      [f.job, !!f.job.value, 'เลือกประเภทงาน'],
+      [f.qty, qty>0 && qty<=200, 'ใส่จำนวนคิว 0.5–200 (ไม่รู้ กดลิงก์คำนวณด้านล่างช่อง)'],
+      [f.date, /^\d{4}-\d{2}-\d{2}$/.test(f.date.value) && f.date.value>=f.date.min, 'เลือกวันที่ตั้งแต่วันนี้เป็นต้นไป'],
+      [f.address, f.address.value.trim().length>=5, 'กรอกที่อยู่หน้างาน อย่างน้อยตำบลและอำเภอ'],
+      [f.name, f.name.value.trim().length>0, 'กรอกชื่อผู้จองหรือชื่อบริษัท'],
+      [f.phone, validPhone(phone), 'เบอร์โทร 9–10 หลัก ขึ้นต้นด้วย 0 เช่น 089-221-6221'],
+      [f.consent, f.consent.checked, 'กรุณาติ๊กยินยอมให้เก็บข้อมูลก่อนส่ง']
+    ];
+    var first=null, msgs=[];
+    checks.forEach(function(c){ setInvalid(c[0],!c[1],c[2]); if(!c[1]){ msgs.push(c[2]); if(!first) first=c[0]; } });
+    if(first){
+      var onlyConsent = msgs.length===1 && first===f.consent;
+      err.textContent = onlyConsent ? msgs[0] : ('ยังส่งไม่ได้ มี '+msgs.length+' ข้อที่ต้องแก้ไข (ดูข้อความสีแดงใต้แต่ละช่อง)');
+      first.focus(); first.scrollIntoView({block:'center',behavior:'smooth'}); return;
+    }
+
+    var data={action:mode==='guest'?'book_guest':'book',session:session,job:f.job.value,name:f.name.value.trim(),phone:phone,qty:qty,strength:f.strength.value,date:f.date.value,slot:f.slot.value,
+      address:f.address.value.trim(),map:f.map.value.trim(),note:f.note.value.trim(),consent:f.consent.checked,website:f.website.value};
+    var btn=$('bk-submit'); btn.disabled=true; btn.textContent='กำลังส่ง...';
+    api(data).then(function(r){
+      if(r&&r.auth===false){ logout(r.error); return; }
+      if(!r||!r.ok) throw new Error(r&&r.error||'ส่งไม่สำเร็จ');
+      profile={name:data.name,phone:phone,address:data.address,map:data.map};
+      if(mode==='guest'){ try{ localStorage.setItem('ptr_guest_phone',phone); }catch(e){} $('h-phone').value=fmtPhone(phone); }
+      $('d-id').textContent=r.id;
+      $('d-sum').textContent=data.job+' • '+qty+' คิว • '+data.strength+' • '+thaiDate(data.date)+' '+data.slot;
+      f.hidden=true; $('bk-done').hidden=false; $('bk-done').focus();
+    }).catch(function(x){
+      err.textContent=(x&&x.message?x.message:'ส่งไม่สำเร็จ')+' — ลองใหม่อีกครั้ง หรือโทรสั่งโดยตรง';
+    }).then(function(){ btn.disabled=false; btn.textContent='ส่งคำขอจองคิว'; });
+  });
+
+  $('d-new').addEventListener('click',function(){
+    var keep={name:f.name.value,phone:f.phone.value,address:f.address.value,map:f.map.value};
+    f.reset(); f.name.value=keep.name; f.phone.value=keep.phone; f.address.value=keep.address; f.map.value=keep.map; if(window.ptrMapSync) ptrMapSync();
+    f.date.value=isoDate(tmr); syncQuick();
+    $('bk-done').hidden=true; f.hidden=false; f.qty.focus();
+  });
+  $('d-his').addEventListener('click',function(){ showTab('his',true); loadHistory(); });
+
+  /* ---------- history ---------- */
+  function badge(s){
+    var c = s==='ยืนยันแล้ว'?'s-ok':s==='จัดส่งแล้ว'?'s-done':s==='ยกเลิก'?'s-cancel':'s-wait';
+    return '<span class="bk-badge '+c+'">'+esc(s||'รอยืนยัน')+'</span>';
+  }
+  var lastItems=[], trackTimer=null;
+  function ago(ts){ if(!ts) return ''; var m=Math.round((Date.now()-ts)/60000); return m<1?'อัปเดตเมื่อสักครู่':'อัปเดต '+m+' นาทีที่แล้ว'; }
+  function trackHtml(it){
+    var t=it.tracking; if(!t) return '';
+    if(t.state==='ถึงหน้างาน') return '<div class="bk-track arr">📍 รถถึงหน้างานแล้ว'+(t.text?' <span>('+esc(t.text.replace(/^ถึงหน้างาน\s*/,''))+')</span>':'')+'</div>';
+    var parts=(t.trucks||[]).map(function(x){
+      return esc(x.plate)+(x.km!=null?' • ห่างประมาณ '+x.km+' กม.':'')+(x.ts?' • '+ago(x.ts):' • รอสัญญาณตำแหน่ง');
+    }).join('<br>');
+    var canMap=(t.trucks||[]).some(function(x){return x.lat!=null;});
+    return '<div class="bk-track"><b>🚚 รถกำลังไปหน้างาน</b><span>'+parts+'</span>'+
+      (canMap?'<button type="button" class="bk-btn2 bk-trackbtn" data-track="'+esc(it.id)+'">ดูตำแหน่งรถบนแผนที่</button>':'')+'</div>';
+  }
+  function scheduleTrack(items){
+    clearTimeout(trackTimer);
+    if(!items.some(function(x){return x.tracking&&x.tracking.state==='กำลังไป';})) return;
+    trackTimer=setTimeout(function(){ if(!$('p-his').hidden && document.visibilityState==='visible') loadHistory(); else scheduleTrack(lastItems); },60000);
+  }
+  var trMap=null, trLayer=null;
+  document.addEventListener('click',function(e){
+    var b=e.target.closest('[data-track]'); if(!b) return;
+    var it=lastItems.filter(function(x){return x.id===b.getAttribute('data-track');})[0]; if(!it||!it.tracking) return;
+    var dlg=$('tr-dlg'); $('tr-info').textContent='กำลังโหลดแผนที่...'; dlg.showModal();
+    (window.ptrLoadLeaflet?window.ptrLoadLeaflet():Promise.reject()).then(function(){
+      if(!trMap){
+        trMap=L.map('tr-map');
+        L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>'}).addTo(trMap);
+      }
+      if(trLayer) trLayer.remove(); trLayer=L.layerGroup().addTo(trMap);
+      var pts=[], t=it.tracking;
+      if(t.site){ L.circleMarker([t.site.lat,t.site.lng],{radius:9,color:'#FFFFFF',weight:3,fillColor:'#1E4E9E',fillOpacity:1}).bindTooltip('หน้างาน',{permanent:true,direction:'top'}).addTo(trLayer); pts.push([t.site.lat,t.site.lng]); }
+      (t.trucks||[]).forEach(function(x){ if(x.lat==null) return;
+        L.circleMarker([x.lat,x.lng],{radius:11,color:'#FFFFFF',weight:3,fillColor:'#B4440E',fillOpacity:1}).bindTooltip('🚚 '+x.plate,{permanent:true,direction:'top'}).addTo(trLayer); pts.push([x.lat,x.lng]); });
+      setTimeout(function(){ trMap.invalidateSize(); if(pts.length>1) trMap.fitBounds(pts,{padding:[50,50],maxZoom:16}); else if(pts.length) trMap.setView(pts[0],15); },60);
+      var x0=(t.trucks||[]).filter(function(x){return x.lat!=null;})[0];
+      $('tr-info').textContent=x0?('รถ '+x0.plate+(x0.km!=null?' ห่างหน้างานประมาณ '+x0.km+' กม. (เส้นตรง)':'')+' • '+ago(x0.ts)):'';
+    }).catch(function(){ $('tr-info').textContent='โหลดแผนที่ไม่สำเร็จ'; });
+  });
+  $('tr-close').addEventListener('click',function(){ $('tr-dlg').close(); });
+  $('tr-close2').addEventListener('click',function(){ $('tr-dlg').close(); });
+  function render(items){
+    lastItems=items||[]; scheduleTrack(lastItems);
+    var box=$('h-list');
+    if(!items.length){ box.innerHTML='<p class="bk-empty">ยังไม่มีการจอง</p>'; return; }
+    box.innerHTML=items.map(function(it){
+      var map=safeUrl(it.map);
+      return '<article class="bk-item"><div class="bk-item-top"><span class="bk-item-id">'+esc(it.id)+'</span>'+badge(it.status)+'</div>'+
+        '<div class="bk-item-main">'+(it.job?esc(it.job)+' • ':'')+esc(it.qty)+' คิว • '+esc(it.strength)+'</div>'+
+        '<div class="bk-item-sub">วันที่เท '+esc(thaiDate(it.date))+' '+esc(it.slot)+'</div>'+
+        trackHtml(it)+
+        (it.trucks&&it.trucks.length?'<div class="bk-item-sub bk-item-truck">รถที่จัดส่ง: '+it.trucks.map(function(t){return esc(t.plate)+' (คนขับ '+esc(t.driver)+')';}).join(', ')+'</div>':'')+
+        '<div class="bk-item-sub">'+esc(it.name)+(it.phone?' • '+esc(fmtPhone(it.phone)):'')+'</div>'+
+        '<div class="bk-item-sub">'+esc(it.address)+(map?' • <a href="'+esc(map)+'" target="_blank" rel="noopener">แผนที่</a>':'')+'</div>'+
+        (it.note?'<div class="bk-item-sub">หมายเหตุ: '+esc(it.note)+'</div>':'')+
+        (it.created?'<div class="bk-item-sub">จองเมื่อ '+esc(it.created)+'</div>':'')+'</article>';
+    }).join('');
+  }
+  function lookupHistory(){
+    var err=$('h-err'); err.textContent='';
+    var inp=$('h-phone'), phone=normPhone(inp.value);
+    if(!validPhone(phone)){ inp.setAttribute('aria-invalid','true'); err.textContent='ใส่เบอร์โทรที่ใช้จอง 9–10 หลัก'; inp.focus(); return; }
+    inp.removeAttribute('aria-invalid');
+    var btn=$('h-lbtn'); btn.disabled=true; btn.textContent='กำลังค้นหา...';
+    api({action:'lookup',phone:phone}).then(function(r){
+      if(!r||!r.ok) throw new Error(r&&r.error||'ค้นหาไม่สำเร็จ');
+      try{ localStorage.setItem('ptr_guest_phone',phone); }catch(e){}
+      var items=r.items||[];
+      if(!items.length){ $('h-list').innerHTML='<p class="bk-empty">ไม่พบการจองของเบอร์นี้ ถ้าเพิ่งโทรจอง เจ้าหน้าที่อาจยังไม่ได้ลงระบบ</p>'; return; }
+      render(items);
+    }).catch(function(x){ err.textContent=(x.message||'ค้นหาไม่สำเร็จ')+' — ลองใหม่อีกครั้ง'; })
+      .then(function(){ btn.disabled=false; btn.textContent='เช็กการจอง'; });
+  }
+  $('h-lookup').addEventListener('submit',function(e){ e.preventDefault(); lookupHistory(); });
+  function loadHistory(){
+    if(mode==='guest'){ var gp=normPhone($('h-phone').value); if(validPhone(gp)) lookupHistory(); return; }
+    if(!session) return;
+    var err=$('h-err'); err.textContent='';
+    var btn=$('h-refresh'); btn.disabled=true; btn.textContent='กำลังโหลด...';
+    api({action:'my_history',session:session}).then(function(r){
+      if(r&&r.auth===false){ logout(r.error); return; }
+      if(!r||!r.ok) throw new Error(r&&r.error||'โหลดประวัติไม่สำเร็จ');
+      render(r.items||[]);
+    }).catch(function(x){ err.textContent=(x.message||'โหลดประวัติไม่สำเร็จ')+' — กดรีเฟรชเพื่อลองใหม่'; })
+      .then(function(){ btn.disabled=false; btn.textContent='รีเฟรช'; });
+  }
+  $('h-refresh').addEventListener('click',loadHistory);
+
+  if(DEMO) $('bk-demo').hidden=false;
+  if(!LINE_OK){
+    $('a-line').hidden=true; $('a-remember').closest('label').hidden=true; $('u-toline').style.display='none';
+    var ah=document.querySelector('#bk-auth h2'); if(ah) ah.textContent='จองคิวหรือเช็กการจอง';
+    var ap=document.querySelector('#bk-auth > p'); if(ap) ap.textContent='จองคิวด้วยเบอร์โทร แล้วเจ้าหน้าที่จะโทรยืนยันคิว ราคา และเวลาจัดส่ง';
+    var or=document.querySelector('.bk-or span'); if(or) or.textContent='เลือกสิ่งที่ต้องการ';
+    var hint=document.querySelector('#bk-auth .bk-hint'); if(hint) hint.hidden=true;
+    $('a-guest').className='bk-btn'; 
+  }
+  boot();
+})();
+
+(function(){
+  var API_URL = window.PTR_API_URL || '';
+  var DEMO = !/^https:\/\/script\.google\.com\//.test(API_URL);
+  var STATUSES = ['รอยืนยัน','ยืนยันแล้ว','จัดส่งแล้ว','ยกเลิก'];
+  var $ = function(id){return document.getElementById(id);};
+  var token = null, items = [], trucks = [], positions = {}, products = [], vatMode = 'incl', fType = '', fStatus = 'รอยืนยัน', timer = null, assignFor = null, editTruck = null;
+
+  function pad(n){return (n<10?'0':'')+n;}
+  function iso(d){return d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate());}
+  var TODAY = iso(new Date()), TMR = iso(new Date(Date.now()+86400000));
+  function thaiDate(s, long){
+    var m=/^(\d{4})-(\d{2})-(\d{2})$/.exec(s||''); if(!m) return s||'-';
+    var d=new Date(+m[1],+m[2]-1,+m[3]);
+    try{return d.toLocaleDateString('th-TH',long?{weekday:'short',day:'numeric',month:'short',year:'numeric'}:{day:'numeric',month:'short'});}catch(e){return s;}
+  }
+  function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
+  function fmtPhone(p){p=String(p||'');return p.length===10?p.slice(0,3)+'-'+p.slice(3,6)+'-'+p.slice(6):p.length===9?p.slice(0,2)+'-'+p.slice(2,5)+'-'+p.slice(5):p;}
+  function normPhone(v){var d=String(v||'').replace(/\D/g,''); if(d.indexOf('66')===0&&d.length===11) d='0'+d.slice(2); return d;}
+  function num(v){var x=parseFloat(v);return isFinite(x)?x:0;}
+  function fmtQ(v){return (Math.round(v*100)/100).toLocaleString('th-TH');}
+  function safeUrl(u){return /^https?:\/\//i.test(u||'')?u:'';}
+  function truckById(id){for(var i=0;i<trucks.length;i++) if(trucks[i].id===id) return trucks[i]; return null;}
+  function tripsFor(qty, ids){
+    var cap=ids.reduce(function(s,id){var t=truckById(id);return s+(t?num(t.cap):0);},0);
+    return cap>0?{cap:cap,trips:Math.ceil(num(qty)/cap)}:null;
+  }
+
+  /* ---------- demo backend ---------- */
+  var demo = (function(){
+    function d(off){return iso(new Date(Date.now()+off*86400000));}
+    return {
+      vatMode:'incl',
+      products:[
+        {code:'C180',name:'คอนกรีตผสมเสร็จ 180 ksc',unit:'คิว',price:1900,active:true},
+        {code:'C210',name:'คอนกรีตผสมเสร็จ 210 ksc',unit:'คิว',price:2000,active:true},
+        {code:'C240',name:'คอนกรีตผสมเสร็จ 240 ksc',unit:'คิว',price:2100,active:true},
+        {code:'C280',name:'คอนกรีตผสมเสร็จ 280 ksc',unit:'คิว',price:2250,active:true},
+        {code:'C320',name:'คอนกรีตผสมเสร็จ 320 ksc',unit:'คิว',price:2400,active:true},
+        {code:'S01',name:'ค่ารถปั๊มคอนกรีต',unit:'ครั้ง',price:3500,active:true},
+        {code:'S02',name:'ค่าขนส่ง (สั่งต่ำกว่า 2 คิว)',unit:'เที่ยว',price:500,active:true}
+      ],
+      trucks:[
+        {id:'T001',plate:'ตัวอย่าง 70-1234',type:'สิบล้อ',cap:'6',driver:'สมชาย',driverPhone:'0811111111',active:true},
+        {id:'T002',plate:'ตัวอย่าง 70-5678',type:'สิบล้อ',cap:'6',driver:'วิชัย',driverPhone:'0822222222',active:true},
+        {id:'T003',plate:'ตัวอย่าง 71-0001',type:'หกล้อ',cap:'3',driver:'ประเสริฐ',driverPhone:'0833333333',active:true}
+      ],
+      items:[
+        {id:'PTR-ตัวอย่าง-0001',delivery:'กำลังไป 08:20 (ตัวอย่าง 71-0001)',inote:'ราคาตกลง 2,xxx บาท/คิว มัดจำแล้ว',job:'พื้นบ้าน / พื้นอาคาร',viaLine:true,created:'เมื่อวาน 09:12',name:'คุณสมชาย ใจดี',phone:'0812345678',qty:'4',strength:'240 ksc',date:d(0),slot:'เช้า (08:00–10:00)',address:'12/3 ม.4 ต.โพสะ อ.เมืองอ่างทอง',map:'https://maps.google.com/?q=14.58,100.45',note:'ซอยแคบ ใช้รถหกล้อ',status:'ยืนยันแล้ว',trucks:['T003']},
+        {id:'PTR-ตัวอย่าง-0002',job:'ถนน / ทางเข้า',viaLine:true,created:'วันนี้ 08:40',name:'หจก. ตัวอย่างก่อสร้าง',phone:'0898765432',qty:'12',strength:'280 ksc',date:d(1),slot:'บ่าย (13:00–17:00)',address:'ถนนอยุธยา–อ่างทอง กม.5 ต.บางแก้ว',map:'',note:'ต้องการรถปั๊ม',status:'รอยืนยัน',trucks:[]},
+        {id:'PTR-ตัวอย่าง-0003',job:'ลานจอดรถ / ลานบ้าน',viaLine:false,created:'วันนี้ 10:05',name:'คุณมาลี',phone:'0855550000',qty:'2.5',strength:'ไม่แน่ใจ ให้เจ้าหน้าที่แนะนำ',date:d(1),slot:'เช้า (08:00–10:00)',address:'45 ม.2 ต.อ่างแก้ว อ.โพธิ์ทอง',map:'',note:'',status:'รอยืนยัน',trucks:['T001']},
+        {id:'PTR-ตัวอย่าง-0004',price:{lines:[{code:'C210',name:'คอนกรีตผสมเสร็จ 210 ksc',unit:'คิว',qty:6,price:2000}],discount:0},total:12000,pay:'ชำระแล้ว',job:'งานฟาร์ม / โรงงาน',viaLine:true,created:'3 วันก่อน',name:'คุณประเสริฐ',phone:'0861112222',qty:'6',strength:'210 ksc',date:d(-1),slot:'สาย (10:00–12:00)',address:'88 ม.7 ต.บางจัก อ.วิเศษชัยชาญ',map:'',note:'',status:'จัดส่งแล้ว',trucks:['T002']}
+      ]
+    };
+  })();
+  function clone(o){return JSON.parse(JSON.stringify(o));}
+  function demoHandle(p){
+    if(p.action==='admin_login') return {ok:true,token:'demo'};
+    if(p.action==='admin_list') return {ok:true,items:clone(demo.items),trucks:clone(demo.trucks),products:clone(demo.products),vatMode:demo.vatMode,positions:{T003:{lat:14.5752,lng:100.4410,ts:Date.now()-180000}},lastBackup:'',sheetUrl:'https://docs.google.com/spreadsheets/'};
+    if(p.action==='admin_status'){demo.items.forEach(function(x){if(x.id===p.id)x.status=p.status;});return {ok:true};}
+    if(p.action==='admin_price'){var tot=null;demo.items.forEach(function(x){if(x.id===p.id){x.price=p.lines.length?{lines:p.lines,discount:p.discount}:null;tot=p.lines.length?p.lines.reduce(function(s,l){return s+l.qty*l.price;},0)-p.discount:null;x.total=tot;x.pay=p.pay;}});return {ok:true,total:tot};}
+    if(p.action==='admin_product_save'){var pr=p.product,ex=null;demo.products.forEach(function(x){if(x.code===pr.originalCode)ex=x;});if(demo.products.some(function(x){return x.code===pr.code&&x!==ex;}))return {ok:false,error:'รหัสสินค้านี้มีอยู่แล้ว'};if(ex){ex.code=pr.code;ex.name=pr.name;ex.unit=pr.unit;ex.price=pr.price;ex.active=pr.active;}else demo.products.push({code:pr.code,name:pr.name,unit:pr.unit,price:pr.price,active:pr.active});return {ok:true,products:clone(demo.products)};}
+    if(p.action==='admin_vat'){demo.vatMode=p.mode;return {ok:true};}
+    if(p.action==='admin_note'){demo.items.forEach(function(x){if(x.id===p.id)x.inote=p.note;});return {ok:true};}
+    if(p.action==='admin_driver_link'){var tk='demo'+Math.random().toString(36).slice(2)+Math.random().toString(36).slice(2)+'xxxxxxxx';demo.trucks.forEach(function(x){if(x.id===p.truckId)x.driverToken=tk;});return {ok:true,driverToken:tk};}
+    if(p.action==='admin_backup'){var d=new Date();return {ok:true,lastBackup:d.toLocaleDateString('th-TH')+' '+d.toLocaleTimeString('th-TH',{hour:'2-digit',minute:'2-digit'})};}
+    if(p.action==='admin_assign'){demo.items.forEach(function(x){if(x.id===p.id)x.trucks=p.trucks.slice();});return {ok:true};}
+    if(p.action==='admin_truck_save'){
+      var t=p.truck, ex=null; demo.trucks.forEach(function(x){if(x.id===t.id)ex=x;});
+      if(ex){Object.keys(t).forEach(function(k){ex[k]=t[k];});}
+      else{t.id='T'+String(demo.trucks.length+1).padStart(3,'0');demo.trucks.push(t);}
+      return {ok:true,trucks:clone(demo.trucks)};
+    }
+    return {ok:false,error:'คำสั่งไม่ถูกต้อง'};
+  }
+  function api(payload){
+    if(DEMO) return new Promise(function(res){setTimeout(function(){res(demoHandle(payload));},300);});
+    return fetch(API_URL,{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(payload)})
+      .then(function(r){return r.json();});
+  }
+  function authFail(r){ if(r&&r.auth===false){ logout(r.error); return true; } return false; }
+
+  /* ---------- auth ---------- */
+  function showApp(on){
+    $('ad-login').hidden=on; $('ad-app').hidden=!on; $('ad-logout').hidden=!on; $('ad-trucks-btn').hidden=!on; $('ad-prices-btn').hidden=!on;
+  }
+  function logout(msg){
+    token=null; try{sessionStorage.removeItem('ptr_admin');}catch(e){}
+    clearInterval(timer); showApp(false); $('ad-sheet').hidden=true; $('ad-sheet2').hidden=true; $('ad-trucks').hidden=true; $('ad-prices').hidden=true;
+    $('ad-lerr').textContent=msg||''; $('ad-pass').value=''; $('ad-weak').hidden=true; ($('ad-user').value?$('ad-pass'):$('ad-user')).focus();
+  }
+  $('ad-logout').addEventListener('click',function(){logout();});
+  $('ad-login').addEventListener('submit',function(e){
+    e.preventDefault();
+    var user=$('ad-user').value.trim(), pw=$('ad-pass').value, btn=$('ad-lbtn'), err=$('ad-lerr'); err.textContent='';
+    if(!user){err.textContent='กรุณาใส่ชื่อผู้ใช้';$('ad-user').focus();return;}
+    if(!pw){err.textContent='กรุณาใส่รหัสผ่าน';$('ad-pass').focus();return;}
+    btn.disabled=true; btn.textContent='กำลังตรวจสอบ...';
+    api({action:'admin_login',username:user,password:pw}).then(function(r){
+      if(!r||!r.ok) throw new Error(r&&r.error||'เข้าสู่ระบบไม่สำเร็จ');
+      token=r.token; try{sessionStorage.setItem('ptr_admin',token); sessionStorage.setItem('ptr_admin_weak',r.weak?'1':'');}catch(e){}
+      $('ad-weak').hidden=!r.weak;
+      start();
+    }).catch(function(x){err.textContent=x.message||'เข้าสู่ระบบไม่สำเร็จ';})
+      .then(function(){btn.disabled=false;btn.textContent='เข้าสู่ระบบ';});
+  });
+  function start(){
+    showApp(true); load();
+    clearInterval(timer); timer=setInterval(function(){ var a=document.activeElement; var editing=a&&(a.tagName==='TEXTAREA'||a.tagName==='INPUT')&&$('ad-app').contains(a); if(!document.hidden && !$('ad-assign').open && !editing) load(true); },60000);
+  }
+
+  /* ---------- load ---------- */
+  function load(quiet){
+    var err=$('ad-err'); if(!quiet) err.textContent='';
+    var btn=$('ad-refresh'); btn.disabled=true; btn.textContent='กำลังโหลด...';
+    api({action:'admin_list',token:token}).then(function(r){
+      if(authFail(r)) return;
+      if(!r||!r.ok) throw new Error(r&&r.error||'โหลดข้อมูลไม่สำเร็จ');
+      items=(r.items||[]).map(function(x){ x.trucks=x.trucks||[]; return x; });
+      trucks=r.trucks||[]; positions=r.positions||{}; products=r.products||[]; vatMode=r.vatMode||'incl';
+      if(!$('ad-prices').hidden) renderProducts();
+      $('ad-backup-info').textContent=r.lastBackup?('สำรองข้อมูลล่าสุด '+r.lastBackup):'ยังไม่เคยสำรองข้อมูล';
+      if(r.sheetUrl){$('ad-sheet').href=r.sheetUrl;$('ad-sheet').hidden=false;$('ad-sheet2').href=r.sheetUrl;$('ad-sheet2').hidden=false;}
+      $('ad-updated').textContent='อัปเดตล่าสุด '+new Date().toLocaleTimeString('th-TH',{hour:'2-digit',minute:'2-digit'});
+      err.textContent=''; truckFilterOptions(); render(); renderTrucks();
+    }).catch(function(x){err.textContent=(x.message||'โหลดข้อมูลไม่สำเร็จ')+' — กดรีเฟรชเพื่อลองใหม่';})
+      .then(function(){btn.disabled=false;btn.textContent='รีเฟรช';});
+  }
+  $('ad-refresh').addEventListener('click',function(){load();});
+  $('ad-range').addEventListener('change',render);
+  $('ad-truckf').addEventListener('change',render);
+  $('ad-q').addEventListener('input',render);
+
+  function truckFilterOptions(){
+    var sel=$('ad-truckf'), cur=sel.value;
+    sel.innerHTML='<option value="">รถทุกคัน</option><option value="none">ยังไม่มอบหมายรถ</option>'+
+      trucks.map(function(t){return '<option value="'+esc(t.id)+'">'+esc(t.plate)+' • '+esc(t.driver)+(t.active?'':' (เลิกใช้)')+'</option>';}).join('');
+    sel.value=cur; if(sel.value!==cur) sel.value='';
+  }
+
+  /* ---------- render list ---------- */
+  function inRange(it,r){
+    if(r==='all') return true;
+    if(r==='today') return it.date===TODAY;
+    if(r==='tomorrow') return it.date===TMR;
+    if(r==='past') return it.date<TODAY;
+    return it.date>=TODAY;
+  }
+  function stats(){
+    var pend=0,today=0,todayQ=0,tmrQ=0,unassigned=0;
+    items.forEach(function(it){
+      if(it.status==='รอยืนยัน'||!it.status) pend++;
+      if(it.status==='ยกเลิก') return;
+      if(it.date===TODAY){today++;todayQ+=num(it.qty);}
+      if(it.date===TMR) tmrQ+=num(it.qty);
+      if(it.date>=TODAY && it.status!=='จัดส่งแล้ว' && !it.trucks.length) unassigned++;
+    });
+    $('ad-stats').innerHTML=
+      '<div class="ad-stat'+(pend?' warn':'')+'"><b>'+pend+'</b><span>รอยืนยัน</span></div>'+
+      '<div class="ad-stat"><b>'+fmtQ(todayQ)+'</b><span>คิววันนี้ ('+today+' งาน)</span></div>'+
+      '<div class="ad-stat"><b>'+fmtQ(tmrQ)+'</b><span>คิวพรุ่งนี้</span></div>'+
+      '<div class="ad-stat'+(unassigned?' warn':'')+'"><b>'+unassigned+'</b><span>งานที่ยังไม่มอบหมายรถ</span></div>';
+  }
+  function chips(base){
+    var opts=['ทั้งหมด'].concat(STATUSES);
+    $('ad-chips').innerHTML=opts.map(function(s){
+      var n=s==='ทั้งหมด'?base.length:base.filter(function(x){return (x.status||'รอยืนยัน')===s;}).length;
+      return '<button type="button" class="ad-chip'+(fStatus===s?' on':'')+'" data-s="'+esc(s)+'" aria-pressed="'+(fStatus===s)+'">'+esc(s)+'<span class="n">'+n+'</span></button>';
+    }).join('');
+  }
+  $('ad-chips').addEventListener('click',function(e){
+    var b=e.target.closest('.ad-chip'); if(!b) return; fStatus=b.getAttribute('data-s'); render();
+  });
+  function typeSummary(list){
+    var m={}, order=[], tot={n:0,q:0};
+    list.forEach(function(it){
+      if(it.status==='ยกเลิก') return;
+      var k=it.job||'ไม่ระบุ'; if(!m[k]){ m[k]={n:0,q:0}; order.push(k); }
+      m[k].n++; m[k].q+=num(it.qty); tot.n++; tot.q+=num(it.qty);
+    });
+    order.sort(function(a,b){ return m[b].n-m[a].n; });
+    if(fType && !m[fType]) fType='';
+    function chip(k,label,v){
+      return '<button type="button" class="ad-type'+(fType===k?' on':'')+'" data-t="'+esc(k)+'" aria-pressed="'+(fType===k)+'"><b>'+esc(label)+'</b><span>'+v.n+' งาน • '+fmtQ(v.q)+' คิว</span></button>';
+    }
+    $('ad-types').innerHTML='<h2 class="ad-types-h">งานตามประเภท <small>ไม่นับรายการที่ยกเลิก</small></h2><div class="ad-types-list">'+
+      chip('','ทุกประเภท',tot)+order.map(function(k){ return chip(k,k,m[k]); }).join('')+'</div>';
+  }
+  $('ad-types').addEventListener('click',function(e){
+    var b=e.target.closest('.ad-type'); if(!b) return; fType=b.getAttribute('data-t'); render();
+  });
+  function slotRank(s){s=s||'';return s.indexOf('เช้า')===0?0:s.indexOf('สาย')===0?1:s.indexOf('บ่าย')===0?2:3;}
+
+  function truckChips(it){
+    if(!it.trucks.length) return '<div class="ad-truck-none">ยังไม่มอบหมายรถ</div>';
+    var tr=tripsFor(it.qty,it.trucks);
+    return '<div class="ad-truck-list">'+it.trucks.map(function(id){
+      var t=truckById(id);
+      var ps=positions[id], ago=ps?Math.round((Date.now()-ps.ts)/60000):null;
+      var pl=(ps&&ago<=120)?' • <a href="https://www.google.com/maps?q='+ps.lat+','+ps.lng+'" target="_blank" rel="noopener">ตำแหน่งรถ ('+(ago<1?'เมื่อสักครู่':ago+' นาทีที่แล้ว')+')</a>':'';
+      return t?'<span class="ad-truck-chip"><b>'+esc(t.plate)+'</b> '+esc(t.driver)+(t.driverPhone?' • <a href="tel:'+esc(t.driverPhone)+'">'+esc(fmtPhone(t.driverPhone))+'</a>':'')+pl+'</span>'
+              :'<span class="ad-truck-chip">'+esc(id)+' (ไม่พบในระบบ)</span>';
+    }).join('')+(tr?'<span class="ad-trips">รวม '+fmtQ(tr.cap)+' คิว/รอบ • ประมาณ '+tr.trips+' เที่ยว</span>':'')+'</div>';
+  }
+
+  function render(){
+    stats();
+    var r=$('ad-range').value, tf=$('ad-truckf').value, q=$('ad-q').value.trim().toLowerCase().replace(/-/g,'');
+    var baseAll=items.filter(function(it){
+      if(!inRange(it,r)) return false;
+      if(tf==='none' && it.trucks.length) return false;
+      if(tf && tf!=='none' && it.trucks.indexOf(tf)<0) return false;
+      if(!q) return true;
+      var tn=it.trucks.map(function(id){var t=truckById(id);return t?t.plate+' '+t.driver:'';}).join(' ');
+      return [it.id,it.name,it.phone,it.address,it.note,it.job,tn].join(' ').toLowerCase().replace(/-/g,'').indexOf(q)>=0;
+    });
+    typeSummary(baseAll);
+    var base=baseAll.filter(function(it){ return !fType || (it.job||'ไม่ระบุ')===fType; });
+    chips(base);
+    var list=base.filter(function(it){return fStatus==='ทั้งหมด'||(it.status||'รอยืนยัน')===fStatus;});
+    var desc=(r==='past'||r==='all');
+    list.sort(function(a,b){ var c=(a.date||'').localeCompare(b.date||''); if(!c) c=slotRank(a.slot)-slotRank(b.slot); return desc?-c:c; });
+    var totalQ=list.reduce(function(s,x){return s+(x.status==='ยกเลิก'?0:num(x.qty));},0);
+    $('ad-count').textContent=list.length+' รายการ • รวม '+fmtQ(totalQ)+' คิว';
+    var box=$('ad-list');
+    if(!list.length){box.innerHTML='<div class="ad-empty">ไม่มีรายการในตัวกรองนี้</div>';return;}
+    var html='',lastDay=null;
+    list.forEach(function(it){
+      if(it.date!==lastDay){
+        lastDay=it.date;
+        var dq=list.filter(function(x){return x.date===it.date&&x.status!=='ยกเลิก';}).reduce(function(s,x){return s+num(x.qty);},0);
+        var tag=it.date===TODAY?' • วันนี้':it.date===TMR?' • พรุ่งนี้':'';
+        html+='<h2 class="ad-day">'+esc(thaiDate(it.date,true))+esc(tag)+'<small>'+fmtQ(dq)+' คิว</small></h2>';
+      }
+      var st=it.status||'รอยืนยัน';
+      var cls=st==='ยืนยันแล้ว'?' st-ok':st==='จัดส่งแล้ว'?' st-done':st==='ยกเลิก'?' st-cancel':'';
+      var map=safeUrl(it.map);
+      var nav=map||('https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(it.address||''));
+      html+='<article class="ad-card'+cls+'">'+
+        '<div class="ad-c-main">'+
+          '<div class="ad-c-job">'+esc(it.job||'ไม่ระบุประเภทงาน')+(it.viaLine===false?' <span class="ad-guest">จองโดยไม่ใช้ LINE</span>':'')+'</div>'+
+          '<div class="ad-c-qty">'+esc(it.qty)+' คิว <span>'+esc(it.strength)+' • '+esc(it.slot)+'</span></div>'+
+          '<div class="ad-c-line"><strong>'+esc(it.name)+'</strong> • '+esc(fmtPhone(it.phone))+'</div>'+
+          '<div class="ad-c-line">'+esc(it.address)+'</div>'+
+          (it.note?'<div class="ad-c-line">📝 '+esc(it.note)+'</div>':'')+
+          truckChips(it)+
+          (it.delivery?'<div class="ad-dlv">🚚 '+esc(it.delivery)+'</div>':'')+
+          priceBlock(it)+
+          '<details class="ad-inote"'+(it.inote?' data-has="1"':'')+'><summary>🔒 บันทึกภายใน'+(it.inote?': <span class="ad-inote-prev">'+esc(it.inote)+'</span>':' (เพิ่ม)')+'</summary>'+
+            '<textarea data-note="'+esc(it.id)+'" rows="3" maxlength="1000" placeholder="เช่น ราคาที่ตกลง มัดจำ ชำระแล้ว/ค้างชำระ เห็นเฉพาะเจ้าหน้าที่">'+esc(it.inote||'')+'</textarea>'+
+            '<div class="ad-inote-acts"><button type="button" class="ad-refresh" data-savenote="'+esc(it.id)+'">บันทึก</button><span class="ad-saving" data-notemsg="'+esc(it.id)+'"></span></div>'+
+          '</details>'+
+          '<div class="ad-c-sub">'+esc(it.id)+' • จองเมื่อ '+esc(it.created)+'</div>'+
+        '</div>'+
+        '<div class="ad-c-side">'+
+          '<select data-id="'+esc(it.id)+'" aria-label="สถานะของ '+esc(it.id)+'">'+STATUSES.map(function(s){return '<option'+(s===st?' selected':'')+'>'+s+'</option>';}).join('')+'</select>'+
+          '<button type="button" class="ad-assign-btn" data-assign="'+esc(it.id)+'">'+(it.trucks.length?'เปลี่ยนรถ':'มอบหมายรถ')+'</button>'+
+          '<div class="ad-c-acts"><a class="tel" href="tel:'+esc(it.phone)+'">โทร</a><a href="'+esc(nav)+'" target="_blank" rel="noopener">'+(map?'แผนที่':'ค้นแผนที่')+'</a></div>'+
+          '<div class="ad-saving" data-for="'+esc(it.id)+'"></div>'+
+        '</div>'+
+      '</article>';
+    });
+    box.innerHTML=html;
+  }
+
+  /* ---------- status change ---------- */
+  $('ad-list').addEventListener('change',function(e){
+    var sel=e.target; if(!sel.matches('select[data-id]')) return;
+    var id=sel.getAttribute('data-id'), status=sel.value;
+    var it=items.filter(function(x){return x.id===id;})[0]; var prev=it?it.status:'';
+    var msg=document.querySelector('.ad-saving[data-for="'+CSS.escape(id)+'"]');
+    sel.disabled=true; if(msg) msg.textContent='กำลังบันทึก...';
+    api({action:'admin_status',token:token,id:id,status:status}).then(function(r){
+      if(authFail(r)) return;
+      if(!r||!r.ok) throw new Error(r&&r.error||'บันทึกไม่สำเร็จ');
+      if(it) it.status=status;
+      render();
+    }).catch(function(x){ sel.value=prev; sel.disabled=false; if(msg) msg.textContent=x.message||'บันทึกไม่สำเร็จ'; });
+  });
+
+  /* ---------- assign dialog ---------- */
+  var dlg=$('ad-assign');
+  $('ad-list').addEventListener('click',function(e){
+    var b=e.target.closest('[data-assign]'); if(!b) return;
+    openAssign(b.getAttribute('data-assign'));
+  });
+  function jobsOn(date, exceptId){
+    var m={};
+    items.forEach(function(x){
+      if(x.date!==date||x.id===exceptId||x.status==='ยกเลิก') return;
+      x.trucks.forEach(function(id){ m[id]=m[id]||{n:0,q:0,slots:[]}; m[id].n++; m[id].q+=num(x.qty); m[id].slots.push((x.slot||'').split(' ')[0]); });
+    });
+    return m;
+  }
+  function openAssign(id){
+    var it=items.filter(function(x){return x.id===id;})[0]; if(!it) return;
+    assignFor=it;
+    $('as-title').textContent='มอบหมายรถ • '+it.id;
+    $('as-info').textContent=it.qty+' คิว • '+thaiDate(it.date,true)+' • '+it.slot+' • '+it.name;
+    $('as-err').textContent='';
+    var busy=jobsOn(it.date,it.id);
+    var list=trucks.filter(function(t){return t.active||it.trucks.indexOf(t.id)>=0;});
+    var box=$('as-list');
+    if(!list.length){
+      box.innerHTML='<p class="ad-empty" style="padding:20px">ยังไม่มีรถในระบบ <button type="button" class="ad-refresh" id="as-goadd">เพิ่มรถและคนขับ</button></p>';
+      $('as-goadd').addEventListener('click',function(){ dlg.close(); openTrucks(true); });
+    } else {
+      box.innerHTML=list.map(function(t){
+        var b=busy[t.id], on=it.trucks.indexOf(t.id)>=0;
+        return '<label class="as-row'+(b?' busy':'')+'"><input type="checkbox" value="'+esc(t.id)+'"'+(on?' checked':'')+'>'+
+          '<span class="as-main"><b>'+esc(t.plate)+'</b> <span class="as-type">'+esc(t.type)+' • '+esc(t.cap)+' คิว</span>'+
+          '<span class="as-drv">คนขับ: '+esc(t.driver)+(t.driverPhone?' • '+esc(fmtPhone(t.driverPhone)):'')+'</span></span>'+
+          '<span class="as-busy">'+(b?'มีงานวันนี้ '+b.n+' งาน ('+fmtQ(b.q)+' คิว) '+esc(b.slots.join(', ')):'ว่าง')+'</span></label>';
+      }).join('');
+    }
+    updateAssignSum();
+    dlg.showModal();
+  }
+  function checkedIds(){ return Array.prototype.map.call($('as-list').querySelectorAll('input:checked'),function(i){return i.value;}); }
+  function updateAssignSum(){
+    var ids=checkedIds(), tr=assignFor?tripsFor(assignFor.qty,ids):null;
+    $('as-sum').textContent=ids.length?('เลือก '+ids.length+' คัน • รวม '+fmtQ(tr?tr.cap:0)+' คิว/รอบ'+(tr?' • ประมาณ '+tr.trips+' เที่ยว':'')):'ยังไม่ได้เลือกรถ';
+  }
+  $('as-list').addEventListener('change',updateAssignSum);
+  $('as-cancel').addEventListener('click',function(){ dlg.close(); });
+  dlg.addEventListener('click',function(e){ if(e.target===dlg) dlg.close(); });
+  $('as-save').addEventListener('click',function(){
+    if(!assignFor) return;
+    var ids=checkedIds(), btn=$('as-save'), it=assignFor;
+    btn.disabled=true; btn.textContent='กำลังบันทึก...'; $('as-err').textContent='';
+    api({action:'admin_assign',token:token,id:it.id,trucks:ids}).then(function(r){
+      if(authFail(r)){ dlg.close(); return; }
+      if(!r||!r.ok) throw new Error(r&&r.error||'บันทึกไม่สำเร็จ');
+      it.trucks=ids; dlg.close(); render();
+    }).catch(function(x){ $('as-err').textContent=x.message||'บันทึกไม่สำเร็จ'; })
+      .then(function(){ btn.disabled=false; btn.textContent='บันทึก'; });
+  });
+
+  /* ---------- trucks management ---------- */
+  function openTrucks(addNew){
+    $('ad-trucks').hidden=false; renderTrucks();
+    if(addNew) startEdit(null);
+    $('ad-trucks').scrollIntoView({behavior:'smooth',block:'start'});
+  }
+  $('ad-trucks-btn').addEventListener('click',function(){
+    var p=$('ad-trucks'); if(p.hidden) openTrucks(false); else p.hidden=true;
+  });
+  $('tk-close').addEventListener('click',function(){ $('ad-trucks').hidden=true; });
+  $('tk-add').addEventListener('click',function(){ startEdit(null); });
+  function renderTrucks(){
+    var box=$('tk-list');
+    if(!trucks.length){ box.innerHTML='<p class="bk-hint">ยังไม่มีรถในระบบ กด “เพิ่มรถ” เพื่อเริ่ม</p>'; return; }
+    var upcoming={};
+    items.forEach(function(x){ if(x.date>=TODAY&&x.status!=='ยกเลิก'&&x.status!=='จัดส่งแล้ว') x.trucks.forEach(function(id){upcoming[id]=(upcoming[id]||0)+1;}); });
+    box.innerHTML=trucks.map(function(t){
+      return '<div class="tk-row'+(t.active?'':' off')+'"><div class="tk-main"><b>'+esc(t.plate)+'</b> <span class="as-type">'+esc(t.type)+' • '+esc(t.cap)+' คิว'+(t.active?'':' • เลิกใช้')+'</span>'+
+        '<span class="as-drv">คนขับประจำ: '+esc(t.driver)+(t.driverPhone?' • <a href="tel:'+esc(t.driverPhone)+'">'+esc(fmtPhone(t.driverPhone))+'</a>':'')+'</span></div>'+
+        '<span class="tk-up">'+(upcoming[t.id]?'งานที่รออยู่ '+upcoming[t.id]+' งาน':'')+'</span>'+
+        '<button type="button" class="ad-refresh" data-dlink="'+esc(t.id)+'">ลิงก์คนขับ</button>'+
+        '<button type="button" class="ad-refresh" data-edit="'+esc(t.id)+'">แก้ไข</button>'+
+        '<div class="tk-link" data-linkbox="'+esc(t.id)+'" hidden></div></div>';
+    }).join('');
+  }
+  $('tk-list').addEventListener('click',function(e){ var b=e.target.closest('[data-edit]'); if(b) startEdit(truckById(b.getAttribute('data-edit'))); });
+  function startEdit(t){
+    editTruck=t; var f=$('tk-form');
+    f.hidden=false; $('tk-ftitle').textContent=t?'แก้ไขรถ '+t.plate:'เพิ่มรถใหม่';
+    f.plate.value=t?t.plate:''; f.type.value=t?t.type:'สิบล้อ'; f.cap.value=t?t.cap:'';
+    f.driver.value=t?t.driver:''; f.driverPhone.value=t?fmtPhone(t.driverPhone):''; f.active.checked=t?!!t.active:true;
+    $('tk-err').textContent=''; f.plate.focus();
+  }
+  $('tk-cancel').addEventListener('click',function(){ $('tk-form').hidden=true; editTruck=null; });
+  $('tk-form').addEventListener('submit',function(e){
+    e.preventDefault();
+    var f=e.target, err=$('tk-err'); err.textContent='';
+    var t={id:editTruck?editTruck.id:'',plate:f.plate.value.trim(),type:f.type.value,cap:f.cap.value.trim(),
+      driver:f.driver.value.trim(),driverPhone:normPhone(f.driverPhone.value),active:f.active.checked};
+    if(!t.plate){err.textContent='กรุณาใส่ทะเบียนรถ';f.plate.focus();return;}
+    if(!(num(t.cap)>0&&num(t.cap)<=20)){err.textContent='ความจุต้องอยู่ระหว่าง 0.5–20 คิว';f.cap.focus();return;}
+    if(!t.driver){err.textContent='กรุณาใส่ชื่อคนขับประจำ';f.driver.focus();return;}
+    if(t.driverPhone&&!/^0\d{8,9}$/.test(t.driverPhone)){err.textContent='เบอร์คนขับไม่ถูกต้อง';f.driverPhone.focus();return;}
+    var btn=$('tk-save'); btn.disabled=true; btn.textContent='กำลังบันทึก...';
+    api({action:'admin_truck_save',token:token,truck:t}).then(function(r){
+      if(authFail(r)) return;
+      if(!r||!r.ok) throw new Error(r&&r.error||'บันทึกไม่สำเร็จ');
+      trucks=r.trucks||trucks; f.hidden=true; editTruck=null;
+      truckFilterOptions(); renderTrucks(); render();
+    }).catch(function(x){ err.textContent=x.message||'บันทึกไม่สำเร็จ'; })
+      .then(function(){ btn.disabled=false; btn.textContent='บันทึก'; });
+  });
+
+  /* ---------- internal note ---------- */
+  $('ad-list').addEventListener('click',function(e){
+    var b=e.target.closest('[data-savenote]'); if(!b) return;
+    var id=b.getAttribute('data-savenote');
+    var ta=document.querySelector('textarea[data-note="'+CSS.escape(id)+'"]');
+    var msg=document.querySelector('[data-notemsg="'+CSS.escape(id)+'"]');
+    var it=items.filter(function(x){return x.id===id;})[0];
+    b.disabled=true; msg.textContent='กำลังบันทึก...';
+    api({action:'admin_note',token:token,id:id,note:ta.value.trim()}).then(function(r){
+      if(authFail(r)) return;
+      if(!r||!r.ok) throw new Error(r&&r.error||'บันทึกไม่สำเร็จ');
+      if(it) it.inote=ta.value.trim(); render();
+    }).catch(function(x){ msg.textContent=x.message||'บันทึกไม่สำเร็จ'; b.disabled=false; });
+  });
+
+  /* ---------- driver link ---------- */
+  function driverUrl(t){ return location.origin+location.pathname.replace(/[^\/]*$/,'')+'driver.html#t='+t; }
+  function showLink(id,tok){
+    var box=document.querySelector('[data-linkbox="'+CSS.escape(id)+'"]'); if(!box) return;
+    var url=driverUrl(tok), t=truckById(id);
+    var msg='ลิงก์โหมดคนขับ รถ '+(t?t.plate:'')+'\nเปิดในมือถือแล้วกด "ออกเดินทาง" ทุกครั้งที่ออกไปส่งงาน\n'+url;
+    box.hidden=false;
+    box.innerHTML='<input readonly value="'+esc(url)+'" aria-label="ลิงก์คนขับ"><div class="tk-link-acts">'+
+      '<button type="button" class="ad-refresh" data-copy="'+esc(url)+'">คัดลอก</button>'+
+      '<a class="ad-refresh tk-line" href="https://line.me/R/msg/text/?'+encodeURIComponent(msg)+'" target="_blank" rel="noopener">ส่งทาง LINE</a>'+
+      '<button type="button" class="bk-linkbtn" data-renew="'+esc(id)+'">สร้างลิงก์ใหม่ (ลิงก์เดิมใช้ไม่ได้)</button></div>'+
+      '<p class="bk-hint">ส่งลิงก์นี้ให้คนขับประจำรถคันนี้เท่านั้น ถ้าคนขับเปลี่ยน กด “สร้างลิงก์ใหม่”</p>';
+  }
+  function getLink(id,renew){
+    var t=truckById(id);
+    if(t&&t.driverToken&&!renew){ showLink(id,t.driverToken); return; }
+    if(renew&&!confirm('สร้างลิงก์ใหม่? ลิงก์เดิมที่คนขับมีอยู่จะใช้ไม่ได้ทันที')) return;
+    api({action:'admin_driver_link',token:token,truckId:id,renew:!!renew}).then(function(r){
+      if(authFail(r)) return;
+      if(!r||!r.ok) throw new Error(r&&r.error||'สร้างลิงก์ไม่สำเร็จ');
+      if(t) t.driverToken=r.driverToken; showLink(id,r.driverToken);
+    }).catch(function(x){ alert(x.message||'สร้างลิงก์ไม่สำเร็จ'); });
+  }
+  $('tk-list').addEventListener('click',function(e){
+    var b;
+    if((b=e.target.closest('[data-dlink]'))) getLink(b.getAttribute('data-dlink'),false);
+    else if((b=e.target.closest('[data-renew]'))) getLink(b.getAttribute('data-renew'),true);
+    else if((b=e.target.closest('[data-copy]'))){
+      var v=b.getAttribute('data-copy');
+      (navigator.clipboard?navigator.clipboard.writeText(v):Promise.reject()).then(function(){ b.textContent='คัดลอกแล้ว ✓'; })
+        .catch(function(){ var i=b.closest('.tk-link').querySelector('input'); i.select(); b.textContent='กดค้างเพื่อคัดลอก'; });
+    }
+  });
+
+  /* ---------- backup ---------- */
+  $('ad-backup').addEventListener('click',function(){
+    var b=$('ad-backup'); b.disabled=true; b.textContent='กำลังสำรอง...';
+    api({action:'admin_backup',token:token}).then(function(r){
+      if(authFail(r)) return;
+      if(!r||!r.ok) throw new Error(r&&r.error||'สำรองข้อมูลไม่สำเร็จ');
+      $('ad-backup-info').textContent='สำรองข้อมูลล่าสุด '+r.lastBackup;
+    }).catch(function(x){ alert(x.message||'สำรองข้อมูลไม่สำเร็จ'); })
+      .then(function(){ b.disabled=false; b.textContent='สำรองตอนนี้'; });
+  });
+
+  /* ---------- ราคาสินค้า (price list) ---------- */
+  var PAYS=['ยังไม่ชำระ','มัดจำแล้ว','ชำระแล้ว','เครดิต'];
+  function fmtB(v){ return (Math.round(num(v)*100)/100).toLocaleString('th-TH',{minimumFractionDigits:2,maximumFractionDigits:2}); }
+  function vatSplit(total){
+    total=num(total);
+    if(vatMode==='incl'){ var b=Math.round(total/1.07*100)/100; return {before:b,vat:Math.round((total-b)*100)/100,grand:total}; }
+    if(vatMode==='excl'){ var v=Math.round(total*0.07*100)/100; return {before:total,vat:v,grand:Math.round((total+v)*100)/100}; }
+    return {before:total,vat:0,grand:total};
+  }
+  function productByCode(c){ for(var i=0;i<products.length;i++) if(products[i].code===c) return products[i]; return null; }
+  function guessProduct(strength){
+    var m=/(\d{3})/.exec(strength||''); if(!m) return null;
+    return products.filter(function(p){ return p.active && p.name.indexOf(m[1])>=0; })[0]||null;
+  }
+  function payBadge(p){ var c=p==='ชำระแล้ว'?'pay-ok':p==='มัดจำแล้ว'?'pay-dep':p==='เครดิต'?'pay-cr':'pay-no'; return '<span class="ad-pay '+c+'">'+esc(p||'ยังไม่ชำระ')+'</span>'; }
+  function priceBlock(it){
+    var has=it.total!=null&&it.price&&it.price.lines&&it.price.lines.length;
+    var vs=has?vatSplit(it.total):null;
+    return '<div class="ad-price">'+(has?'<b>💰 '+fmtB(vatMode==='excl'?vs.grand:it.total)+' บาท</b>'+(vatMode!=='none'?'<small>'+(vatMode==='incl'?'รวม VAT':'รวม VAT 7% แล้ว')+'</small>':''):'<span class="ad-noprice">ยังไม่ใส่ราคา</span>')+
+      payBadge(it.pay)+'<button type="button" class="bk-linkbtn" data-price="'+esc(it.id)+'">'+(has?'แก้ไขราคา':'ใส่ราคา')+'</button></div>';
+  }
+
+  /* price dialog */
+  var pdlg=$('ad-pricedlg'), pFor=null;
+  function prodOptions(sel){
+    var list=products.filter(function(p){return p.active||p.code===sel;});
+    return '<option value="">— เลือกสินค้า —</option>'+list.map(function(p){ return '<option value="'+esc(p.code)+'"'+(p.code===sel?' selected':'')+'>'+esc(p.name)+' ('+esc(p.code)+')</option>'; }).join('')+'<option value="__custom"'+(sel==='__custom'?' selected':'')+'>อื่นๆ (พิมพ์เอง)</option>';
+  }
+  function lineRow(l){
+    var custom=!l.code||!productByCode(l.code);
+    return '<div class="pl-row">'+
+      '<select class="pl-prod" aria-label="สินค้า">'+prodOptions(custom&&l.name?'__custom':l.code)+'</select>'+
+      '<input class="pl-name" placeholder="ชื่อรายการ" value="'+esc(l.name||'')+'"'+(custom&&l.name?'':' hidden')+' aria-label="ชื่อรายการ">'+
+      '<label class="pl-n">จำนวน<input class="pl-qty" type="number" inputmode="decimal" min="0" step="0.5" value="'+esc(l.qty)+'"></label>'+
+      '<label class="pl-n">ราคา/หน่วย<input class="pl-price" type="number" inputmode="decimal" min="0" step="1" value="'+esc(l.price)+'"></label>'+
+      '<span class="pl-amt"></span><button type="button" class="pl-del" aria-label="ลบรายการ">✕</button>'+
+      '<input type="hidden" class="pl-unit" value="'+esc(l.unit||'')+'"></div>';
+  }
+  function readLines(){
+    return Array.prototype.map.call($('pl-lines').querySelectorAll('.pl-row'),function(r){
+      var code=r.querySelector('.pl-prod').value, p=productByCode(code);
+      return {code:p?p.code:'',name:p?p.name:r.querySelector('.pl-name').value.trim(),unit:p?p.unit:(r.querySelector('.pl-unit').value||'หน่วย'),
+        qty:num(r.querySelector('.pl-qty').value),price:num(r.querySelector('.pl-price').value),_row:r};
+    });
+  }
+  function recalc(){
+    var lines=readLines(), sum=0;
+    lines.forEach(function(l){ var a=l.qty*l.price; sum+=a; l._row.querySelector('.pl-amt').textContent=fmtB(a); });
+    var disc=num($('pl-disc').value), net=sum-disc, vs=vatSplit(net);
+    $('pl-sum').innerHTML='รวมรายการ <b>'+fmtB(sum)+'</b> • ส่วนลด <b>'+fmtB(disc)+'</b> • สุทธิ <b>'+fmtB(net)+'</b> บาท'+
+      (vatMode==='incl'?'<br><small>ก่อน VAT '+fmtB(vs.before)+' • VAT 7% '+fmtB(vs.vat)+' (ราคารวม VAT แล้ว)</small>':
+       vatMode==='excl'?'<br><small>VAT 7% '+fmtB(vs.vat)+' • รวมทั้งสิ้น <b>'+fmtB(vs.grand)+'</b> บาท</small>':'');
+  }
+  function openPrice(id){
+    var it=items.filter(function(x){return x.id===id;})[0]; if(!it) return; pFor=it;
+    $('pl-title').textContent='ราคา • '+it.id;
+    $('pl-info').textContent=it.name+' • '+it.qty+' คิว • '+it.strength+' • '+thaiDate(it.date,true);
+    var lines=it.price&&it.price.lines&&it.price.lines.length?it.price.lines:null;
+    if(!lines){ var g=guessProduct(it.strength); lines=[{code:g?g.code:'',name:g?g.name:'',unit:g?g.unit:'คิว',qty:num(it.qty),price:g?g.price:0}]; }
+    $('pl-lines').innerHTML=lines.map(lineRow).join('');
+    $('pl-disc').value=it.price&&it.price.discount?it.price.discount:'';
+    $('pl-pay').innerHTML=PAYS.map(function(p){return '<option'+(p===(it.pay||'ยังไม่ชำระ')?' selected':'')+'>'+p+'</option>';}).join('');
+    $('pl-err').textContent=''; $('pl-noprod').hidden=products.length>0;
+    recalc(); pdlg.showModal();
+  }
+  $('ad-list').addEventListener('click',function(e){ var b=e.target.closest('[data-price]'); if(b) openPrice(b.getAttribute('data-price')); });
+  $('pl-lines').addEventListener('change',function(e){
+    var r=e.target.closest('.pl-row'); if(!r) return;
+    if(e.target.classList.contains('pl-prod')){
+      var p=productByCode(e.target.value), nm=r.querySelector('.pl-name');
+      nm.hidden=e.target.value!=='__custom'; if(!nm.hidden) nm.focus();
+      if(p){ r.querySelector('.pl-price').value=p.price; r.querySelector('.pl-unit').value=p.unit; }
+    }
+    recalc();
+  });
+  $('pl-lines').addEventListener('input',recalc);
+  $('pl-disc').addEventListener('input',recalc);
+  $('pl-lines').addEventListener('click',function(e){ var b=e.target.closest('.pl-del'); if(b){ b.closest('.pl-row').remove(); recalc(); } });
+  $('pl-add').addEventListener('click',function(){ $('pl-lines').insertAdjacentHTML('beforeend',lineRow({code:'',name:'',qty:1,price:0})); recalc(); });
+  $('pl-cancel').addEventListener('click',function(){ pdlg.close(); });
+  pdlg.addEventListener('click',function(e){ if(e.target===pdlg) pdlg.close(); });
+  $('pl-save').addEventListener('click',function(){
+    var lines=readLines().map(function(l){ return {code:l.code,name:l.name,unit:l.unit,qty:l.qty,price:l.price}; });
+    if(lines.some(function(l){return !l.name||!(l.qty>0);})){ $('pl-err').textContent='ทุกรายการต้องเลือกสินค้าและจำนวนมากกว่า 0'; return; }
+    var btn=$('pl-save'); btn.disabled=true; btn.textContent='กำลังบันทึก...'; $('pl-err').textContent='';
+    var it=pFor, disc=num($('pl-disc').value), pay=$('pl-pay').value;
+    api({action:'admin_price',token:token,id:it.id,lines:lines,discount:disc,pay:pay}).then(function(r){
+      if(authFail(r)){ pdlg.close(); return; }
+      if(!r||!r.ok) throw new Error(r&&r.error||'บันทึกไม่สำเร็จ');
+      it.price=lines.length?{lines:lines,discount:disc}:null; it.total=r.total; it.pay=pay; pdlg.close(); render();
+    }).catch(function(x){ $('pl-err').textContent=x.message||'บันทึกไม่สำเร็จ'; })
+      .then(function(){ btn.disabled=false; btn.textContent='บันทึก'; });
+  });
+
+  /* price list panel */
+  var editProd=null;
+  $('ad-prices-btn').addEventListener('click',function(){ var p=$('ad-prices'); p.hidden=!p.hidden; if(!p.hidden){ renderProducts(); p.scrollIntoView({behavior:'smooth',block:'start'}); } });
+  $('pr-close').addEventListener('click',function(){ $('ad-prices').hidden=true; });
+  $('pr-add').addEventListener('click',function(){ startProd(null); });
+  function renderProducts(){
+    $('pr-vat').value=vatMode;
+    var box=$('pr-list');
+    if(!products.length){ box.innerHTML='<p class="bk-hint">ยังไม่มีสินค้า กด “+ เพิ่มสินค้า” หรือกด Run setup ใน Apps Script เพื่อสร้างรายการเริ่มต้น</p>'; return; }
+    box.innerHTML='<div class="pr-table" role="table"><div class="pr-tr pr-th" role="row"><span>รหัส</span><span>สินค้า</span><span>หน่วย</span><span>ราคา (บาท)</span><span></span></div>'+
+      products.map(function(p){ return '<div class="pr-tr'+(p.active?'':' off')+'" role="row"><span>'+esc(p.code)+'</span><span>'+esc(p.name)+(p.active?'':' (เลิกใช้)')+'</span><span>'+esc(p.unit)+'</span><span class="pr-num'+(p.price?'':' pr-zero')+'">'+(p.price?fmtB(p.price):'ยังไม่ตั้งราคา')+'</span><span><button type="button" class="bk-linkbtn" data-pedit="'+esc(p.code)+'">แก้ไข</button></span></div>'; }).join('')+'</div>';
+  }
+  $('pr-list').addEventListener('click',function(e){ var b=e.target.closest('[data-pedit]'); if(b) startProd(productByCode(b.getAttribute('data-pedit'))); });
+  function startProd(p){
+    editProd=p; var f=$('pr-form'); f.hidden=false;
+    $('pr-ftitle').textContent=p?'แก้ไข '+p.name:'เพิ่มสินค้าใหม่';
+    f.code.value=p?p.code:''; f.pname.value=p?p.name:''; f.unit.value=p?p.unit:'คิว'; f.price.value=p?p.price:''; f.active.checked=p?p.active:true;
+    $('pr-err').textContent=''; (p?f.price:f.code).focus();
+  }
+  $('pr-cancel').addEventListener('click',function(){ $('pr-form').hidden=true; editProd=null; });
+  $('pr-form').addEventListener('submit',function(e){
+    e.preventDefault(); var f=e.target, err=$('pr-err'); err.textContent='';
+    var prod={originalCode:editProd?editProd.code:'',code:f.code.value.trim(),name:f.pname.value.trim(),unit:f.unit.value.trim()||'หน่วย',price:num(f.price.value),active:f.active.checked};
+    if(!/^[A-Za-z0-9_\-.]{1,30}$/.test(prod.code)){ err.textContent='รหัสสินค้าใช้ได้เฉพาะอักษรอังกฤษ ตัวเลข และ - _ . (ควรตรงกับรหัสสินค้าในโปรแกรมบัญชี)'; f.code.focus(); return; }
+    if(!prod.name){ err.textContent='กรุณาใส่ชื่อสินค้า'; f.pname.focus(); return; }
+    var btn=$('pr-save'); btn.disabled=true; btn.textContent='กำลังบันทึก...';
+    api({action:'admin_product_save',token:token,product:prod}).then(function(r){
+      if(authFail(r)) return;
+      if(!r||!r.ok) throw new Error(r&&r.error||'บันทึกไม่สำเร็จ');
+      products=r.products||products; f.hidden=true; editProd=null; renderProducts();
+    }).catch(function(x){ err.textContent=x.message||'บันทึกไม่สำเร็จ'; })
+      .then(function(){ btn.disabled=false; btn.textContent='บันทึก'; });
+  });
+  $('pr-vat').addEventListener('change',function(e){
+    var m=e.target.value, prev=vatMode; vatMode=m; render();
+    api({action:'admin_vat',token:token,mode:m}).then(function(r){ if(authFail(r)) return; if(!r||!r.ok) throw new Error(r&&r.error); })
+      .catch(function(){ vatMode=prev; e.target.value=prev; render(); alert('บันทึกรูปแบบ VAT ไม่สำเร็จ'); });
+  });
+
+  /* ---------- ส่งออก Excel ---------- */
+  var xdlg=$('ad-exportdlg'), xlsxP=null;
+  function loadXlsx(){
+    if(window.XLSX) return Promise.resolve();
+    if(xlsxP) return xlsxP;
+    xlsxP=new Promise(function(res,rej){ var s=document.createElement('script'); s.src='https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js'; s.onload=function(){res();}; s.onerror=function(){xlsxP=null;rej();}; document.head.appendChild(s); });
+    return xlsxP;
+  }
+  function exportList(){
+    var from=$('ex-from').value, to=$('ex-to').value, onlyDone=$('ex-done').checked;
+    return items.filter(function(it){ return it.date>=from && it.date<=to && it.status!=='ยกเลิก' && (!onlyDone||it.status==='จัดส่งแล้ว'); })
+      .sort(function(a,b){ return (a.date||'').localeCompare(b.date||'')||(a.id||'').localeCompare(b.id||''); });
+  }
+  function exInfo(){
+    var l=exportList(), np=l.filter(function(it){return it.total==null;}).length;
+    $('ex-info').innerHTML=l.length?('ได้ <b>'+l.length+'</b> บิล'+(np?' • <span class="ex-warn">มี '+np+' งานที่ยังไม่ใส่ราคา (จะมีแต่จำนวนคิว ไม่มียอดเงิน)</span>':'')):'ไม่มีงานในช่วงนี้';
+  }
+  $('ad-export').addEventListener('click',function(){
+    var d=new Date(); $('ex-from').value=iso(new Date(d.getFullYear(),d.getMonth(),1)); $('ex-to').value=iso(d);
+    $('ex-err').textContent=''; exInfo(); xdlg.showModal(); loadXlsx().catch(function(){});
+  });
+  ['ex-from','ex-to','ex-done','ex-all'].forEach(function(id){ $(id).addEventListener('change',exInfo); });
+  $('ex-cancel').addEventListener('click',function(){ xdlg.close(); });
+  xdlg.addEventListener('click',function(e){ if(e.target===xdlg) xdlg.close(); });
+  function beDate(s){ var m=/^(\d{4})-(\d{2})-(\d{2})$/.exec(s||''); return m?(m[3]+'/'+m[2]+'/'+(+m[1]+543)):s; }
+  function truckText(it){ return it.trucks.map(function(id){var t=truckById(id);return t?t.plate+' ('+t.driver+')':id;}).join(', '); }
+  $('ex-go').addEventListener('click',function(){
+    var list=exportList(); if(!list.length){ $('ex-err').textContent='ไม่มีงานในช่วงวันที่นี้'; return; }
+    var btn=$('ex-go'); btn.disabled=true; btn.textContent='กำลังสร้างไฟล์...'; $('ex-err').textContent='';
+    loadXlsx().then(function(){
+      var linesRows=[['เลขที่เอกสาร','วันที่ (พ.ศ.)','วันที่ (ค.ศ.)','ชื่อลูกค้า','เบอร์โทร','ที่อยู่หน้างาน','รหัสสินค้า','ชื่อสินค้า','จำนวน','หน่วย','ราคาต่อหน่วย','จำนวนเงิน','ประเภทงาน','รถ / คนขับ']];
+      var billRows=[['เลขที่เอกสาร','วันที่ (พ.ศ.)','วันที่ (ค.ศ.)','ชื่อลูกค้า','เบอร์โทร','ที่อยู่หน้างาน','ยอดรวมรายการ','ส่วนลด','ยอดสุทธิ','มูลค่าก่อน VAT','VAT 7%','ยอดรวมทั้งสิ้น','สถานะชำระเงิน','สถานะงาน','ประเภทงาน','จำนวนคิว','กำลังอัดที่ลูกค้าเลือก','บันทึกภายใน','หมายเหตุลูกค้า']];
+      list.forEach(function(it){
+        var base=[it.id,beDate(it.date),it.date,it.name,fmtPhone(it.phone),it.address];
+        var pl=it.price&&it.price.lines?it.price.lines:[];
+        if(pl.length) pl.forEach(function(l){ linesRows.push(base.concat([l.code,l.name,num(l.qty),l.unit,num(l.price),Math.round(num(l.qty)*num(l.price)*100)/100,it.job,truckText(it)])); });
+        else linesRows.push(base.concat(['','คอนกรีตผสมเสร็จ '+it.strength+' (ยังไม่ใส่ราคา)',num(it.qty),'คิว','','',it.job,truckText(it)]));
+        var sum=pl.reduce(function(s,l){return s+num(l.qty)*num(l.price);},0), disc=it.price?num(it.price.discount):0;
+        var has=it.total!=null, vs=has?vatSplit(it.total):null;
+        billRows.push(base.concat([has?sum:'',has?disc:'',has?num(it.total):'',has?vs.before:'',has?vs.vat:'',has?vs.grand:'',it.pay||'ยังไม่ชำระ',it.status,it.job,num(it.qty),it.strength,it.inote||'',it.note||'']));
+      });
+      var wb=XLSX.utils.book_new();
+      var ws1=XLSX.utils.aoa_to_sheet(linesRows), ws2=XLSX.utils.aoa_to_sheet(billRows);
+      ws1['!cols']=[16,12,12,24,13,36,10,30,8,8,12,13,20,24].map(function(w){return {wch:w};});
+      ws2['!cols']=[16,12,12,24,13,36,13,10,13,13,11,13,13,12,20,9,18,30,30].map(function(w){return {wch:w};});
+      XLSX.utils.book_append_sheet(wb,ws1,'รายการสินค้า');
+      XLSX.utils.book_append_sheet(wb,ws2,'สรุปรายบิล');
+      var info=XLSX.utils.aoa_to_sheet([['ส่งออกจากระบบจองคิว พันธุ์ทองรุ่งเรือง'],['ช่วงวันที่',beDate($('ex-from').value)+' ถึง '+beDate($('ex-to').value)],['เงื่อนไข',$('ex-done').checked?'เฉพาะงานที่จัดส่งแล้ว':'ทุกสถานะ ยกเว้นยกเลิก'],['ราคา',vatMode==='incl'?'ราคาสินค้ารวม VAT 7% แล้ว':vatMode==='excl'?'ราคาสินค้ายังไม่รวม VAT (คิด VAT 7% เพิ่ม)':'ไม่มี VAT'],['สร้างเมื่อ',new Date().toLocaleString('th-TH')]]);
+      info['!cols']=[{wch:14},{wch:44}];
+      XLSX.utils.book_append_sheet(wb,info,'ข้อมูลไฟล์');
+      XLSX.writeFile(wb,'PTR-ขาย-'+$('ex-from').value+'-ถึง-'+$('ex-to').value+'.xlsx');
+      xdlg.close();
+    }).catch(function(){ $('ex-err').textContent='สร้างไฟล์ไม่สำเร็จ ตรวจอินเทอร์เน็ตแล้วลองใหม่'; })
+      .then(function(){ btn.disabled=false; btn.textContent='ดาวน์โหลด Excel'; });
+  });
+
+  /* ---------- boot ---------- */
+  if(DEMO) $('ad-demo').hidden=false;
+  try{ token=sessionStorage.getItem('ptr_admin'); }catch(e){}
+  function route(){
+    var adm=location.hash==='#admin';
+    $('book').hidden=adm; $('admin-view').hidden=!adm; document.body.classList.toggle('is-admin',adm);
+    var crumb=document.querySelector('main > nav[aria-label="ตำแหน่งหน้า"]'); if(crumb) crumb.hidden=adm;
+    document.title=adm?'เจ้าหน้าที่ – รายการจอง | พันธุ์ทองรุ่งเรือง':'จองคิวเทคอนกรีต | พันธุ์ทองรุ่งเรือง อ่างทอง';
+    if(adm){ window.scrollTo(0,0); try{ $('ad-weak').hidden=sessionStorage.getItem('ptr_admin_weak')!=='1'; }catch(e){} if(token) start(); else { showApp(false); $('ad-user').focus(); } }
+    else { clearInterval(timer); }
+  }
+  window.addEventListener('hashchange',route);
+  route();
+})();
+
+(function(){
+  /* ---------- ปักหมุดตำแหน่งหน้างาน (แผนที่ OpenStreetMap ผลลัพธ์เป็นลิงก์ Google Maps) ---------- */
+  var $ = function(id){return document.getElementById(id);};
+  var input=$('f-map'), dlg=$('mp-dlg'), map=null, leafletP=null;
+  var DEFAULT=[14.5896,100.4551]; /* อ่างทอง */
+
+  function gmaps(lat,lng){ return 'https://www.google.com/maps?q='+lat.toFixed(6)+','+lng.toFixed(6); }
+  function parse(v){
+    v=String(v||'').trim(); if(!v) return null;
+    var m = /[?&](?:q|query|ll|destination|center)=(-?\d{1,2}\.\d+)(?:,|%2C)\s*(-?\d{1,3}\.\d+)/i.exec(v)
+         || /@(-?\d{1,2}\.\d+),(-?\d{1,3}\.\d+)/.exec(v)
+         || /!3d(-?\d{1,2}\.\d+)!4d(-?\d{1,3}\.\d+)/.exec(v)
+         || /^(-?\d{1,2}\.\d{3,})\s*,\s*(-?\d{1,3}\.\d{3,})$/.exec(v);
+    if(!m) return null;
+    var lat=+m[1], lng=+m[2];
+    return (Math.abs(lat)<=90&&Math.abs(lng)<=180)?{lat:lat,lng:lng}:null;
+  }
+  function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
+
+  /* ---------- preview under the field ---------- */
+  function sync(){
+    var v=input.value.trim(), p=parse(v), box=$('bk-mapprev');
+    if(!v){ box.hidden=true; return; }
+    if(p && !/^https?:\/\//i.test(v)){ input.value=gmaps(p.lat,p.lng); v=input.value; }
+    box.hidden=false;
+    $('bk-mapcoord').textContent = p ? ('ปักหมุดแล้ว '+p.lat.toFixed(5)+', '+p.lng.toFixed(5))
+      : (/^https?:\/\/(maps\.app\.goo\.gl|goo\.gl\/maps|maps\.google|www\.google\.[a-z.]+\/maps)/i.test(v) ? 'มีลิงก์ Google Maps แล้ว' : 'ลิงก์นี้ไม่ใช่ Google Maps กรุณาตรวจสอบ');
+    $('bk-mapopen').href = /^https?:\/\//i.test(v) ? v : '#';
+  }
+  window.ptrMapSync = sync;
+  input.addEventListener('input',sync);
+  input.addEventListener('change',sync);
+  $('bk-mapclear').addEventListener('click',function(){ input.value=''; sync(); input.focus(); });
+
+  /* current GPS (เดิม) */
+  $('bk-loc').addEventListener('click',function(){
+    var msg=$('bk-locmsg');
+    if(!navigator.geolocation){ msg.textContent='อุปกรณ์นี้ไม่รองรับการระบุตำแหน่ง'; return; }
+    msg.textContent='กำลังหาตำแหน่ง...';
+    navigator.geolocation.getCurrentPosition(function(p){
+      input.value=gmaps(p.coords.latitude,p.coords.longitude); sync();
+      msg.textContent='ใส่ตำแหน่งปัจจุบันแล้ว (ใช้ได้เมื่อคุณอยู่ที่หน้างาน)';
+    },function(){ msg.textContent='หาตำแหน่งไม่ได้ กรุณาอนุญาตการเข้าถึงตำแหน่ง หรือปักหมุดบนแผนที่แทน'; },{enableHighAccuracy:true,timeout:15000});
+  });
+
+  /* ---------- Leaflet (lazy) ---------- */
+  function loadLeaflet(){
+    if(window.L) return Promise.resolve();
+    if(leafletP) return leafletP;
+    leafletP=new Promise(function(res,rej){
+      var css=document.createElement('link'); css.rel='stylesheet';
+      css.href='https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css'; document.head.appendChild(css);
+      var s=document.createElement('script'); s.src='https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js';
+      s.onload=function(){res();}; s.onerror=function(){leafletP=null;rej();}; document.head.appendChild(s);
+    });
+    return leafletP;
+  }
+
+  window.ptrLoadLeaflet = loadLeaflet;
+  function setStatus(t){ $('mp-hint').textContent=t; }
+  $('bk-pin').addEventListener('click',function(){
+    var start=parse(input.value);
+    $('mp-results').hidden=true; $('mp-results').innerHTML='';
+    setStatus('กำลังโหลดแผนที่...');
+    dlg.showModal();
+    loadLeaflet().then(function(){
+      if(!map){
+        map=L.map('mp-map',{zoomControl:true}).setView(start?[start.lat,start.lng]:DEFAULT, start?17:13);
+        L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>'}).addTo(map);
+      } else if(start){ map.setView([start.lat,start.lng],17); }
+      setTimeout(function(){ map.invalidateSize(); },60);
+      setStatus('เลื่อนแผนที่ให้หมุดสีส้มอยู่ตรงหน้างาน แล้วกด “ใช้ตำแหน่งนี้”');
+      if(!start) $('mp-q').focus();
+    }).catch(function(){ setStatus('โหลดแผนที่ไม่สำเร็จ กรุณาตรวจอินเทอร์เน็ต หรือกด “ค้นใน Google Maps” แล้ววางลิงก์แทน'); });
+  });
+  function closeDlg(){ dlg.close(); }
+  $('mp-close').addEventListener('click',closeDlg);
+
+  $('mp-gps').addEventListener('click',function(){
+    if(!navigator.geolocation||!map){ setStatus('อุปกรณ์นี้ไม่รองรับการระบุตำแหน่ง'); return; }
+    setStatus('กำลังหาตำแหน่งปัจจุบัน...');
+    navigator.geolocation.getCurrentPosition(function(p){
+      map.setView([p.coords.latitude,p.coords.longitude],17);
+      setStatus('ย้ายไปตำแหน่งปัจจุบันแล้ว ปรับหมุดให้ตรงหน้างานได้');
+    },function(){ setStatus('หาตำแหน่งไม่ได้ กรุณาอนุญาตการเข้าถึงตำแหน่ง'); },{enableHighAccuracy:true,timeout:15000});
+  });
+
+  /* search (OpenStreetMap Nominatim: ค้นเมื่อกดปุ่มเท่านั้น) */
+  var lastSearch=0;
+  $('mp-search').addEventListener('submit',function(e){
+    e.preventDefault();
+    var q=$('mp-q').value.trim(), box=$('mp-results');
+    if(!q) return;
+    var p=parse(q); if(p&&map){ map.setView([p.lat,p.lng],17); box.hidden=true; return; }
+    if(Date.now()-lastSearch<1200){ return; } lastSearch=Date.now();
+    box.hidden=false; box.innerHTML='<p class="mp-msg">กำลังค้นหา...</p>';
+    var url='https://nominatim.openstreetmap.org/search?format=jsonv2&limit=6&countrycodes=th&accept-language=th'+
+      '&viewbox=99.6,15.4,101.3,13.8&q='+encodeURIComponent(q);
+    fetch(url,{headers:{'Accept':'application/json'}}).then(function(r){return r.json();}).then(function(list){
+      if(!list||!list.length){ box.innerHTML='<p class="mp-msg">ไม่พบสถานที่นี้ ลองพิมพ์ชื่อตำบล อำเภอ วัด หรือโรงเรียนใกล้หน้างาน</p>'; return; }
+      box.innerHTML=list.map(function(x,i){
+        return '<button type="button" class="mp-res" data-i="'+i+'">'+esc(x.display_name)+'</button>';
+      }).join('');
+      box.onclick=function(ev){
+        var b=ev.target.closest('.mp-res'); if(!b||!map) return;
+        var x=list[+b.getAttribute('data-i')];
+        map.setView([+x.lat,+x.lon], x.type==='administrative'?14:17);
+        box.hidden=true; setStatus('ปรับหมุดให้ตรงหน้างานจริง แล้วกด “ใช้ตำแหน่งนี้”');
+      };
+    }).catch(function(){ box.innerHTML='<p class="mp-msg">ค้นหาไม่สำเร็จ ลองใหม่อีกครั้ง หรือเลื่อนแผนที่เอง</p>'; });
+  });
+
+  $('mp-use').addEventListener('click',function(){
+    if(!map) { closeDlg(); return; }
+    var c=map.getCenter();
+    input.value=gmaps(c.lat,c.lng); sync(); closeDlg();
+    $('bk-locmsg').textContent='ปักหมุดแล้ว คนขับจะเปิดตำแหน่งนี้ใน Google Maps ได้ทันที';
+    var addr=$('bk-form').address;
+    if(addr && !addr.value.trim()){
+      fetch('https://nominatim.openstreetmap.org/reverse?format=jsonv2&zoom=16&accept-language=th&lat='+c.lat+'&lon='+c.lng)
+        .then(function(r){return r.json();}).then(function(x){
+          if(x&&x.display_name&&!addr.value.trim()){ addr.value=x.display_name.replace(/,\s*ประเทศไทย$/,''); $('bk-locmsg').textContent='ปักหมุดแล้ว และใส่ที่อยู่โดยประมาณให้ กรุณาเติมบ้านเลขที่และจุดสังเกต'; }
+        }).catch(function(){});
+    }
+  });
+  sync();
+})();
+</script>
+</body>
+</html>

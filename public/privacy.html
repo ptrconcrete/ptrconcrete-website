@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<script>try{var l=new URLSearchParams(location.search).get('lang')||localStorage.getItem('ptr_lang');if(l==='en'||l==='zh'){document.documentElement.lang=l==='zh'?'zh-Hans':'en';document.documentElement.className+=' i18n-wait';setTimeout(function(){document.documentElement.classList.remove('i18n-wait')},2500);}}catch(e){}</script>
+<style>.i18n-wait body{opacity:0}</style>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>นโยบายความเป็นส่วนตัว | พันธุ์ทองรุ่งเรือง อ่างทอง</title>
+<meta name="description" content="นโยบายความเป็นส่วนตัวของบริษัท พันธุ์ทองรุ่งเรือง (1996) จำกัด การเก็บ ใช้ และคุ้มครองข้อมูลส่วนบุคคลของลูกค้าตาม PDPA">
+<meta property="og:title" content="พันธุ์ทองรุ่งเรือง คอนกรีตผสมเสร็จ อ่างทอง">
+<meta property="og:description" content="คอนกรีตผสมเสร็จ ส่งถึงหน้างานทั่วอ่างทอง โทร 089-221-6221">
+<meta property="og:image" content="images/plant3.jpg">
+<link rel="icon" type="image/png" href="images/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=IBM+Plex+Sans+Thai:wght@400;500;600&display=swap">
+<style>
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#EEEFEC}
+img{max-width:100%}
+a{color:#1E4E9E}a:hover{color:#163A77}
+input:focus-visible,a:focus-visible,button:focus-visible{outline:3px solid #1E4E9E;outline-offset:2px}
+#calc input:focus-visible,#calc button:focus-visible{outline-color:#FFFFFF}
+.mode{font:inherit;font-weight:600;font-size:16px;padding:12px 18px;min-height:48px;border-radius:6px;cursor:pointer;background:transparent;color:#FFFFFF;border:2px solid #9FB6E0}
+.mode.on{background:#FFFFFF;color:#18202B;border-color:#FFFFFF}
+[hidden]{display:none!important}
+.site-header{position:sticky;top:0;z-index:40;background:#FFFFFF;border-bottom:1px solid #D3D5D0}
+.hwrap{max-width:1200px;margin:0 auto;padding:4px 20px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.tabs{display:flex;align-items:center;gap:0;font-size:14.5px}
+.tab{position:relative;color:#18202B;text-decoration:none;padding:9px 10px;border-radius:6px;font-weight:500}
+.tab:hover{background:#EEEFEC;color:#18202B}
+.tab.active{color:#1E4E9E;font-weight:600}
+.tab.active::after{content:"";position:absolute;left:10px;right:10px;bottom:3px;height:3px;border-radius:2px;background:#1E4E9E}
+.tab-call{margin-left:8px;background:#B4440E;color:#FFFFFF;text-decoration:none;padding:7px 14px;font-size:14.5px;border-radius:6px;font-weight:600;white-space:nowrap}
+.tab-call:hover{color:#FFFFFF;background:#9A3A0C}
+.menu-btn{display:none;align-items:center;gap:6px;min-height:38px;padding:4px 12px;border:1.5px solid #18202B;border-radius:6px;background:#FFFFFF;color:#18202B;font:inherit;font-weight:600;font-size:14.5px;cursor:pointer}
+section[id]{scroll-margin-top:60px}
+@media (max-width:1240px){
+.menu-btn{display:flex}
+.tabs{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;gap:0;background:#FFFFFF;border-bottom:1px solid #D3D5D0;box-shadow:0 10px 20px rgba(24,32,43,.10);padding:6px 16px 14px}
+.tabs.open{display:flex}
+.tab{padding:11px 10px;font-size:15.5px;border-bottom:1px solid #EEEFEC;border-radius:0}
+.tab.active{background:#EEF3FB}
+.tab.active::after{left:0;right:auto;top:8px;bottom:8px;width:4px;height:auto}
+.tab-call{margin:10px 0 0;text-align:center;padding:11px}
+}
+.cp{border:0;padding:0;border-radius:14px;width:min(400px,calc(100% - 32px));max-width:none;background:#FFFFFF;color:#18202B;box-shadow:0 20px 50px rgba(24,32,43,.25);font-family:'IBM Plex Sans Thai','Noto Sans Thai',Tahoma,sans-serif}
+.cp::backdrop{background:rgba(24,32,43,.55)}
+.cp-body{padding:22px 20px 18px;display:flex;flex-direction:column;gap:10px}
+.cp-hours{margin:-8px 0 4px;font-size:14.5px;color:#4A5361}
+.cp h2{margin:0 0 6px;font-family:'Chakra Petch',sans-serif;font-size:21px}
+.cp-num{display:flex;align-items:center;gap:14px;padding:12px 14px;border:1.5px solid #D3D5D0;border-radius:10px;text-decoration:none;color:#18202B;min-height:56px}
+.cp-num:hover{border-color:#B4440E;background:#FBF3EE;color:#18202B}
+.cp-ic{flex:none;width:38px;height:38px;border-radius:50%;background:#B4440E;color:#FFFFFF;display:flex;align-items:center;justify-content:center}
+.cp-ic svg{width:18px;height:18px}
+.cp-txt{display:flex;flex-direction:column;line-height:1.25}
+.cp-txt strong{font-family:'Chakra Petch',sans-serif;font-size:21px;letter-spacing:.01em}
+.cp-txt small{font-size:13.5px;color:#4A5361}
+.cp-close{margin-top:4px;min-height:46px;border:0;border-radius:10px;background:#EEEFEC;color:#18202B;font:inherit;font-weight:600;font-size:16px;cursor:pointer}
+.cp-close:hover{background:#E3E5E1}
+@media (max-width:760px){.cp[open]{margin:auto auto 0;width:100%;border-radius:16px 16px 0 0}.cp-body{padding-bottom:calc(18px + env(safe-area-inset-bottom,0px))}}
+.pv{max-width:760px;margin:0 auto;padding:20px 24px 0;font-size:16.5px;line-height:1.75}
+.pv h1{font-family:'Chakra Petch',sans-serif;font-size:clamp(30px,4.5vw,40px);line-height:1.2;margin:0 0 4px}
+.pv h2{font-family:'Chakra Petch',sans-serif;font-size:22px;margin:32px 0 8px}
+.pv p{margin:0 0 12px;color:#2A323D}
+.pv ul{margin:0 0 12px;padding-left:22px;color:#2A323D}
+.pv li{margin-bottom:6px}
+.pv-meta{color:#4A5361 !important;font-size:15px}
+.lang-sw{order:5;display:flex;align-items:center;gap:4px;flex:none;position:relative}
+.lang-sw svg{position:absolute;left:8px;pointer-events:none;color:#3A4350}
+.lang-sw select{font:inherit;font-size:14px;font-weight:600;color:#18202B;background:#FFFFFF;border:1.5px solid #B9BDB6;border-radius:6px;min-height:38px;padding:4px 8px 4px 28px;cursor:pointer}
+.tabs{order:4}.menu-btn{order:6}
+.hwrap > a:first-child{margin-right:auto;min-width:0}
+.hwrap > a:first-child > span{min-width:0}
+.hwrap > a:first-child > span > span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.i18n-note{display:none}
+html:not([lang="th"]) .i18n-note{display:block}
+@media (max-width:860px){.hwrap{gap:8px}}
+@media (max-width:430px){.hwrap{padding-left:12px;padding-right:12px}.hwrap > a:first-child span span:first-child{font-size:15px !important}.menu-btn{padding:4px 10px}.menu-btn .mb-txt{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}}
+.callbar{display:none}
+@media (max-width:760px){
+.callbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:50;gap:6px;padding:6px 8px calc(6px + env(safe-area-inset-bottom,0px));background:rgba(255,255,255,.97);border-top:1px solid #D3D5D0;box-shadow:0 -4px 16px rgba(24,32,43,.10);font-family:'IBM Plex Sans Thai','Noto Sans Thai',Tahoma,sans-serif}
+.callbar a{flex:1;display:flex;align-items:center;justify-content:center;gap:6px;min-height:44px;border-radius:8px;font-weight:600;font-size:15px;text-decoration:none}
+.callbar .call{background:#B4440E;color:#FFFFFF}
+.callbar .book{background:#18202B;color:#FFFFFF}
+.callbar .calc{background:#FFFFFF;color:#18202B;border:1.5px solid #18202B}
+.callbar .line{background:#06C755;color:#FFFFFF}
+.callbar a:hover{color:inherit;filter:brightness(1.08)}
+.callbar a[aria-current="page"]{background:#EEEFEC;color:#4A5361;border:1.5px solid #D3D5D0}
+body{padding-bottom:calc(58px + env(safe-area-inset-bottom,0px))}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+<style>
+.line-fab{position:fixed;right:22px;bottom:22px;z-index:60;display:flex;align-items:center;gap:10px;padding:10px 20px 10px 12px;border-radius:999px;background:#06C755;color:#FFFFFF;text-decoration:none;font-family:'IBM Plex Sans Thai','Noto Sans Thai',Tahoma,sans-serif;box-shadow:0 6px 20px rgba(24,32,43,.22);transition:transform .15s,box-shadow .15s}
+.line-fab:hover{color:#FFFFFF;transform:translateY(-2px);box-shadow:0 10px 26px rgba(24,32,43,.28)}
+.line-fab:focus-visible{outline:3px solid #18202B;outline-offset:3px}
+.line-fab .lf-t{display:flex;flex-direction:column;line-height:1.2}
+.line-fab strong{font-size:16px;font-weight:700}
+.line-fab small{font-size:12.5px;opacity:.92}
+@media (max-width:760px){.line-fab{display:none}}
+@media print{.line-fab{display:none}}
+.is-admin .line-fab{display:none}
+</style>
+</head>
+<body>
+<div style="font-family: 'IBM Plex Sans Thai', 'Noto Sans Thai', Tahoma, sans-serif; color: #18202B; background: #EEEFEC; line-height: 1.6; font-size: 17px">
+
+<header class="site-header">
+<div class="hwrap">
+<a href="index.html" style="display: flex; align-items: center; gap: 10px; text-decoration: none; color: #18202B">
+<img src="images/logo-mark.webp" alt="" width="33" height="21" style="height: 21px; width: auto; display: block">
+<span style="display: flex; flex-direction: column; line-height: 1.15"><span style="font-family: 'Chakra Petch', sans-serif; font-weight: 700; font-size: 17px">พันธุ์ทองรุ่งเรือง (1996)</span><span style="font-size: 12px; color: #4A5361">คอนกรีตผสมเสร็จ อ่างทอง</span></span>
+</a>
+<label class="lang-sw" data-noi18n><svg width="15" height="15" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/></svg><select id="lang-sel" aria-label="ภาษา / Language / 语言"><option value="th">ไทย</option><option value="en">EN</option><option value="zh">中文</option></select></label>
+<button type="button" class="menu-btn" id="menu-btn" aria-expanded="false" aria-controls="mainnav"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span class="mb-txt">เมนู</span></button>
+<nav id="mainnav" class="tabs" aria-label="เมนูหลัก">
+<a class="tab" href="index.html#top">หน้าแรก</a>
+<a class="tab" href="index.html#products">สินค้าและราคา</a>
+<a class="tab" href="calculator.html">คำนวณคอนกรีต</a>
+<a class="tab" href="booking.html">จองคิว</a>
+<a class="tab" href="index.html#plant">แพลนท์ของเรา</a>
+<a class="tab" href="index.html#projects">ผลงาน</a>
+<a class="tab" href="index.html#branches">สาขา/ติดต่อ</a>
+<a class="tab-call" href="tel:0892216221" data-pick>โทรสั่งคอนกรีต</a>
+</nav>
+</div>
+</header>
+
+<main>
+<nav aria-label="ตำแหน่งหน้า" style="max-width: 1200px; margin: 0 auto; padding: 20px 24px 0; font-size: 15px; color: #4A5361"><a href="index.html" style="padding: 6px 0">หน้าแรก</a> <span aria-hidden="true">›</span> นโยบายความเป็นส่วนตัว</nav>
+<article class="pv">
+<h1>นโยบายความเป็นส่วนตัว</h1>
+<p class="i18n-note pv-meta" style="background:#FFF4D6;border-radius:8px;padding:10px 12px;color:#5A4300 !important">ฉบับภาษาไทยเป็นฉบับที่มีผลบังคับ หน้านี้เป็นคำแปลเพื่อความสะดวก</p>
+<p class="pv-meta">มีผลตั้งแต่วันที่ 26 ตุลาคม 2569</p>
+<p>บริษัท พันธุ์ทองรุ่งเรือง (1996) จำกัด (“บริษัทฯ”) ให้ความสำคัญกับข้อมูลส่วนบุคคลของลูกค้า นโยบายนี้อธิบายว่าบริษัทฯ เก็บ ใช้ และดูแลข้อมูลของคุณอย่างไร ตามพระราชบัญญัติคุ้มครองข้อมูลส่วนบุคคล พ.ศ. 2562</p>
+
+<h2>1. ผู้ควบคุมข้อมูลส่วนบุคคล</h2>
+<p>บริษัท พันธุ์ทองรุ่งเรือง (1996) จำกัด<br>106 ถนนอยุธยา–อ่างทอง ตำบลโพสะ อำเภอเมืองอ่างทอง จังหวัดอ่างทอง 14000<br>โทร <a href="tel:0892216221">089-221-6221</a> • อีเมล <a href="mailto:ptr.concrete1996@gmail.com">ptr.concrete1996@gmail.com</a></p>
+
+<h2>2. ข้อมูลที่เราเก็บ</h2>
+<p>เมื่อคุณเข้าสู่ระบบด้วย LINE เราได้รับรหัสผู้ใช้ LINE (User ID) ชื่อที่แสดง และรูปโปรไฟล์ของคุณ เราไม่ได้รับเบอร์โทร อีเมล รายชื่อเพื่อน หรือข้อความแชตของคุณจาก LINE</p>
+<p>เมื่อคุณจองคิวผ่านเว็บไซต์ เราเก็บข้อมูลที่คุณกรอก ได้แก่ ชื่อผู้จองหรือชื่อบริษัท เบอร์โทรศัพท์ จำนวนและชนิดคอนกรีต วันและช่วงเวลาที่ต้องการ ที่อยู่หน้างาน ตำแหน่งบนแผนที่ (เฉพาะเมื่อคุณกดใช้ตำแหน่งปัจจุบันหรือวางลิงก์เอง) และหมายเหตุ</p>
+<p>เว็บไซต์ไม่ใช้คุกกี้ติดตามหรือเครื่องมือโฆษณา หากคุณเลือก “จำการเข้าสู่ระบบในเครื่องนี้” เบราว์เซอร์จะเก็บรหัสการเข้าสู่ระบบไว้ในเครื่องของคุณนานสูงสุด 90 วัน คุณยกเลิกได้ทุกเมื่อด้วยการกด “ออกจากระบบ” หรือล้างข้อมูลเว็บไซต์ในเบราว์เซอร์ หากจองหรือเช็กการจองโดยไม่ใช้ LINE เบราว์เซอร์จะจำเบอร์โทรนั้นไว้ในเครื่องของคุณเพื่อกรอกให้อัตโนมัติครั้งถัดไป ผู้ให้บริการโฮสต์เว็บไซต์อาจบันทึกข้อมูลทางเทคนิค เช่น หมายเลข IP เพื่อความปลอดภัยของระบบ</p>
+
+<h2>3. วัตถุประสงค์และฐานทางกฎหมาย</h2>
+<ul>
+<li>ติดต่อยืนยันคิว เสนอราคา นัดเวลา และจัดส่งคอนกรีตถึงหน้างาน เพื่อปฏิบัติตามคำขอและสัญญาซื้อขายกับคุณ</li>
+<li>จัดทำเอกสารการขาย ใบกำกับภาษี และบัญชี เพื่อปฏิบัติตามกฎหมาย</li>
+<li>ยืนยันตัวตนของคุณผ่าน LINE เพื่อให้คุณดูประวัติและสถานะการจองของตนเองได้ และกรอกข้อมูลจากการจองครั้งก่อนให้อัตโนมัติ</li>
+</ul>
+<p>เราใช้ข้อมูลตามความยินยอมที่คุณให้ไว้ตอนจอง และตามความจำเป็นในการปฏิบัติตามสัญญาและกฎหมาย เราไม่ขายข้อมูลของคุณ และไม่ใช้เพื่อโฆษณาโดยไม่ได้รับความยินยอมเพิ่มเติม</p>
+
+<h2>4. ผู้ที่เข้าถึงข้อมูล</h2>
+<p>ข้อมูลเข้าถึงได้เฉพาะเจ้าหน้าที่ของบริษัทฯ ที่เกี่ยวข้องกับการรับจองและจัดส่ง รวมถึงพนักงานขับรถที่ต้องทราบที่อยู่และเบอร์ติดต่อหน้างาน</p>
+<p>เราใช้บริการของผู้ให้บริการภายนอกในการเก็บและแสดงข้อมูล ได้แก่ LY Corporation ผู้ให้บริการ LINE (ยืนยันตัวตนเมื่อเข้าสู่ระบบ) Google (จัดเก็บรายการจองใน Google Sheets และส่งอีเมลแจ้งเตือน) Netlify (โฮสต์เว็บไซต์) และ OpenStreetMap (แสดงแผนที่และค้นหาสถานที่ เฉพาะเมื่อคุณใช้ปุ่มปักหมุดบนแผนที่) ซึ่งอาจเก็บข้อมูลบนเซิร์ฟเวอร์นอกประเทศไทย ผู้ให้บริการเหล่านี้มีมาตรการคุ้มครองข้อมูลตามมาตรฐานสากล</p>
+
+<h2>5. การดูประวัติการจอง</h2>
+<p>หากคุณเข้าสู่ระบบด้วย LINE จะเห็นรายละเอียดเต็มเฉพาะการจองของบัญชี LINE นั้น</p>
+<p>สำหรับลูกค้าที่ไม่ใช้ LINE ระบบให้เช็กการจองด้วยเบอร์โทรได้ ผู้ที่ทราบเบอร์โทรจึงเห็นรายการจองของเบอร์นั้น เพื่อความเป็นส่วนตัว ระบบแสดงชื่อและที่อยู่เพียงบางส่วน และไม่แสดงเบอร์โทร หมายเหตุ หรือตำแหน่งบนแผนที่</p>
+
+<p>เมื่อรถออกไปส่งงานของคุณ ผู้ที่เข้าสู่ระบบด้วย LINE ของการจองนั้นจะเห็นตำแหน่งรถบนแผนที่ ส่วนการเช็กด้วยเบอร์โทรจะเห็นเพียงระยะห่างโดยประมาณ ระบบเก็บเฉพาะตำแหน่งล่าสุดของรถไว้ไม่เกิน 6 ชั่วโมง และบันทึกตำแหน่งเฉพาะช่วงที่พนักงานขับรถกำลังเดินทางไปส่งงาน</p>
+
+<h2>6. ระยะเวลาเก็บข้อมูล</h2>
+<p>เราเก็บข้อมูลการจองไว้ 2 ปีนับจากวันจองครั้งล่าสุดของคุณ เว้นแต่ข้อมูลที่เป็นส่วนหนึ่งของเอกสารบัญชีและภาษี ซึ่งต้องเก็บตามระยะเวลาที่กฎหมายกำหนด เมื่อพ้นระยะเวลาแล้ว เราจะลบหรือทำให้ข้อมูลไม่สามารถระบุตัวคุณได้</p>
+
+<h2>7. สิทธิของคุณ</h2>
+<p>คุณมีสิทธิขอเข้าถึงและขอสำเนาข้อมูล ขอแก้ไขให้ถูกต้อง ขอให้ลบหรือระงับการใช้ข้อมูล คัดค้านการใช้ข้อมูล ขอรับหรือโอนย้ายข้อมูล และถอนความยินยอมได้ทุกเมื่อ การถอนความยินยอมไม่กระทบการใช้ข้อมูลที่เกิดขึ้นก่อนหน้า แต่อาจทำให้เราดำเนินการจองที่ยังค้างอยู่ต่อไม่ได้</p>
+<p>แจ้งคำขอได้ทางโทรศัพท์หรืออีเมลในข้อ 1 โดยระบุเบอร์โทรที่ใช้จองหรือเลขที่จอง คุณสามารถยกเลิกการเชื่อมต่อเว็บไซต์นี้กับบัญชี LINE ได้ในแอป LINE ที่ การตั้งค่า › บัญชี › แอปที่ได้รับอนุญาต เราจะตอบกลับภายใน 30 วัน หากคุณเห็นว่าเราไม่ปฏิบัติตามกฎหมาย คุณมีสิทธิร้องเรียนต่อสำนักงานคณะกรรมการคุ้มครองข้อมูลส่วนบุคคล (สคส.)</p>
+
+<h2>8. การรักษาความปลอดภัย</h2>
+<p>เว็บไซต์รับส่งข้อมูลผ่านการเชื่อมต่อที่เข้ารหัส (HTTPS) รายการจองเข้าถึงได้เฉพาะบัญชีของบริษัทฯ และเจ้าหน้าที่ที่มีรหัสผ่าน รหัสการเข้าสู่ระบบของลูกค้าถูกเก็บในระบบแบบเข้ารหัสทางเดียว (hash)</p>
+
+<h2>9. การเปลี่ยนแปลงนโยบาย</h2>
+<p>บริษัทฯ อาจปรับปรุงนโยบายนี้เป็นครั้งคราว โดยจะแสดงฉบับล่าสุดและวันที่มีผลไว้ที่หน้านี้</p>
+</article>
+</main>
+
+<footer style="margin-top: 72px; border-top: 1px solid #D3D5D0; background: #FFFFFF">
+<div style="max-width: 1200px; margin: 0 auto; padding: 28px 24px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; font-size: 15px; color: #4A5361">
+<span style="display: flex; align-items: center; gap: 16px; flex-wrap: wrap"><img src="images/logo-full.webp" alt="บริษัท พันธุ์ทองรุ่งเรือง (1996) จำกัด" width="136" height="96" style="height: 96px; width: auto; display: block"><span>บริษัท พันธุ์ทองรุ่งเรือง (1996) จำกัด ผลิตและจำหน่ายคอนกรีตผสมเสร็จและวัสดุก่อสร้าง จังหวัดอ่างทอง • เปิดทุกวัน 08:00–17:00</span></span>
+<span style="display: flex; flex-wrap: wrap; gap: 4px 20px; align-items: center"><a href="privacy.html" style="padding: 4px 0">นโยบายความเป็นส่วนตัว</a><a href="#" style="padding: 4px 0">กลับขึ้นด้านบน</a></span>
+</div>
+</footer>
+
+</div>
+<dialog id="callpick" class="cp" aria-labelledby="cp-title">
+<div class="cp-body">
+<h2 id="cp-title">เลือกเบอร์ที่ต้องการโทร</h2>
+<p class="cp-hours">เปิดทุกวัน 08:00–17:00</p>
+<a class="cp-num" href="tel:0892216221"><span class="cp-ic"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg></span><span class="cp-txt"><strong>089-221-6221</strong><small>มือถือ</small></span></a>
+<a class="cp-num" href="tel:035612345"><span class="cp-ic"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg></span><span class="cp-txt"><strong>035-612-345</strong><small>สำนักงาน</small></span></a>
+<a class="cp-num" href="tel:0978736666"><span class="cp-ic"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg></span><span class="cp-txt"><strong>097-873-6666</strong><small>มือถือ</small></span></a>
+<button type="button" class="cp-close">ยกเลิก</button>
+</div>
+</dialog>
+<a class="line-fab" href="https://lin.ee/pB8bsdM" target="_blank" rel="noopener" aria-label="แชตกับเจ้าหน้าที่ทาง LINE"><svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12 3C6.5 3 2 6.6 2 11c0 3.9 3.5 7.2 8.3 7.9.3.1.8.2.9.5.1.3.1.7 0 1l-.1.9c0 .3-.2 1 .9.6 1.1-.5 6-3.5 8.2-6.1C21.6 14.3 22 12.7 22 11c0-4.4-4.5-8-10-8zM8.3 13.4H6.4c-.3 0-.5-.2-.5-.5V9.1c0-.3.2-.5.5-.5s.5.2.5.5v3.3h1.4c.3 0 .5.2.5.5s-.2.5-.5.5zm2-.5c0 .3-.2.5-.5.5s-.5-.2-.5-.5V9.1c0-.3.2-.5.5-.5s.5.2.5.5v3.8zm4.6 0c0 .2-.1.4-.3.5h-.2c-.2 0-.3-.1-.4-.2l-2-2.6v2.3c0 .3-.2.5-.5.5s-.5-.2-.5-.5V9.1c0-.2.1-.4.3-.5h.2c.2 0 .3.1.4.2l2 2.6V9.1c0-.3.2-.5.5-.5s.5.2.5.5v3.8zm3.1-2.4c.3 0 .5.2.5.5s-.2.5-.5.5h-1.4v.9h1.4c.3 0 .5.2.5.5s-.2.5-.5.5h-1.9c-.3 0-.5-.2-.5-.5V9.1c0-.3.2-.5.5-.5H18c.3 0 .5.2.5.5s-.2.5-.5.5h-1.4v.9H18z"/></svg><span class="lf-t"><strong>แชตกับเรา</strong><small>ตอบทาง LINE 08:00–17:00 น.</small></span></a>
+<div class="callbar" role="region" aria-label="ติดต่อด่วน">
+<a class="call" href="tel:0892216221" data-pick><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg><span>โทรสั่ง</span></a>
+<a class="book" href="booking.html"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg><span>จองคิว</span></a>
+<a class="line" href="https://lin.ee/pB8bsdM" target="_blank" rel="noopener" aria-label="เพิ่มเพื่อน LINE Official Account ของบริษัท"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12 3C6.5 3 2 6.6 2 11c0 3.9 3.5 7.2 8.3 7.9.3.1.8.2.9.5.1.3.1.7 0 1l-.1.9c0 .3-.2 1 .9.6 1.1-.5 6-3.5 8.2-6.1C21.6 14.3 22 12.7 22 11c0-4.4-4.5-8-10-8zM8.3 13.4H6.4c-.3 0-.5-.2-.5-.5V9.1c0-.3.2-.5.5-.5s.5.2.5.5v3.3h1.4c.3 0 .5.2.5.5s-.2.5-.5.5zm2-.5c0 .3-.2.5-.5.5s-.5-.2-.5-.5V9.1c0-.3.2-.5.5-.5s.5.2.5.5v3.8zm4.6 0c0 .2-.1.4-.3.5h-.2c-.2 0-.3-.1-.4-.2l-2-2.6v2.3c0 .3-.2.5-.5.5s-.5-.2-.5-.5V9.1c0-.2.1-.4.3-.5h.2c.2 0 .3.1.4.2l2 2.6V9.1c0-.3.2-.5.5-.5s.5.2.5.5v3.8zm3.1-2.4c.3 0 .5.2.5.5s-.2.5-.5.5h-1.4v.9h1.4c.3 0 .5.2.5.5s-.2.5-.5.5h-1.9c-.3 0-.5-.2-.5-.5V9.1c0-.3.2-.5.5-.5H18c.3 0 .5.2.5.5s-.2.5-.5.5h-1.4v.9H18z"/></svg><span>แอดไลน์</span></a>
+</div>
+<script src="i18n.js"></script>
+<script>
+(function(){
+  var btn=document.getElementById('menu-btn'),nav=document.getElementById('mainnav');
+  function close(){nav.classList.remove('open');btn.setAttribute('aria-expanded','false');}
+  btn.addEventListener('click',function(){var o=nav.classList.toggle('open');btn.setAttribute('aria-expanded',o);});
+  nav.querySelectorAll('a').forEach(function(a){a.addEventListener('click',close);});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')close();});
+  document.addEventListener('click',function(e){if(!nav.contains(e.target)&&!btn.contains(e.target))close();});
+})();
+
+(function(){
+  var d=document.getElementById('callpick');
+  if(!d||typeof d.showModal!=='function')return;
+  document.querySelectorAll('[data-pick]').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();d.showModal();});});
+  d.querySelector('.cp-close').addEventListener('click',function(){d.close();});
+  d.addEventListener('click',function(e){if(e.target===d)d.close();});
+})();
+</script>
+</body>
+</html>
