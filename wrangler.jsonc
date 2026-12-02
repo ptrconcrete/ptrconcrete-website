@@ -1,0 +1,13 @@
+{
+  "name": "ptrconcrete",
+  "compatibility_date": "2026-11-01",
+  "assets": {
+    "directory": "./public",
+    "not_found_handling": "404-page"
+  },
+  "workers_dev": false,
+  "routes": [
+    { "pattern": "ptrconcrete.com", "custom_domain": true },
+    { "pattern": "www.ptrconcrete.com", "custom_domain": true }
+  ]
+}
