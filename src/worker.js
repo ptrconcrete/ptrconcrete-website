@@ -3,6 +3,7 @@
  * และแทรก /site.css ท้าย <head> ของทุกหน้า HTML
  * เพื่อให้ปรับสีหรือหน้าตาเว็บได้จากไฟล์ site.css ไฟล์เดียว
  * และให้ปุ่ม "แชตกับเรา" เปิดห้องแชต LINE OA (@730pocqh) โดยตรง
+ * และแทรก /line-fix.js (มือถือนอกแอป LINE: ปุ่มล็อกอินเปิดแอป LINE แทน)
  */
 const LINE_CHAT_URL = 'https://line.me/R/oaMessage/%40730pocqh/';
 
@@ -16,6 +17,7 @@ export default {
         .on('head', {
           element(el) {
             el.append('<link rel="stylesheet" href="/site.css">', { html: true });
+            el.append('<script src="/line-fix.js" defer></script>', { html: true });
           },
         })
         .on('a.line-fab', {
