@@ -1,0 +1,13 @@
+/* ปรับหน้าตาเว็บทุกหน้าจากไฟล์นี้ (โหลดหลังสไตล์ในแต่ละหน้า) */
+
+/* ปุ่ม "จองคิวออนไลน์" และปุ่ม "โทรสั่ง" เป็นสีน้ำเงิน */
+.btn-primary,
+.callbar .call {
+  background: #1E4E9E;
+  color: #FFFFFF;
+}
+.btn-primary:hover,
+.callbar .call:hover {
+  background: #173E7E;
+  color: #FFFFFF;
+}
