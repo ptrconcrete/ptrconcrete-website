@@ -1,3 +1,6 @@
+/* ฟอนต์: หัวข้อ ปุ่ม และตัวเลขกำลังอัดใช้ Kanit / เนื้อหาใช้ LINE Seed Sans TH */
+@import url('https://fonts.googleapis.com/css2?family=Kanit:wght@500;600&display=swap');
+
 /* ปรับหน้าตาเว็บทุกหน้าจากไฟล์นี้ (โหลดหลังสไตล์ในแต่ละหน้า) */
 
 /* ปุ่มหลักทั้งหมดเป็นสีน้ำเงินตามโลโก้ */
@@ -35,3 +38,78 @@
 
 /* ช่องติ๊กยินยอม */
 .bk-consent input { accent-color: #1E4E9E; }
+
+
+/* ---------- ฟอนต์ ---------- */
+:root {
+  --font-body: 'LINE Seed Sans TH','IBM Plex Sans Thai','Noto Sans Thai',Tahoma,sans-serif;
+  --font-head: 'Kanit','IBM Plex Sans Thai',sans-serif;
+}
+
+/* เนื้อหา: LINE Seed Sans TH น้ำหนัก 400 */
+body,
+[style*="IBM Plex"],
+.ad-c-qty span,
+.ad-day small,
+.ad-types-h small,
+.callbar,
+.cp,
+.dv-qty span,
+.line-fab {
+  font-family: var(--font-body) !important;
+}
+body { font-weight: 400; }
+input, select, textarea { font-family: inherit; }
+
+/* หัวข้อหลัก: Kanit 600 */
+h1,
+.bk-h1, .ad-head h1, .ad-login h1, .pv h1 {
+  font-family: var(--font-head);
+  font-weight: 600;
+}
+
+/* หัวข้อรอง: Kanit 500 */
+h2, h3, legend,
+.ad-brand,
+.ad-c-qty,
+.ad-day,
+.ad-stat b,
+.ad-types-h,
+.bk-auth h2,
+.bk-done h2,
+.bk-his-head h2,
+.bk-id,
+.bk-item-id,
+.bk-step legend,
+.cp h2,
+.cp-txt strong,
+.dv-h2,
+.dv-qty,
+.dv-sum,
+.dv-who b,
+.faq h2,
+.how h2,
+.how-list h3,
+.how-n,
+.pv h2,
+.tk-form h3,
+.tk-head h2,
+.tr-title {
+  font-family: var(--font-head);
+  font-weight: 500;
+}
+
+/* ตัวเลขเด่น (กำลังอัด ksc, จำนวนคิว, เลขที่จอง): Kanit 600 */
+[style*="Chakra Petch"],
+.bk-id, .bk-item-id, .ad-c-qty, .ad-stat b, .dv-qty, .how-n {
+  font-family: var(--font-head) !important;
+  font-weight: 600 !important;
+}
+
+/* ปุ่ม: Kanit 500 */
+button,
+.btn-primary, .btn-outline, .tab-call, .tbl-book, .bk-btn,
+.callbar a, .line-fab strong, .menu-btn {
+  font-family: var(--font-head) !important;
+  font-weight: 500;
+}
