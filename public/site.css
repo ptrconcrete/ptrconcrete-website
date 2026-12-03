@@ -1,13 +1,37 @@
 /* ปรับหน้าตาเว็บทุกหน้าจากไฟล์นี้ (โหลดหลังสไตล์ในแต่ละหน้า) */
 
-/* ปุ่ม "จองคิวออนไลน์" และปุ่ม "โทรสั่ง" เป็นสีน้ำเงิน */
+/* ปุ่มหลักทั้งหมดเป็นสีน้ำเงินตามโลโก้ */
 .btn-primary,
-.callbar .call {
+.callbar .call,
+.tab-call,
+.bk-btn,
+.ad-c-acts a.tel,
+.dv-act.arrive {
   background: #1E4E9E;
+  border-color: #1E4E9E;
   color: #FFFFFF;
 }
 .btn-primary:hover,
-.callbar .call:hover {
+.callbar .call:hover,
+.tab-call:hover,
+.bk-btn:hover,
+.dv-act.arrive:hover {
   background: #173E7E;
   color: #FFFFFF;
 }
+
+/* ไอคอนวงกลมในกล่องเบอร์โทร */
+.cp-ic { background: #1E4E9E; }
+.cp-num:hover { border-color: #1E4E9E; background: #EAF0FA; }
+
+/* ปุ่มขอบ (จองในตารางราคา ปักหมุด โทรหาคนขับ) */
+.tbl-book,
+.bk-pinbtn,
+.dv-link.tel {
+  border-color: #1E4E9E;
+  color: #1E4E9E;
+}
+.tbl-book:hover { background: #EAF0FA; color: #173E7E; }
+
+/* ช่องติ๊กยินยอม */
+.bk-consent input { accent-color: #1E4E9E; }
