@@ -1,5 +1,5 @@
 /* ฟอนต์: หัวข้อ ปุ่ม และตัวเลขกำลังอัดใช้ Kanit / เนื้อหาใช้ LINE Seed Sans TH */
-@import url('https://fonts.googleapis.com/css2?family=Kanit:wght@500;600&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Kanit:wght@500;600;700&display=swap');
 
 /* ปรับหน้าตาเว็บทุกหน้าจากไฟล์นี้ (โหลดหลังสไตล์ในแต่ละหน้า) */
 
@@ -112,4 +112,55 @@ button,
 .callbar a, .line-fab strong, .menu-btn {
   font-family: var(--font-head) !important;
   font-weight: 500;
+}
+
+/* ---------- หัวเว็บแบบมินิมอล: ตัวอักษร PTRconcrete แทนโลโก้ ---------- */
+.site-header { border-bottom: 1px solid #E6E6E6; }
+.site-header .hwrap { min-height: 64px; }
+.ptr-wordmark {
+  font-family: 'Kanit', 'IBM Plex Sans Thai', sans-serif;
+  font-weight: 700;
+  font-size: 26px;
+  line-height: 1;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #111111;
+  white-space: nowrap;
+}
+.site-header .menu-btn {
+  border: 0;
+  background: transparent;
+  padding: 8px;
+}
+.site-header .menu-btn svg { width: 26px; height: 26px; }
+.site-header .lang-sw select {
+  border: 0;
+  background: transparent;
+}
+@media (max-width: 420px) {
+  .ptr-wordmark { font-size: 20px; letter-spacing: 0.1em; }
+}
+
+/* ---------- หน้าแรก: รูปเต็มความกว้าง แล้วตามด้วยกล่องข้อความพื้นเทา ---------- */
+.hero {
+  max-width: none;
+  margin: 0;
+  padding: 0;
+  display: block;
+  min-height: 0;
+  background: #F3F3F3;
+}
+.hero-logo { display: none; }
+.hero-photo img {
+  width: 100%;
+  height: clamp(240px, 58vh, 620px);
+  aspect-ratio: auto;
+  object-fit: cover;
+  border-radius: 0;
+}
+.hero-text {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 36px 24px 48px;
+  box-sizing: border-box;
 }

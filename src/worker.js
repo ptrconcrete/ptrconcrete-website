@@ -5,6 +5,7 @@
  * และให้ปุ่ม "แชตกับเรา" เปิดห้องแชต LINE OA (@730pocqh) โดยตรง
  * และแทรก /line-fix.js (มือถือนอกแอป LINE: ปุ่มล็อกอินเปิดแอป LINE แทน)
  * และ /site.js (แปลข้อความที่เพิ่มจากที่นี่) พร้อมเพิ่มคอนกรีต Lean ในตารางและฟอร์มจอง
+ * และเปลี่ยนโลโก้มุมซ้ายบนเป็นตัวอักษร PTRconcrete
  */
 const LINE_CHAT_URL = 'https://line.me/R/oaMessage/%40730pocqh/';
 
@@ -30,6 +31,13 @@ export default {
             el.append('<link rel="stylesheet" href="/site.css">', { html: true });
             el.append('<script src="/line-fix.js" defer></script>', { html: true });
             el.append('<script src="/site.js" defer></script>', { html: true });
+          },
+        })
+        .on('.site-header .hwrap > a:first-child', {
+          element(el) {
+            el.setInnerContent('<span class="ptr-wordmark">PTRconcrete</span>', { html: true });
+            el.setAttribute('aria-label', 'PTRconcrete');
+            el.setAttribute('data-noi18n', '');
           },
         })
         .on('tbody', {
