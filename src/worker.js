@@ -19,13 +19,60 @@ const LEAN_ROW =
   '<td style="padding: 10px 16px; text-align: right"><a class="tbl-book" href="booking.html?strength=Lean" aria-label="จองคอนกรีต Lean" data-aria-th="จองคอนกรีต Lean" data-aria-en="Book Lean concrete" data-aria-zh="预约 Lean 混凝土">จอง</a></td></tr>';
 const LEAN_OPTION = '<option>Lean</option>';
 
+/* แบ่งเว็บเป็นหน้า: ทุกหน้าสร้างจาก index.html โดยเก็บเฉพาะส่วนที่ระบุ */
+const SITE = 'https://ptrconcrete.com';
+const PAGES = {
+  '/': {
+    keep: ['top', 'highlights', 'how', 'calc-cta'],
+  },
+  '/products': {
+    keep: ['products', 'calc-cta', 'faq'],
+    title: 'สินค้าและกำลังอัดคอนกรีต | พันธุ์ทองรุ่งเรือง (1996)',
+    desc: 'คอนกรีตผสมเสร็จ Lean และกำลังอัด 180–320 ksc เลือกให้เหมาะกับงาน พร้อมคำถามที่พบบ่อย จองคิวออนไลน์ได้ทันที',
+  },
+  '/plant': {
+    keep: ['plant'],
+    title: 'แพลนท์และรถของเรา | พันธุ์ทองรุ่งเรือง (1996)',
+    desc: 'แพลนท์คอนกรีตผสมเสร็จของพันธุ์ทองรุ่งเรือง ควบคุมสัดส่วนการผสมด้วยระบบคอมพิวเตอร์ จัดส่งด้วยรถหกล้อและรถสิบล้อ',
+  },
+  '/projects': {
+    keep: ['projects'],
+    title: 'ผลงานของเรา | พันธุ์ทองรุ่งเรือง (1996)',
+    desc: 'ตัวอย่างงานเทคอนกรีตผสมเสร็จของพันธุ์ทองรุ่งเรือง ในจังหวัดอ่างทองและใกล้เคียง',
+  },
+  '/contact': {
+    keep: ['branches'],
+    title: 'สาขาและติดต่อเรา | พันธุ์ทองรุ่งเรือง (1996)',
+    desc: 'สาขาเมืองอ่างทองและโพธิ์ทอง แผนที่ เวลาทำการ เบอร์โทร 089-221-6221',
+  },
+};
+/* ลิงก์เดิมแบบ #ส่วน → หน้าใหม่ */
+const LINKS = {
+  '#top': '/', 'index.html#top': '/', 'index.html': '/',
+  '#products': '/products', 'index.html#products': '/products',
+  '#plant': '/plant', 'index.html#plant': '/plant',
+  '#projects': '/projects', 'index.html#projects': '/projects',
+  '#branches': '/contact', 'index.html#branches': '/contact',
+  '#faq': '/products#faq', 'index.html#faq': '/products#faq',
+  '#how': '/#how', 'index.html#how': '/#how',
+  '#calc-cta': '/products#calc-cta',
+};
+
 export default {
   async fetch(request, env) {
-    const res = await env.ASSETS.fetch(request);
+    const url = new URL(request.url);
+    let path = url.pathname.replace(/\/+$/, '') || '/';
+    if (path === '/index.html' || path === '/index') path = '/';
+    const page = PAGES[path];
+    const res = page && path !== '/'
+      ? await env.ASSETS.fetch(new Request(new URL('/', url), request))
+      : await env.ASSETS.fetch(request);
     try {
       const type = res.headers.get('content-type') || '';
       if (!type.includes('text/html')) return res;
-      return new HTMLRewriter()
+      let rw = new HTMLRewriter();
+      if (page) rw = splitPage(rw, page, path);
+      return rw
         .on('head', {
           element(el) {
             el.append('<link rel="stylesheet" href="/site.css">', { html: true });
@@ -50,6 +97,12 @@ export default {
             el.after(LEAN_OPTION, { html: true });
           },
         })
+        .on('a[href]', {
+          element(el) {
+            const to = LINKS[el.getAttribute('href')];
+            if (to) el.setAttribute('href', to);
+          },
+        })
         .on('a.line-fab', {
           element(el) {
             el.setAttribute('href', LINE_CHAT_URL);
@@ -61,3 +114,24 @@ export default {
     }
   },
 };
+
+function splitPage(rw, page, path) {
+  const keep = new Set(page.keep);
+  rw = rw
+    .on('section', {
+      element(el) {
+        const id = el.getAttribute('id') || (el.getAttribute('aria-label') === 'จุดเด่นของเรา' ? 'highlights' : '');
+        if (id && !keep.has(id)) el.remove();
+      },
+    });
+  if (path !== '/') {
+    rw = rw
+      .on('title', { element(el) { el.setInnerContent(page.title); } })
+      .on('meta[name="description"]', { element(el) { el.setAttribute('content', page.desc); } })
+      .on('meta[property="og:title"]', { element(el) { el.setAttribute('content', page.title); } })
+      .on('meta[property="og:url"]', { element(el) { el.setAttribute('content', SITE + path); } })
+      .on('link[rel="canonical"]', { element(el) { el.setAttribute('href', SITE + path); } })
+      .on('script[type="application/ld+json"]', { element(el) { el.remove(); } });
+  }
+  return rw;
+}
