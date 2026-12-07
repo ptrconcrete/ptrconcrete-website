@@ -26,21 +26,25 @@ const PAGES = {
     keep: ['top', 'highlights', 'how', 'calc-cta'],
   },
   '/products': {
+    name: 'สินค้าและราคา',
     keep: ['products', 'calc-cta', 'faq'],
     title: 'สินค้าและกำลังอัดคอนกรีต | พันธุ์ทองรุ่งเรือง (1996)',
     desc: 'คอนกรีตผสมเสร็จ Lean และกำลังอัด 180–320 ksc เลือกให้เหมาะกับงาน พร้อมคำถามที่พบบ่อย จองคิวออนไลน์ได้ทันที',
   },
   '/plant': {
+    name: 'แพลนท์ของเรา',
     keep: ['plant'],
     title: 'แพลนท์และรถของเรา | พันธุ์ทองรุ่งเรือง (1996)',
     desc: 'แพลนท์คอนกรีตผสมเสร็จของพันธุ์ทองรุ่งเรือง ควบคุมสัดส่วนการผสมด้วยระบบคอมพิวเตอร์ จัดส่งด้วยรถหกล้อและรถสิบล้อ',
   },
   '/projects': {
+    name: 'ผลงาน',
     keep: ['projects'],
     title: 'ผลงานของเรา | พันธุ์ทองรุ่งเรือง (1996)',
     desc: 'ตัวอย่างงานเทคอนกรีตผสมเสร็จของพันธุ์ทองรุ่งเรือง ในจังหวัดอ่างทองและใกล้เคียง',
   },
   '/contact': {
+    name: 'สาขา/ติดต่อ',
     keep: ['branches'],
     title: 'สาขาและติดต่อเรา | พันธุ์ทองรุ่งเรือง (1996)',
     desc: 'สาขาเมืองอ่างทองและโพธิ์ทอง แผนที่ เวลาทำการ เบอร์โทร 089-221-6221',
@@ -97,6 +101,11 @@ export default {
             el.after(LEAN_OPTION, { html: true });
           },
         })
+        .on('nav[aria-label="ตำแหน่งหน้า"] > span[aria-hidden]', {
+          element(el) {
+            el.setInnerContent('&gt;', { html: true });
+          },
+        })
         .on('a[href]', {
           element(el) {
             const to = LINKS[el.getAttribute('href')];
@@ -131,7 +140,16 @@ function splitPage(rw, page, path) {
       .on('meta[property="og:title"]', { element(el) { el.setAttribute('content', page.title); } })
       .on('meta[property="og:url"]', { element(el) { el.setAttribute('content', SITE + path); } })
       .on('link[rel="canonical"]', { element(el) { el.setAttribute('href', SITE + path); } })
-      .on('script[type="application/ld+json"]', { element(el) { el.remove(); } });
+      .on('script[type="application/ld+json"]', { element(el) { el.remove(); } })
+      .on('header.site-header', {
+        element(el) {
+          el.after(
+            '<nav aria-label="ตำแหน่งหน้า" class="ptr-crumb"><a href="/">หน้าแรก</a> ' +
+              '<span aria-hidden="true">&gt;</span> <span aria-current="page">' + page.name + '</span></nav>',
+            { html: true }
+          );
+        },
+      });
   }
   return rw;
 }

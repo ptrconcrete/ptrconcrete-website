@@ -164,3 +164,31 @@ button,
   padding: 36px 24px 48px;
   box-sizing: border-box;
 }
+
+/* ---------- แถบตำแหน่งหน้า (หน้าแรก > ...) ใต้หัวเว็บ ---------- */
+nav[aria-label="ตำแหน่งหน้า"] {
+  max-width: 1200px !important;
+  margin: 0 auto !important;
+  padding: 14px 24px !important;
+  box-sizing: border-box;
+  background: #FFFFFF;
+  box-shadow: 0 0 0 100vmax #FFFFFF;
+  clip-path: inset(0 -100vmax);
+  font-size: 14.5px !important;
+  font-weight: 600;
+  color: #111111 !important;
+  line-height: 1.5;
+}
+nav[aria-label="ตำแหน่งหน้า"] a {
+  color: #7A7F87;
+  font-weight: 400;
+  text-decoration: none;
+  padding: 6px 0;
+}
+nav[aria-label="ตำแหน่งหน้า"] a:hover { color: #111111; text-decoration: underline; }
+nav[aria-label="ตำแหน่งหน้า"] > span[aria-hidden] {
+  color: #7A7F87;
+  font-weight: 400;
+  margin: 0 8px;
+}
+.ptr-crumb + section { padding-top: 36px !important; }
