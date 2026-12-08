@@ -19,6 +19,10 @@ const LEAN_ROW =
   '<td style="padding: 10px 16px; text-align: right"><a class="tbl-book" href="booking.html?strength=Lean" aria-label="จองคอนกรีต Lean" data-aria-th="จองคอนกรีต Lean" data-aria-en="Book Lean concrete" data-aria-zh="预约 Lean 混凝土">จอง</a></td></tr>';
 const LEAN_OPTION = '<option>Lean</option>';
 
+/* ปุ่ม "จองคิวออนไลน์" ในหน้าแรก → "ขอใบเสนอราคา" (ยังไปหน้าจองคิวเหมือนเดิม) */
+const QUOTE_LABEL =
+  '<span data-th="ขอใบเสนอราคา" data-en="Request a quote" data-zh="索取报价">ขอใบเสนอราคา</span>';
+
 /* แบ่งเว็บเป็นหน้า: ทุกหน้าสร้างจาก index.html โดยเก็บเฉพาะส่วนที่ระบุ */
 const SITE = 'https://ptrconcrete.com';
 const PAGES = {
@@ -29,7 +33,7 @@ const PAGES = {
     name: 'สินค้าและราคา',
     keep: ['products', 'calc-cta', 'faq'],
     title: 'สินค้าและกำลังอัดคอนกรีต | พันธุ์ทองรุ่งเรือง (1996)',
-    desc: 'คอนกรีตผสมเสร็จ Lean และกำลังอัด 180–320 ksc เลือกให้เหมาะกับงาน พร้อมคำถามที่พบบ่อย จองคิวออนไลน์ได้ทันที',
+    desc: 'คอนกรีตผสมเสร็จ Lean และกำลังอัด 180–320 ksc เลือกให้เหมาะกับงาน พร้อมคำถามที่พบบ่อย ขอใบเสนอราคาออนไลน์ได้ทันที',
   },
   '/plant': {
     name: 'แพลนท์ของเรา',
@@ -89,6 +93,16 @@ export default {
             el.setInnerContent('<span class="ptr-wordmark">PTRconcrete</span>', { html: true });
             el.setAttribute('aria-label', 'PTRconcrete');
             el.setAttribute('data-noi18n', '');
+          },
+        })
+        .on('.hero-acts a.btn-primary', {
+          element(el) {
+            el.setInnerContent(QUOTE_LABEL, { html: true });
+          },
+        })
+        .on('.how-list a[href="booking.html"]', {
+          element(el) {
+            el.setInnerContent(QUOTE_LABEL, { html: true });
           },
         })
         .on('tbody', {
