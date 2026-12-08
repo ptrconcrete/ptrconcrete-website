@@ -16,7 +16,7 @@ const LEAN_ROW =
   '<td style="padding: 14px 20px" data-th="เทรองพื้นใต้ฐานรากและคานคอดิน งานปรับระดับ ไม่ใช้รับน้ำหนักโครงสร้าง" ' +
   'data-en="Blinding under footings and ground beams, levelling. Not for structural loads" ' +
   'data-zh="基础及地梁下方垫层、找平，不用于承重结构">เทรองพื้นใต้ฐานรากและคานคอดิน งานปรับระดับ ไม่ใช้รับน้ำหนักโครงสร้าง</td>' +
-  '<td style="padding: 10px 16px; text-align: right"><a class="tbl-book" href="booking.html?strength=Lean" aria-label="จองคอนกรีต Lean" data-aria-th="จองคอนกรีต Lean" data-aria-en="Book Lean concrete" data-aria-zh="预约 Lean 混凝土">จอง</a></td></tr>';
+  '<td style="padding: 10px 16px; text-align: right"><a class="tbl-book" href="booking.html?strength=Lean" aria-label="ขอราคาคอนกรีต Lean" data-aria-th="ขอราคาคอนกรีต Lean" data-aria-en="Get a quote for Lean concrete" data-aria-zh="Lean 混凝土询价">ขอราคา</a></td></tr>';
 const LEAN_OPTION = '<option>Lean</option>';
 
 /* ปุ่ม "จองคิวออนไลน์" ในหน้าแรก → "ขอใบเสนอราคา" (ยังไปหน้าจองคิวเหมือนเดิม) */
@@ -80,12 +80,20 @@ export default {
       if (!type.includes('text/html')) return res;
       let rw = new HTMLRewriter();
       if (page) rw = splitPage(rw, page, path);
+      if (path === '/booking' || path === '/booking.html') {
+        rw = rw.on('meta[name="description"]', {
+          element(el) {
+            el.setAttribute('content', 'ขอใบเสนอราคาคอนกรีตผสมเสร็จออนไลน์ กรอกจำนวนคิว ที่อยู่หน้างาน และเบอร์โทร เจ้าหน้าที่โทรกลับพร้อมราคาและยืนยันคิว พันธุ์ทองรุ่งเรือง อ่างทอง');
+          },
+        });
+      }
       return rw
         .on('head', {
           element(el) {
             el.append('<link rel="stylesheet" href="/site.css">', { html: true });
             el.append('<script src="/line-fix.js" defer></script>', { html: true });
             el.append('<script src="/site.js" defer></script>', { html: true });
+            el.append('<script src="/quote-wording.js" defer></script>', { html: true });
           },
         })
         .on('.site-header .hwrap > a:first-child', {
