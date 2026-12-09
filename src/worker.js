@@ -81,6 +81,11 @@ export default {
       let rw = new HTMLRewriter();
       if (page) rw = splitPage(rw, page, path);
       if (path === '/booking' || path === '/booking.html') {
+        rw = rw.on('head', {
+          element(el) {
+            el.append('<script src="/admin-quote.js" defer></script>', { html: true });
+          },
+        });
         rw = rw.on('meta[name="description"]', {
           element(el) {
             el.setAttribute('content', 'ขอใบเสนอราคาคอนกรีตผสมเสร็จออนไลน์ กรอกจำนวนคิว ที่อยู่หน้างาน และเบอร์โทร เจ้าหน้าที่โทรกลับพร้อมราคาและยืนยันคิว พันธุ์ทองรุ่งเรือง อ่างทอง');
