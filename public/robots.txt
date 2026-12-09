@@ -2,5 +2,7 @@ User-agent: *
 Allow: /
 Disallow: /driver.html
 Disallow: /driver
+Disallow: /quote.html
+Disallow: /quote
 
 Sitemap: https://ptrconcrete.com/sitemap.xml
