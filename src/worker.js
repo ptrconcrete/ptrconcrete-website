@@ -19,6 +19,13 @@ const LEAN_ROW =
   '<td style="padding: 10px 16px; text-align: right"><a class="tbl-book" href="booking.html?strength=Lean" aria-label="ขอราคาคอนกรีต Lean" data-aria-th="ขอราคาคอนกรีต Lean" data-aria-en="Get a quote for Lean concrete" data-aria-zh="Lean 混凝土询价">ขอราคา</a></td></tr>';
 const LEAN_OPTION = '<option>Lean</option>';
 
+/* ช่องอีเมลในฟอร์มขอใบเสนอราคา (ไม่บังคับ) */
+const EMAIL_FIELD =
+  '<div class="bk-f"><label for="f-email"><span data-th="อีเมล (ถ้าต้องการรับใบเสนอราคาทางอีเมล)" ' +
+  'data-en="Email (to receive the quote by email)" data-zh="电子邮件（如需通过邮件接收报价）">อีเมล (ถ้าต้องการรับใบเสนอราคาทางอีเมล)</span></label>' +
+  '<input id="f-email" name="email" type="email" inputmode="email" autocomplete="email" maxlength="120" placeholder="name@example.com" aria-describedby="e-email">' +
+  '<small id="e-email" class="bk-ferr"></small></div>';
+
 /* ปุ่ม "จองคิวออนไลน์" ในหน้าแรก → "ขอใบเสนอราคา" (ยังไปหน้าจองคิวเหมือนเดิม) */
 const QUOTE_LABEL =
   '<span data-th="ขอใบเสนอราคา" data-en="Request a quote" data-zh="索取报价">ขอใบเสนอราคา</span>';
@@ -84,6 +91,12 @@ export default {
         rw = rw.on('head', {
           element(el) {
             el.append('<script src="/admin-quote.js" defer></script>', { html: true });
+            el.append('<script src="/booking-email.js"></script>', { html: true });
+          },
+        });
+        rw = rw.on('#bk-form label.bk-hp', {
+          element(el) {
+            el.before(EMAIL_FIELD, { html: true });
           },
         });
         rw = rw.on('meta[name="description"]', {
