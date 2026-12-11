@@ -35,6 +35,8 @@ button,input,select,textarea{font:inherit;color:inherit}
 .row2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
 .hint{font-size:13px;color:#5A626C;margin:4px 0 10px}
 .err{color:#A3260F;font-weight:600;font-size:14px;min-height:1.2em;margin:6px 0 0}
+.ok{color:#1F6B3A;font-weight:600;font-size:14px;margin:6px 0 0}
+.ok:empty{display:none}
 .ln{border:1px solid #E3E5E1;border-radius:10px;padding:10px;margin-bottom:10px;background:#FAFAF9}
 .ln-g{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px}
 .ln .f{margin-bottom:6px}
@@ -77,7 +79,7 @@ table.d-t{width:100%;border-collapse:collapse;margin-top:4px}
 .d-sign .l{border-top:1px solid #777;margin:0 20px 4px;padding-top:6px}
 .d-foot{position:absolute;left:52px;right:52px;bottom:22px;font-size:11px;color:#777;text-align:center}
 @media (max-width:900px){.qt-wrap{grid-template-columns:minmax(0,1fr)}.prev-box{position:static}}
-@media (max-width:600px){.qt-top{position:static}.qt-top-in{gap:8px}.qt-top h1{font-size:18px;flex:1 1 auto}.qt-back{font-size:14px}#b-pdf,#b-print{flex:1 1 40%;min-height:42px}}
+@media (max-width:600px){.qt-top{position:static}.qt-top-in{gap:8px}.qt-top h1{font-size:18px;flex:1 1 100%;order:-1}.qt-back{font-size:14px;flex:1 1 100%;order:-2}#b-pdf,#b-print,#b-mail{flex:1 1 28%;min-height:42px;padding:6px 6px;font-size:14px;white-space:nowrap}}
 @media print{
   @page{size:A4;margin:0}
   body{background:#FFF}
@@ -95,6 +97,7 @@ table.d-t{width:100%;border-collapse:collapse;margin-top:4px}
 <a class="qt-back" href="/booking#admin">‹ กลับหน้าเจ้าหน้าที่</a>
 <h1>ออกใบเสนอราคา</h1>
 <button type="button" class="btn" id="b-print" hidden>พิมพ์</button>
+<button type="button" class="btn" id="b-mail" hidden>ส่งทางอีเมล</button>
 <button type="button" class="btn btn-pri" id="b-pdf" hidden>ดาวน์โหลด PDF</button>
 </div></header>
 
@@ -131,6 +134,8 @@ table.d-t{width:100%;border-collapse:collapse;margin-top:4px}
       </div>
       <label class="f">ชื่อลูกค้า / บริษัท<input id="c-name"></label>
       <label class="f">เบอร์โทร<input id="c-phone" inputmode="tel"></label>
+      <label class="f">อีเมลลูกค้า (สำหรับส่งใบเสนอราคา)<input id="c-email" type="email" inputmode="email" autocomplete="off" placeholder="name@example.com"></label>
+      <p class="hint" id="sent-info" hidden></p>
       <label class="f">ที่อยู่หน้างาน<textarea id="c-addr"></textarea></label>
     </div>
 
@@ -161,6 +166,7 @@ table.d-t{width:100%;border-collapse:collapse;margin-top:4px}
       <label class="f">อีเมล<input id="co-mail"></label>
       <label class="f">เลขประจำตัวผู้เสียภาษี<input id="co-tax" inputmode="numeric" placeholder="13 หลัก"></label>
     </details>
+    <p class="ok" id="app-ok" role="status"></p>
     <p class="err" id="app-err" role="alert"></p>
   </div>
 </div>
@@ -282,6 +288,8 @@ table.d-t{width:100%;border-collapse:collapse;margin-top:4px}
 
   function newNo(id){
     var d=$('q-date').value||iso(new Date()), p=d.replace(/-/g,'').slice(2);
+    var m=String(id||'').match(/^PTR(\d{6})-(\d+)$/);
+    if(m) return 'QT'+m[1]+'-'+m[2];
     return 'QT'+p+'-'+(id?String(id).replace(/[^A-Za-z0-9]/g,''):String(Date.now()).slice(-4));
   }
 
@@ -290,6 +298,9 @@ table.d-t{width:100%;border-collapse:collapse;margin-top:4px}
     $('q-no').value=newNo(it&&it.id);
     $('c-name').value=it?it.name||'':'';
     $('c-phone').value=it?fmtPhone(it.phone):'';
+    $('c-email').value=it?it.email||'':'';
+    var si=$('sent-info'); si.hidden=!(it&&it.quoted); si.textContent=it&&it.quoted?'ส่งใบเสนอราคาล่าสุด: '+it.quoted:'';
+    $('app-ok').textContent=''; $('app-err').textContent='';
     $('c-addr').value=it?it.address||'':'';
     $('q-need').value=it&&/^\d{4}-\d{2}-\d{2}$/.test(it.date||'')?it.date:'';
     lines=[]; var disc='';
@@ -376,30 +387,62 @@ table.d-t{width:100%;border-collapse:collapse;margin-top:4px}
     });
     return libP;
   }
-  $('b-pdf').addEventListener('click',function(){
-    var btn=this, label=btn.textContent; btn.disabled=true; btn.textContent='กำลังสร้าง PDF…'; $('app-err').textContent='';
+  /* สร้าง PDF จากตัวอย่างเอกสาร: mode 'save' = ดาวน์โหลด, 'base64' = คืนค่าไฟล์สำหรับแนบอีเมล */
+  function makePdf(mode){
     var holder=document.createElement('div');
     holder.style.cssText='position:fixed;left:-10000px;top:0;width:794px;background:#fff';
     var clone=$('doc').cloneNode(true); clone.removeAttribute('id'); clone.style.boxShadow='none';
     holder.appendChild(clone); document.body.appendChild(holder);
-    var fname=(($('q-no').value||'quotation').replace(/[^\w\-]+/g,'_'))+'.pdf';
-    loadLib().then(function(){ return document.fonts && document.fonts.ready; }).then(function(){
-      return window.html2pdf().set({
+    var fname=fileName()+'.pdf';
+    return loadLib().then(function(){ return document.fonts && document.fonts.ready; }).then(function(){
+      var w=window.html2pdf().set({
         margin:0, filename:fname,
-        image:{type:'jpeg',quality:0.96},
+        image:{type:'jpeg',quality:0.92},
         html2canvas:{scale:2,useCORS:true,backgroundColor:'#ffffff',windowWidth:794},
         jsPDF:{unit:'mm',format:'a4',orientation:'portrait'},
         pagebreak:{mode:['avoid-all']}
-      }).from(clone).save();
-    }).catch(function(){
+      }).from(clone);
+      return mode==='save' ? w.save() : w.outputPdf('datauristring');
+    }).then(function(r){ holder.remove(); return r; }, function(e){ holder.remove(); throw e; });
+  }
+  function fileName(){ return ($('q-no').value||'quotation').replace(/[^\w\-]+/g,'_'); }
+  function busy(btn,txt){ var old=btn.textContent; btn.disabled=true; btn.textContent=txt; return function(){ btn.disabled=false; btn.textContent=old; }; }
+
+  $('b-pdf').addEventListener('click',function(){
+    var done=busy(this,'กำลังสร้าง PDF…'); $('app-err').textContent=''; $('app-ok').textContent='';
+    makePdf('save').catch(function(){
       $('app-err').textContent='สร้าง PDF ไม่สำเร็จ ลองอีกครั้ง หรือกด “พิมพ์” แล้วเลือก “บันทึกเป็น PDF”';
-    }).then(function(){ holder.remove(); btn.disabled=false; btn.textContent=label; });
+    }).then(done);
+  });
+
+  $('b-mail').addEventListener('click',function(){
+    var to=$('c-email').value.trim(); $('app-err').textContent=''; $('app-ok').textContent='';
+    if(!/^[^\s@<>"]+@[^\s@<>"]+\.[^\s@<>"]{2,}$/.test(to)){ $('app-err').textContent='กรุณากรอกอีเมลลูกค้าให้ถูกต้องก่อนส่ง'; $('c-email').focus(); return; }
+    var t=totals();
+    if(!(t.grand>0)){ $('app-err').textContent='กรุณาใส่รายการและราคาก่อนส่ง'; return; }
+    if(!window.confirm('ส่งใบเสนอราคา '+$('q-no').value+' (ยอด '+money(t.grand)+' บาท) ไปที่ '+to+' ?')) return;
+    var done=busy(this,'กำลังส่ง…');
+    var qd=$('q-date').value||iso(new Date()), valid=Math.max(1,parseInt($('q-valid').value,10)||0);
+    var id=$('pick').value;
+    makePdf('base64').then(function(uri){
+      var b64=String(uri||'').split(',')[1]||'';
+      return api({action:'admin_send_quote',token:token,id:id,to:to,quoteNo:fileName(),pdf:b64,
+        name:$('c-name').value.trim(),grand:t.grand,validUntil:thDate(addDays(qd,valid-1))});
+    }).then(function(r){
+      if(r && r.auth===false){ $('app-err').textContent='หมดเวลาใช้งาน กรุณารีเฟรชหน้าแล้วเข้าสู่ระบบใหม่'; return; }
+      if(!r || !r.ok){ $('app-err').textContent=(r&&r.error)||'ส่งอีเมลไม่สำเร็จ'; return; }
+      $('app-ok').textContent='ส่งใบเสนอราคาถึง '+to+' แล้ว (สำเนาเข้าอีเมลบริษัท)';
+      var it=items.filter(function(x){return x.id===id;})[0];
+      if(it){ it.email=to; it.quoted=fileName()+' • '+to+' • เมื่อสักครู่'; var si=$('sent-info'); si.hidden=false; si.textContent='ส่งใบเสนอราคาล่าสุด: '+it.quoted; }
+    }).catch(function(){
+      $('app-err').textContent='ส่งไม่สำเร็จ ลองอีกครั้ง หรือดาวน์โหลด PDF แล้วส่งทาง LINE แทน';
+    }).then(done);
   });
   $('b-print').addEventListener('click',function(){ window.print(); });
 
   /* ---------- เข้าสู่ระบบและโหลดข้อมูล ---------- */
   function show(app){
-    $('loading').hidden=true; $('login').hidden=app; $('app').hidden=!app; $('prev-box').hidden=!app; $('b-pdf').hidden=!app; $('b-print').hidden=!app;
+    $('loading').hidden=true; $('login').hidden=app; $('app').hidden=!app; $('prev-box').hidden=!app; $('b-pdf').hidden=!app; $('b-print').hidden=!app; $('b-mail').hidden=!app;
     if(app) setTimeout(fit,0);
   }
   function load(){
